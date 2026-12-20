@@ -1,0 +1,210 @@
+{
+  "repo": "eurTy/DIFF_WebRTC_Raspi5b",
+  "archive": "source.zip",
+  "format": "OpenPGP (GnuPG AES256)",
+  "plain_sha256": "ffb98d189facf49d87252ef820efbec082feec1fea59dd503018a072f47db2fa",
+  "encrypted_sha256": "1c923dda3fa093482f765db53075a49858c70577602c5ac4190812feab91469c",
+  "count": 478,
+  "parts": [
+    {
+      "name": "payload.gpg.001",
+      "bytes": 67108864,
+      "sha256": "89ce664c369a55f5c16880174d10d315c9d93a5c33e2b617d4c2ffcffec229d9"
+    },
+    {
+      "name": "payload.gpg.002",
+      "bytes": 67108864,
+      "sha256": "9cc03a7041be5cf1d2a33d5370e83ae7aa117784a8256c96c974b390294e1c9e"
+    },
+    {
+      "name": "payload.gpg.003",
+      "bytes": 67108864,
+      "sha256": "58f4ed3c7f4a0bb8ea233b9f494efbdb348816525bb54daa719c448e9fd46c8c"
+    },
+    {
+      "name": "payload.gpg.004",
+      "bytes": 67108864,
+      "sha256": "8b83ffdf229e58db25908737b75cc60fc09eb3b6ffeabc560538807a3301b971"
+    },
+    {
+      "name": "payload.gpg.005",
+      "bytes": 67108864,
+      "sha256": "c42e73e62cf43c3e5d105d2b1c2a7be94ba5fdea1cf21aa06696f4d8ed853633"
+    },
+    {
+      "name": "payload.gpg.006",
+      "bytes": 67108864,
+      "sha256": "b07db4d0237b3f957445d0b45ab569e2d53dca8c590937cc1b40345b1f0c8943"
+    },
+    {
+      "name": "payload.gpg.007",
+      "bytes": 67108864,
+      "sha256": "86f3ba9e410be7f288d61a56aeef4211d6ab53c457d47a30c0eee6ae290c10ed"
+    },
+    {
+      "name": "payload.gpg.008",
+      "bytes": 67108864,
+      "sha256": "91cec3f76bdd2cc83c3b6256088b729379365ad68797436960bba07de91e514c"
+    },
+    {
+      "name": "payload.gpg.009",
+      "bytes": 67108864,
+      "sha256": "aed43d25c9e8a7d3e3edecf4f4b8980ed9ec60c567e0291121af23c9bbcc0cb9"
+    },
+    {
+      "name": "payload.gpg.010",
+      "bytes": 67108864,
+      "sha256": "4fe150f411ae15777c99e5e9a255ae818dbac7ae78700f596ca0c263909d5efe"
+    },
+    {
+      "name": "payload.gpg.011",
+      "bytes": 67108864,
+      "sha256": "8c4f9e344ccedce2675eb0392dc4fcdf91552af4605233e76363a0c7b5b48116"
+    },
+    {
+      "name": "payload.gpg.012",
+      "bytes": 67108864,
+      "sha256": "1951dd8e57bee2baa8e23b8c42301ebb94da622a841bd9a17f908741a3361590"
+    },
+    {
+      "name": "payload.gpg.013",
+      "bytes": 67108864,
+      "sha256": "6d94c89a3f783fac9ba2ef607600bb34c2d83843d735888196b0aba4c4d00a2a"
+    },
+    {
+      "name": "payload.gpg.014",
+      "bytes": 67108864,
+      "sha256": "ddbc5a767f4df77eca9731160c66e7abd24680942f15c846e4c1877cd7c070f8"
+    },
+    {
+      "name": "payload.gpg.015",
+      "bytes": 67108864,
+      "sha256": "7b6020efdf72e97b5a7eb4df295736f84949b53330e9b5947c4777d832c6fb54"
+    },
+    {
+      "name": "payload.gpg.016",
+      "bytes": 67108864,
+      "sha256": "7999930b88f011346abc3972e986f7eda15f3b872dbf22f30c4ad36465097268"
+    },
+    {
+      "name": "payload.gpg.017",
+      "bytes": 67108864,
+      "sha256": "5cad1cdc0fdea2f7ff94527bfcee4d5487ff984f94c4081c2953eb0ed6d04c82"
+    },
+    {
+      "name": "payload.gpg.018",
+      "bytes": 67108864,
+      "sha256": "b3597f99603bb4ca2db7d4d758a0f375e3b9032469e7495672285a9a6cfa2627"
+    },
+    {
+      "name": "payload.gpg.019",
+      "bytes": 67108864,
+      "sha256": "02952bc92ee97637242f9fc21d2800221d76271fc4baa919a35b240ea2c1d22d"
+    },
+    {
+      "name": "payload.gpg.020",
+      "bytes": 67108864,
+      "sha256": "a023fdded39659520261e8473d579fc8f5ddbd1f9ac09f5f2bd245fdd18d20e6"
+    },
+    {
+      "name": "payload.gpg.021",
+      "bytes": 67108864,
+      "sha256": "1191d70715ce4c174de3f0caa96cee5a27e943df923e095387bc6fd65cdb2ccb"
+    },
+    {
+      "name": "payload.gpg.022",
+      "bytes": 67108864,
+      "sha256": "46e2d85e9de9a3bd0f1128abf430a671837891d0a1d2e01cd626aa15f80f46c7"
+    },
+    {
+      "name": "payload.gpg.023",
+      "bytes": 67108864,
+      "sha256": "ce5f01f4ac0cee10d37b0473f07e1f3639e73008f4347d406a52013214391287"
+    },
+    {
+      "name": "payload.gpg.024",
+      "bytes": 67108864,
+      "sha256": "44582bd4aa67cc4520577853abde9ea2a5be6ca258430109ddac13854711e57f"
+    },
+    {
+      "name": "payload.gpg.025",
+      "bytes": 67108864,
+      "sha256": "35d2b7c85e33fa7e040bcfb7552b6f96cc29c39c89e5417cb14f0e808ebd40c8"
+    },
+    {
+      "name": "payload.gpg.026",
+      "bytes": 67108864,
+      "sha256": "d84864f4e0602201496fe9f9b776d4393460899949fcba08778d317be4a9ca46"
+    },
+    {
+      "name": "payload.gpg.027",
+      "bytes": 67108864,
+      "sha256": "a726ab7a945e81321777426571ca88b6f210a12857af1bb8c2a59632155a259d"
+    },
+    {
+      "name": "payload.gpg.028",
+      "bytes": 67108864,
+      "sha256": "dd5d71c26bfaa3baa07d98a7674df488eabce0ed5ca2a207ad86db9068531676"
+    },
+    {
+      "name": "payload.gpg.029",
+      "bytes": 67108864,
+      "sha256": "d031018aa6f7813b2e945976dec92b439f6c0a61e9e088da196a395e86c54270"
+    },
+    {
+      "name": "payload.gpg.030",
+      "bytes": 67108864,
+      "sha256": "ff06985a1a4a69174ac1ca3bdee61f652763c96fb1fd1e18a63d74a6b16b20ce"
+    },
+    {
+      "name": "payload.gpg.031",
+      "bytes": 67108864,
+      "sha256": "44db3ca26d561e4309df1ae52aeab1a7f083a7dd59d73e35c6d2a718e3d2f71f"
+    },
+    {
+      "name": "payload.gpg.032",
+      "bytes": 67108864,
+      "sha256": "2dc28dcd16053c073b1d469bbe0c6c2ac53b7fed0de8aa1b473e00a53923d9fd"
+    },
+    {
+      "name": "payload.gpg.033",
+      "bytes": 67108864,
+      "sha256": "97262120fa0c1dfe99810eee0d25fcd828ad6bd70ba2fcedb866a737f9b6d383"
+    },
+    {
+      "name": "payload.gpg.034",
+      "bytes": 67108864,
+      "sha256": "17dd47089e1699c66804d7ccd5fc25b3d91d4b51cf333504891b7ebdc1f9df1f"
+    },
+    {
+      "name": "payload.gpg.035",
+      "bytes": 67108864,
+      "sha256": "bc36cc02c7ffc881afb361af29e20502e9c3007369cad89004711eb3c646b80b"
+    },
+    {
+      "name": "payload.gpg.036",
+      "bytes": 67108864,
+      "sha256": "3e1cd636c3f75b458f1fa44c150248c15cb13a9d1e8593186e4b30ad0c34a739"
+    },
+    {
+      "name": "payload.gpg.037",
+      "bytes": 67108864,
+      "sha256": "f212104e8e2b7de7e643dabd0eae2205b414e7ff6905ad3f1c2340acac514787"
+    },
+    {
+      "name": "payload.gpg.038",
+      "bytes": 67108864,
+      "sha256": "24774ee0b202961cf331c3fd4091b1e58848204d31eaf4d97224ee4439e7a97d"
+    },
+    {
+      "name": "payload.gpg.039",
+      "bytes": 67108864,
+      "sha256": "3fa03af3a8dd85a2a025f8dfe668ac5d719951e1749b4aae9371929af94e93b3"
+    },
+    {
+      "name": "payload.gpg.040",
+      "bytes": 43860387,
+      "sha256": "e2d2b471cf53c7ab9b6bb02d30f08ea7f28905c79d4ed43fde0c36d01215b695"
+    }
+  ]
+}

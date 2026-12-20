@@ -1,0 +1,66 @@
+name: semantic-rtc-v06
+services:
+  vpn:
+    image: tailscale/tailscale@sha256:87c55d6be56ad85b3d8bceca5f87f73de288c609131460dd1be1874c250cc41d
+    entrypoint: [tailscaled]
+    command: ["--tun=tailscale0", "--state=/var/lib/tailscale/tailscaled.state", "--statedir=/var/lib/tailscale", "--socket=/var/run/tailscale/tailscaled.sock", "--port=41642"]
+    restart: unless-stopped
+    cap_drop: [ALL]
+    cap_add: [NET_ADMIN, NET_RAW]
+    devices: [/dev/net/tun:/dev/net/tun]
+    volumes: ["rtc-state:/var/lib/tailscale"]
+    tmpfs: ["/var/run/tailscale", "/tmp"]
+    ports: ["127.0.0.1:8091:8091", "41642:41642/udp"]
+    logging:
+      driver: json-file
+      options: {max-size: 5m, max-file: "2"}
+  viewer:
+    build:
+      context: .
+      dockerfile: Dockerfile.rtc
+    image: semantic-rtc-v06:local
+    network_mode: service:vpn
+    depends_on: [vpn]
+    environment:
+      RTC_TURN_SECRET: ${RTC_TURN_SECRET:-}
+      RTC_TAILNET_IP: ${RTC_TAILNET_IP:-}
+    command: [python, -m, experiment_v06.server, --host, 0.0.0.0, --port, "8091", --source, shm, --source-path, /input/video_shm]
+    restart: unless-stopped
+    init: true
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    group_add: ["${SHM_READER_GID:?Set the existing input directory group}"]
+    volumes:
+      - type: bind
+        source: /dev/shm/pi-video
+        target: /input
+        read_only: true
+        bind: {create_host_path: false}
+    tmpfs: ["/tmp:size=64m,mode=1777"]
+    cpus: 1.5
+    pids_limit: 96
+    logging:
+      driver: json-file
+      options: {max-size: 5m, max-file: "2"}
+  turn:
+    image: coturn/coturn@sha256:c29135c08565810d37053f384584392b7c24b69570fc81a721b878d6fe63e04e
+    network_mode: service:vpn
+    depends_on: [vpn]
+    user: "1000:1000"
+    entrypoint: [turnserver]
+    command: ["-c", "/etc/coturn/turnserver.conf"]
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - ./private/turnserver.conf:/etc/coturn/turnserver.conf:ro
+    tmpfs: ["/tmp:size=16m,mode=1777", "/var/lib/coturn:size=16m,mode=1777"]
+    pids_limit: 64
+    logging:
+      driver: json-file
+      options: {max-size: 2m, max-file: "2"}
+volumes:
+  rtc-state:

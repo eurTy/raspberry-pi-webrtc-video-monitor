@@ -1,0 +1,8 @@
+{
+  "roi": [0.25, 0.25, 0.5, 0.5],
+  "roi_verified": false,
+  "pixel_threshold": 25,
+  "motion_permille": 30,
+  "debounce_frames": 2,
+  "max_frame_age_ms": 500
+}

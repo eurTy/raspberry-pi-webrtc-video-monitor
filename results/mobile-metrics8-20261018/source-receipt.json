@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "viewing-freshness",
+      "title": "8091 前台观看仍有秒级帧龄长尾",
+      "queries": [{
+        "id": "codec-segments",
+        "source": {
+          "label": "手机 schema 8 导出",
+          "files": ["svt-8091-h264-2026-10-18T13-42-44-978Z-f2n3ptyj.json", "svt-8091-mixed-2026-10-18T13-43-54-727Z-0qxax25c.json"],
+          "filters": ["端口：8091", "版本：v0.7 / mobile-metrics-8.1", "仅使用较晚的累计导出计算总量", "帧龄：前台且 active 的有限数值采样", "帧率：整个编码阶段，包含重连等待"],
+          "caveats": ["用户上传后确认 Safari、全程 4G；原始文件条件未填写，Tailscale 路径未知。", "帧龄是基于对称校时的软件估计，不是光学端到端延迟。", "H.264 为 1280×720；JPEG 为 640×360 底图加重点贴片，JPEG 阶段改过 ROI，不能作公平的画质排名。", "H.264 有 5 条、JPEG 有 15 条帧龄缺失，未按零计入。"],
+          "evidenceFlow": [{"kind": "validation", "title": "重叠历史与采样检查", "detail": "前一导出的帧、采样、事件、校时均为后一导出的完整前缀；包的不可变标识也匹配。后一导出有 1167 条呈现帧、1221 条包、603 条前台采样；最大采样间隔 256 ms。分位数经独立 NumPy 计算核对。"}]
+        },
+        "reportingPeriod": "2026-10-18 同一次页面运行；H.264 85.217 秒，JPEG 65.995 秒",
+        "columns": [{"field": "codec", "label": "编码"}, {"field": "fps", "label": "实际 fps"}, {"field": "age_p50_ms", "label": "帧龄 P50 (ms)"}, {"field": "age_p95_ms", "label": "帧龄 P95 (ms)"}, {"field": "age_max_ms", "label": "帧龄最大值 (ms)"}],
+        "rows": [{"codec": "H.264", "fps": 10.115352570496498, "age_p50_ms": 259.7443374991417, "age_p95_ms": 2492.1833701493224, "age_max_ms": 5570.660059999675}, {"codec": "JPEG / ROI", "fps": 4.621562239563604, "age_p50_ms": 354.945890750736, "age_p95_ms": 4853.020871874689, "age_max_ms": 5948.08372399956}],
+        "preview": {"kind": "aggregate", "note": "按编码连续阶段聚合，不重复计算前一份导出。"}
+      }]
+    },
+    {
+      "id": "jpeg-integrity",
+      "title": "4 个 JPEG 包声明长度与实际载荷不一致",
+      "queries": [{
+        "id": "jpeg-mismatches",
+        "source": {
+          "label": "手机包记录与重同步事件",
+          "files": ["svt-8091-mixed-2026-10-18T13-43-54-727Z-0qxax25c.json"],
+          "filters": ["编码：JPEG", "声明分块长度之和不等于实际 payload_bytes"],
+          "caveats": ["异常产生的位置尚未定位，不能据此归因于 Safari、编码器或无线丢包。", "JPEG 还丢弃 44 帧过期画面，因此成功呈现帧的低延迟不能代表无冻结的观看体验。"],
+          "evidenceFlow": [{"kind": "validation", "title": "事件对应", "detail": "4 个异常包均位于所属会话末尾，随后 0–9 ms 出现 Invalid JPEG bounds 重同步。"}]
+        },
+        "columns": [{"field": "session", "label": "会话"}, "seq", {"field": "declared_bytes", "label": "声明载荷 (字节)"}, {"field": "actual_bytes", "label": "实际载荷 (字节)"}, {"field": "missing_bytes", "label": "缺少 (字节)"}],
+        "rows": [{"session": 4, "seq": 131, "declared_bytes": 27395, "actual_bytes": 24820, "missing_bytes": 2575}, {"session": 6, "seq": 14, "declared_bytes": 26830, "actual_bytes": 9219, "missing_bytes": 17611}, {"session": 7, "seq": 68, "declared_bytes": 27169, "actual_bytes": 5623, "missing_bytes": 21546}, {"session": 8, "seq": 76, "declared_bytes": 25969, "actual_bytes": 24819, "missing_bytes": 1150}],
+        "methods": [{"language": "calculation", "code": "missing_bytes = sum(part_bytes) - payload_bytes"}]
+      }]
+    },
+    {
+      "id": "latency-stages",
+      "title": "主要长尾等待发生在浏览器收包之前",
+      "queries": [{
+        "id": "stage-percentiles",
+        "source": {
+          "label": "手机分段时间戳",
+          "files": ["svt-8091-mixed-2026-10-18T13-43-54-727Z-0qxax25c.json"],
+          "filters": ["接收估计：同会话收包前 10 秒内的校时记录", "收包至呈现：仅具有完整呈现时间戳的包"],
+          "caveats": ["发送时间在封装前记录，发送至收包估计包含服务端排队、私有转发、网络及浏览器消息分发；不能等同纯网络传播延迟。", "跨设备时间使用对称校时假设，同浏览器收包至呈现直接相减。不同阶段有效样本不同，各阶段 P95 不可直接相加。"]
+        },
+        "columns": [{"field": "codec", "label": "编码"}, {"field": "encode_p95_ms", "label": "编码 P95 (ms)"}, {"field": "before_receive_p95_ms", "label": "发送前至收包 P95 (ms)"}, {"field": "after_receive_p95_ms", "label": "收包至呈现 P95 (ms)"}],
+        "rows": [{"codec": "H.264", "encode_p95_ms": 29.979, "before_receive_p95_ms": 901.506, "after_receive_p95_ms": 99}, {"codec": "JPEG / ROI", "encode_p95_ms": 21.382, "before_receive_p95_ms": 2129.224, "after_receive_p95_ms": 14}],
+        "preview": {"kind": "aggregate", "note": "各阶段分别计算分位数。"}
+      }]
+    }
+  ]
+}

@@ -1,0 +1,3133 @@
+{
+  "schema": 1,
+  "input_files": [
+    {
+      "name": "svt-8091-h264-2026-10-18T13-42-44-978Z-f2n3ptyj.json",
+      "sha256": "4d4f5114c2e88b8bc6a29ffea78a677c214c8432cdb404ae315bc3e3d9d27f1a"
+    },
+    {
+      "name": "svt-8091-mixed-2026-10-18T13-43-54-727Z-0qxax25c.json",
+      "sha256": "2902ea42576acc46711521231b6ae65d11a00426367f4bde4bcf05cc0cd0043c"
+    }
+  ],
+  "source_run": {
+    "run_id": "example-run-01",
+    "port": 8091,
+    "app_version": "v0.7",
+    "recorder_version": "mobile-metrics-8.1",
+    "exported_at_utc": "2026-10-18T13:43:54.727Z",
+    "source_sha256": [
+      "97da9499aff2311a1f076bd510ae3ae7fef00614664d00ed57aeea726fa3a4e6"
+    ]
+  },
+  "quality": {
+    "overlap": [
+      {
+        "earlier_export_at_ms": 82295,
+        "exact_prefix": {
+          "frames": true,
+          "samples": true,
+          "events": true,
+          "clocks": true
+        },
+        "shared_frames": 834,
+        "shared_samples": 325,
+        "shared_packets": 840
+      }
+    ],
+    "retention": {
+      "limit_per_array": 10000,
+      "discarded": {
+        "frames": 0,
+        "samples": 0,
+        "packets": 0,
+        "events": 0,
+        "clocks": 0,
+        "sessions": 0
+      }
+    },
+    "duplicate_frame_keys": 0,
+    "duplicate_packet_keys": 0,
+    "orphan_records": {
+      "frames": 0,
+      "packets": 0,
+      "samples": 0,
+      "events": 0,
+      "clocks": 0
+    },
+    "nonmonotonic_timestamps": {
+      "frames": 0,
+      "packets": 0,
+      "samples": 0,
+      "events": 0,
+      "clocks": 0
+    },
+    "visibility_counts": {
+      "visible": 603
+    },
+    "sampling_interval_ms": {
+      "count": 602,
+      "missing": 1,
+      "min": 249,
+      "p50": 250.99999999998545,
+      "p95": 251.00000000000728,
+      "p99": 252.0,
+      "max": 256,
+      "mean": 250.53820598006644
+    },
+    "sampling_gaps_over_750ms": 0,
+    "recorded_conditions": {
+      "phone_network": "unknown",
+      "vpn_route": "unknown",
+      "note": "",
+      "evidence": "user-declared; not independently verified"
+    },
+    "session_config_mismatches": [],
+    "sample_codec_mismatches": [],
+    "frame_packet_missing": []
+  },
+  "profiles": [
+    {
+      "label": "h264",
+      "start_ms": 831.0000000000001,
+      "end_ms": 86048,
+      "duration_s": 85.217,
+      "frames": 862,
+      "packets": 868,
+      "samples": 340,
+      "visible_active_samples": 340,
+      "observed_fps": 10.115352570496498,
+      "payload_mbps": 1.050902050060434,
+      "age_ms": {
+        "count": 335,
+        "missing": 5,
+        "min": 137.7333244998008,
+        "p50": 259.7443374991417,
+        "p95": 2492.1833701493224,
+        "p99": 4735.660059999681,
+        "max": 5570.660059999675,
+        "mean": 667.1403142578622
+      },
+      "presentation_latency_ms": {
+        "count": 856,
+        "missing": 6,
+        "min": 125.7333244998008,
+        "p50": 192.26158974971622,
+        "p95": 1060.1013464992866,
+        "p99": 2007.4031815246685,
+        "max": 2752.4995964989066,
+        "mean": 309.460634256032
+      },
+      "buffer_ms": {
+        "count": 336,
+        "missing": 4,
+        "min": 0,
+        "p50": 23.516749988973515,
+        "p95": 93.52497908348755,
+        "p99": 136.3330833319554,
+        "max": 289.1067669999998,
+        "mean": 30.23593743493262
+      },
+      "queue_bytes": {
+        "count": 340,
+        "missing": 0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 33132,
+        "mean": 158.06176470588235
+      },
+      "frame_gap_ms": {
+        "count": 861,
+        "missing": 0,
+        "min": 16,
+        "p50": 51.0,
+        "p95": 151.0,
+        "p99": 926.9999999999966,
+        "max": 4920,
+        "mean": 98.19976771196283
+      },
+      "age_over_500_pct": 29.55223880597015,
+      "age_over_1000_pct": 20.597014925373134,
+      "events": {
+        "session_start": 3,
+        "socket_open": 3,
+        "server_ready": 3,
+        "video_waiting": 95,
+        "video_playing": 90,
+        "socket_close": 2,
+        "session_end": 3,
+        "video_stalled": 1,
+        "resync": 1,
+        "socket_error": 1,
+        "export": 1,
+        "controls_changed": 1
+      },
+      "resyncs": [
+        {
+          "at_s": 23.226,
+          "message": "未收到新画面，重新连接"
+        }
+      ],
+      "longest_gaps": [
+        {
+          "from_s": 19.723,
+          "to_s": 24.643,
+          "gap_ms": 4920,
+          "cross_session": true
+        },
+        {
+          "from_s": 14.786,
+          "to_s": 17.721,
+          "gap_ms": 2935,
+          "cross_session": true
+        },
+        {
+          "from_s": 10.415000000000003,
+          "to_s": 12.417,
+          "gap_ms": 2001.9999999999982,
+          "cross_session": false
+        },
+        {
+          "from_s": 63.657,
+          "to_s": 65.44200000000001,
+          "gap_ms": 1785.0000000000073,
+          "cross_session": false
+        },
+        {
+          "from_s": 84.057,
+          "to_s": 85.474,
+          "gap_ms": 1417,
+          "cross_session": false
+        },
+        {
+          "from_s": 68.394,
+          "to_s": 69.528,
+          "gap_ms": 1134,
+          "cross_session": false
+        }
+      ],
+      "dimensions": {
+        "1280x720": 868
+      },
+      "encode_ms": {
+        "count": 868,
+        "missing": 0,
+        "min": 18.357,
+        "p50": 22.5675,
+        "p95": 29.979049999999994,
+        "p99": 35.46842000000001,
+        "max": 40.11,
+        "mean": 23.350936635944702
+      },
+      "publication_to_send_ms": {
+        "count": 868,
+        "missing": 0,
+        "min": 85.8342840000987,
+        "p50": 119.08472600020468,
+        "p95": 194.1074139500968,
+        "p99": 485.3850162207727,
+        "max": 1547.83766400069,
+        "mean": 135.59200634563788
+      },
+      "send_to_receive_estimate_ms": {
+        "count": 859,
+        "missing": 9,
+        "min": 18.54839349910617,
+        "p50": 35.03127949871123,
+        "p95": 901.5062950503076,
+        "p99": 1815.323362030087,
+        "max": 2548.20671049878,
+        "mean": 140.69454284708152
+      },
+      "publication_to_receive_estimate_ms": {
+        "count": 859,
+        "missing": 9,
+        "min": 117.77884200029075,
+        "p50": 155.7443374991417,
+        "p95": 1056.765896500273,
+        "p99": 1970.0368796094879,
+        "max": 2708.4995964989066,
+        "mean": 276.53331462474705
+      },
+      "send_to_receive_from_presented_ms": {
+        "count": 856,
+        "missing": 12,
+        "min": 18.54839349910617,
+        "p50": 34.802972499284806,
+        "p95": 838.7633151249029,
+        "p99": 1784.42271427484,
+        "max": 2548.20671049878,
+        "mean": 134.67034340905303
+      },
+      "receive_to_present_ms": {
+        "count": 862,
+        "missing": 6,
+        "min": 0,
+        "p50": 28.0,
+        "p95": 99.0,
+        "p99": 192.33999999999992,
+        "max": 409,
+        "mean": 39.047563805104424
+      },
+      "receive_to_append_ms": {
+        "count": 868,
+        "missing": 0,
+        "min": 0,
+        "p50": 3.0,
+        "p95": 12.0,
+        "p99": 16.0,
+        "max": 17.99999999999818,
+        "mean": 4.367511520737338
+      },
+      "receive_to_decode_ms": {
+        "count": 0,
+        "missing": 868,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "receive_to_ack_ms": {
+        "count": 868,
+        "missing": 0,
+        "min": 0,
+        "p50": 3.0,
+        "p95": 12.0,
+        "p99": 16.0,
+        "max": 17.99999999999818,
+        "mean": 4.403225806451643
+      },
+      "clock_rtt_ms": {
+        "count": 859,
+        "missing": 9,
+        "min": 38.98133400082588,
+        "p50": 44.96853700094289,
+        "p95": 48.97598100081086,
+        "p99": 48.97598100081086,
+        "max": 48.97598100081086,
+        "mean": 44.097833255717205
+      },
+      "payload_bytes": {
+        "count": 868,
+        "missing": 0,
+        "min": 2092,
+        "p50": 10910.0,
+        "p95": 32643.25,
+        "p99": 33158.58,
+        "max": 33405,
+        "mean": 12896.705069124424
+      },
+      "negative_network_estimates": 0,
+      "payload_length_mismatches": 0
+    },
+    {
+      "label": "jpeg",
+      "start_ms": 86048,
+      "end_ms": 152043,
+      "duration_s": 65.995,
+      "frames": 305,
+      "packets": 353,
+      "samples": 263,
+      "visible_active_samples": 263,
+      "observed_fps": 4.621562239563604,
+      "payload_mbps": 1.1486321084930675,
+      "age_ms": {
+        "count": 248,
+        "missing": 15,
+        "min": 86.43396750092506,
+        "p50": 354.945890750736,
+        "p95": 4853.020871874689,
+        "p99": 5664.961907969601,
+        "max": 5948.08372399956,
+        "mean": 1326.1989764194454
+      },
+      "presentation_latency_ms": {
+        "count": 293,
+        "missing": 12,
+        "min": 70.61177499964833,
+        "p50": 99.6097644995898,
+        "p95": 684.8339675009242,
+        "p99": 923.1158752208945,
+        "max": 999.6097644995898,
+        "mean": 168.83453535520607
+      },
+      "buffer_ms": {
+        "count": 0,
+        "missing": 263,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "queue_bytes": {
+        "count": 263,
+        "missing": 0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 27410,
+        "mean": 104.22053231939164
+      },
+      "frame_gap_ms": {
+        "count": 304,
+        "missing": 0,
+        "min": 5,
+        "p50": 119.0,
+        "p95": 184.89999999999952,
+        "p99": 5045.289999999934,
+        "max": 6420,
+        "mean": 215.79934210526315
+      },
+      "age_over_500_pct": 46.774193548387096,
+      "age_over_1000_pct": 37.903225806451616,
+      "events": {
+        "session_start": 6,
+        "socket_open": 6,
+        "server_ready": 6,
+        "stale_frame_dropped": 44,
+        "resync": 4,
+        "socket_error": 5,
+        "socket_close": 5,
+        "session_end": 5,
+        "export": 1
+      },
+      "resyncs": [
+        {
+          "at_s": 107.51,
+          "message": "Invalid JPEG bounds"
+        },
+        {
+          "at_s": 117.784,
+          "message": "Invalid JPEG bounds"
+        },
+        {
+          "at_s": 130.073,
+          "message": "Invalid JPEG bounds"
+        },
+        {
+          "at_s": 146.381,
+          "message": "Invalid JPEG bounds"
+        }
+      ],
+      "longest_gaps": [
+        {
+          "from_s": 103.468,
+          "to_s": 109.888,
+          "gap_ms": 6420,
+          "cross_session": true
+        },
+        {
+          "from_s": 141.596,
+          "to_s": 147.693,
+          "gap_ms": 6097,
+          "cross_session": true
+        },
+        {
+          "from_s": 113.422,
+          "to_s": 119.153,
+          "gap_ms": 5731,
+          "cross_session": true
+        },
+        {
+          "from_s": 126.369,
+          "to_s": 131.482,
+          "gap_ms": 5113,
+          "cross_session": true
+        },
+        {
+          "from_s": 137.614,
+          "to_s": 140.47,
+          "gap_ms": 2856,
+          "cross_session": false
+        },
+        {
+          "from_s": 100.424,
+          "to_s": 102.97,
+          "gap_ms": 2546,
+          "cross_session": false
+        }
+      ],
+      "dimensions": {
+        "640x360": 353
+      },
+      "encode_ms": {
+        "count": 353,
+        "missing": 0,
+        "min": 19.873,
+        "p50": 20.567,
+        "p95": 21.3822,
+        "p99": 23.704840000000015,
+        "max": 41.204,
+        "mean": 20.586614730878185
+      },
+      "publication_to_send_ms": {
+        "count": 353,
+        "missing": 0,
+        "min": 27.253383999690413,
+        "p50": 44.538773000240326,
+        "p95": 60.93787039965391,
+        "p99": 62.992322639822966,
+        "max": 74.62381399981678,
+        "mean": 44.918050288932434
+      },
+      "send_to_receive_estimate_ms": {
+        "count": 341,
+        "missing": 12,
+        "min": 25.443453999236226,
+        "p50": 41.58188650012016,
+        "p95": 2129.2238215003163,
+        "p99": 3019.228007499875,
+        "max": 4422.116932999343,
+        "mean": 374.79586533603975
+      },
+      "publication_to_receive_estimate_ms": {
+        "count": 341,
+        "missing": 12,
+        "min": 59.61177499964833,
+        "p50": 91.45781400054693,
+        "p95": 2166.433967500925,
+        "p99": 3056.462547499688,
+        "max": 4452.08372399956,
+        "mean": 419.70756364100316
+      },
+      "send_to_receive_from_presented_ms": {
+        "count": 293,
+        "missing": 60,
+        "min": 25.443453999236226,
+        "p50": 39.31030750089849,
+        "p95": 624.8686642009758,
+        "p99": 863.3315466613329,
+        "max": 953.9359154999256,
+        "mean": 112.78414808220073
+      },
+      "receive_to_present_ms": {
+        "count": 305,
+        "missing": 48,
+        "min": 3,
+        "p50": 11.0,
+        "p95": 13.99999999999709,
+        "p99": 15.95999999999998,
+        "max": 18.999999999985448,
+        "mean": 10.855737704917889
+      },
+      "receive_to_append_ms": {
+        "count": 0,
+        "missing": 353,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "receive_to_decode_ms": {
+        "count": 349,
+        "missing": 4,
+        "min": 3,
+        "p50": 11.0,
+        "p95": 14.00000000000873,
+        "p99": 17.0,
+        "max": 19,
+        "mean": 11.060171919770731
+      },
+      "receive_to_ack_ms": {
+        "count": 349,
+        "missing": 4,
+        "min": 3,
+        "p50": 11.000000000029104,
+        "p95": 14.600000000011608,
+        "p99": 17.0,
+        "max": 19,
+        "mean": 11.29799426934114
+      },
+      "clock_rtt_ms": {
+        "count": 341,
+        "missing": 12,
+        "min": 39.97257399933005,
+        "p50": 49.97320399992168,
+        "p95": 55.97224099934101,
+        "p99": 55.973721999675035,
+        "max": 55.973721999675035,
+        "mean": 48.027602947148544
+      },
+      "payload_bytes": {
+        "count": 353,
+        "missing": 0,
+        "min": 5623,
+        "p50": 27097.0,
+        "p95": 27688.6,
+        "p99": 28204.880000000005,
+        "max": 30251,
+        "mean": 26842.767705382437
+      },
+      "negative_network_estimates": 0,
+      "payload_length_mismatches": 4
+    }
+  ],
+  "sessions": [
+    {
+      "label": "1",
+      "start_ms": 831.0000000000001,
+      "end_ms": 16392,
+      "duration_s": 15.561,
+      "frames": 147,
+      "packets": 147,
+      "samples": 62,
+      "visible_active_samples": 62,
+      "observed_fps": 9.446693657219972,
+      "payload_mbps": 0.9664165542060279,
+      "age_ms": {
+        "count": 61,
+        "missing": 1,
+        "min": 153.77884200029075,
+        "p50": 243.77884200029075,
+        "p95": 1834.7788420002908,
+        "p99": 2077.3788420002907,
+        "max": 2085.7788420002908,
+        "mean": 587.5165469183236
+      },
+      "presentation_latency_ms": {
+        "count": 145,
+        "missing": 2,
+        "min": 132.77884200029075,
+        "p50": 179.77884200029075,
+        "p95": 1879.3788420002904,
+        "p99": 2091.8588420002907,
+        "max": 2117.7788420002908,
+        "mean": 337.90297993132526
+      },
+      "buffer_ms": {
+        "count": 61,
+        "missing": 1,
+        "min": 0,
+        "p50": 18.552208362764944,
+        "p95": 68.33991663567662,
+        "p99": 193.02623199999977,
+        "max": 289.1067669999998,
+        "mean": 28.719340749433208
+      },
+      "queue_bytes": {
+        "count": 62,
+        "missing": 0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0,
+        "mean": 0.0
+      },
+      "frame_gap_ms": {
+        "count": 146,
+        "missing": 0,
+        "min": 16,
+        "p50": 51.000000000000455,
+        "p95": 150.00000000000136,
+        "p99": 446.750000000003,
+        "max": 2001.9999999999982,
+        "mean": 93.0
+      },
+      "age_over_500_pct": 36.0655737704918,
+      "age_over_1000_pct": 24.59016393442623,
+      "events": {
+        "session_start": 1,
+        "socket_open": 1,
+        "server_ready": 1,
+        "video_waiting": 17,
+        "video_playing": 16,
+        "socket_close": 1,
+        "session_end": 1
+      },
+      "resyncs": [],
+      "longest_gaps": [
+        {
+          "from_s": 10.415000000000003,
+          "to_s": 12.417,
+          "gap_ms": 2001.9999999999982,
+          "cross_session": false
+        },
+        {
+          "from_s": 13.969,
+          "to_s": 14.535,
+          "gap_ms": 566,
+          "cross_session": false
+        },
+        {
+          "from_s": 13.534,
+          "to_s": 13.835,
+          "gap_ms": 301,
+          "cross_session": false
+        },
+        {
+          "from_s": 13.101,
+          "to_s": 13.385,
+          "gap_ms": 284,
+          "cross_session": false
+        },
+        {
+          "from_s": 5.5280000000000005,
+          "to_s": 5.695,
+          "gap_ms": 166.9999999999991,
+          "cross_session": false
+        },
+        {
+          "from_s": 12.801,
+          "to_s": 12.967,
+          "gap_ms": 166,
+          "cross_session": false
+        }
+      ],
+      "dimensions": {
+        "1280x720": 147
+      },
+      "encode_ms": {
+        "count": 147,
+        "missing": 0,
+        "min": 19.029,
+        "p50": 22.332,
+        "p95": 26.165499999999994,
+        "p99": 32.22185999999999,
+        "max": 34.932,
+        "mean": 22.745136054421767
+      },
+      "publication_to_send_ms": {
+        "count": 147,
+        "missing": 0,
+        "min": 85.8342840000987,
+        "p50": 119.67505400069058,
+        "p95": 185.57007790002967,
+        "p99": 846.3687962205613,
+        "max": 1547.83766400069,
+        "mean": 143.16235834019272
+      },
+      "send_to_receive_estimate_ms": {
+        "count": 144,
+        "missing": 3,
+        "min": 19.277724999934435,
+        "p50": 26.85699550062418,
+        "p95": 1361.6941011509828,
+        "p99": 1885.0689774009952,
+        "max": 1986.825579000637,
+        "mean": 158.17743807662433
+      },
+      "publication_to_receive_estimate_ms": {
+        "count": 144,
+        "missing": 3,
+        "min": 117.77884200029075,
+        "p50": 151.77884200029075,
+        "p95": 1610.5788420002905,
+        "p99": 2007.2588420002903,
+        "max": 2101.7788420002908,
+        "mean": 302.0982864447352
+      },
+      "send_to_receive_from_presented_ms": {
+        "count": 145,
+        "missing": 2,
+        "min": 19.277724999934435,
+        "p50": 26.832822000607848,
+        "p95": 1334.5918932009395,
+        "p99": 1884.3145102009935,
+        "max": 1986.825579000637,
+        "mean": 157.23100442092482
+      },
+      "receive_to_present_ms": {
+        "count": 147,
+        "missing": 0,
+        "min": 0.9999999999990905,
+        "p50": 23.0,
+        "p95": 107.1,
+        "p99": 257.5399999999996,
+        "max": 330,
+        "mean": 37.21088435374148
+      },
+      "receive_to_append_ms": {
+        "count": 147,
+        "missing": 0,
+        "min": 0,
+        "p50": 4.0,
+        "p95": 11.69999999999926,
+        "p99": 16.539999999999992,
+        "max": 17.99999999999818,
+        "mean": 5.108843537414956
+      },
+      "receive_to_decode_ms": {
+        "count": 0,
+        "missing": 147,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "receive_to_ack_ms": {
+        "count": 147,
+        "missing": 0,
+        "min": 0,
+        "p50": 4.0,
+        "p95": 11.999999999999455,
+        "p99": 16.539999999999992,
+        "max": 17.99999999999818,
+        "mean": 5.170068027210863
+      },
+      "clock_rtt_ms": {
+        "count": 144,
+        "missing": 3,
+        "min": 42.97592600062512,
+        "p50": 42.97592600062512,
+        "p95": 42.97592600062512,
+        "p99": 42.97592600062512,
+        "max": 42.97592600062512,
+        "mean": 42.97592600062512
+      },
+      "payload_bytes": {
+        "count": 147,
+        "missing": 0,
+        "min": 2993,
+        "p50": 10832.0,
+        "p95": 31001.499999999985,
+        "p99": 32693.539999999997,
+        "max": 33019,
+        "mean": 12787.761904761905
+      },
+      "negative_network_estimates": 0,
+      "payload_length_mismatches": 0,
+      "codec": "h264",
+      "start_reason": "initial",
+      "end_reason": "socket_close_1005",
+      "config": {
+        "codec": "h264",
+        "kbps": 2400,
+        "fps": 20,
+        "semantic": true,
+        "regions": [
+          {
+            "name": "process-A",
+            "x": 0.075,
+            "y": 0.19,
+            "w": 0.275,
+            "h": 0.28,
+            "weight": 6
+          },
+          {
+            "name": "process-B",
+            "x": 0.7,
+            "y": 0.48,
+            "w": 0.18,
+            "h": 0.22,
+            "weight": 4
+          }
+        ]
+      }
+    },
+    {
+      "label": "2",
+      "start_ms": 17395,
+      "end_ms": 23260,
+      "duration_s": 5.865,
+      "frames": 14,
+      "packets": 14,
+      "samples": 23,
+      "visible_active_samples": 23,
+      "observed_fps": 2.3870417732310316,
+      "payload_mbps": 0.22442421142369992,
+      "age_ms": {
+        "count": 21,
+        "missing": 2,
+        "min": 227.66005999967456,
+        "p50": 2066.6600599996746,
+        "p95": 4319.660059999675,
+        "p99": 4520.460059999675,
+        "max": 4570.660059999675,
+        "mean": 2161.041012380627
+      },
+      "presentation_latency_ms": {
+        "count": 12,
+        "missing": 2,
+        "min": 164.66005999967456,
+        "p50": 193.16005999967456,
+        "p95": 1209.3100599996746,
+        "p99": 1216.7900599996747,
+        "max": 1218.6600599996746,
+        "mean": 366.9933933330079
+      },
+      "buffer_ms": {
+        "count": 22,
+        "missing": 1,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 48.73339997821947,
+        "p99": 64.60920644233562,
+        "max": 68.49266638270335,
+        "mean": 7.510445029037333
+      },
+      "queue_bytes": {
+        "count": 23,
+        "missing": 0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0,
+        "mean": 0.0
+      },
+      "frame_gap_ms": {
+        "count": 13,
+        "missing": 0,
+        "min": 49,
+        "p50": 66.0,
+        "p95": 520.7999999999986,
+        "p99": 984.959999999999,
+        "max": 1101,
+        "mean": 154.0
+      },
+      "age_over_500_pct": 80.95238095238095,
+      "age_over_1000_pct": 71.42857142857143,
+      "events": {
+        "session_start": 1,
+        "socket_open": 1,
+        "server_ready": 1,
+        "video_waiting": 5,
+        "video_playing": 4,
+        "video_stalled": 1,
+        "resync": 1,
+        "socket_error": 1,
+        "socket_close": 1,
+        "session_end": 1
+      },
+      "resyncs": [
+        {
+          "at_s": 23.226,
+          "message": "未收到新画面，重新连接"
+        }
+      ],
+      "longest_gaps": [
+        {
+          "from_s": 18.571,
+          "to_s": 19.672,
+          "gap_ms": 1101,
+          "cross_session": false
+        },
+        {
+          "from_s": 17.971,
+          "to_s": 18.105,
+          "gap_ms": 134,
+          "cross_session": false
+        },
+        {
+          "from_s": 18.438,
+          "to_s": 18.571,
+          "gap_ms": 133,
+          "cross_session": false
+        },
+        {
+          "from_s": 18.205000000000005,
+          "to_s": 18.322,
+          "gap_ms": 116.99999999999636,
+          "cross_session": false
+        },
+        {
+          "from_s": 17.721,
+          "to_s": 17.804000000000002,
+          "gap_ms": 83.00000000000364,
+          "cross_session": false
+        },
+        {
+          "from_s": 18.371,
+          "to_s": 18.438,
+          "gap_ms": 67,
+          "cross_session": false
+        }
+      ],
+      "dimensions": {
+        "1280x720": 14
+      },
+      "encode_ms": {
+        "count": 14,
+        "missing": 0,
+        "min": 18.357,
+        "p50": 24.2955,
+        "p95": 36.50305,
+        "p99": 37.86700999999999,
+        "max": 38.208,
+        "mean": 26.718999999999998
+      },
+      "publication_to_send_ms": {
+        "count": 14,
+        "missing": 0,
+        "min": 90.28384199924767,
+        "p50": 128.11991949938238,
+        "p95": 153.9200390496291,
+        "p99": 157.1891038103588,
+        "max": 158.0063700005412,
+        "mean": 127.66040871385485
+      },
+      "send_to_receive_estimate_ms": {
+        "count": 11,
+        "missing": 3,
+        "min": 27.40153400041163,
+        "p50": 38.94035300053656,
+        "p95": 1061.2152909999713,
+        "p99": 1084.1462805999442,
+        "max": 1089.8790279999375,
+        "mean": 222.82531209103763
+      },
+      "publication_to_receive_estimate_ms": {
+        "count": 11,
+        "missing": 3,
+        "min": 148.66005999967456,
+        "p50": 177.66005999967456,
+        "p95": 1175.1600599996746,
+        "p99": 1200.3600599996746,
+        "max": 1206.6600599996746,
+        "mean": 354.66005999967456
+      },
+      "send_to_receive_from_presented_ms": {
+        "count": 12,
+        "missing": 2,
+        "min": 27.40153400041163,
+        "p50": 37.76956550032082,
+        "p95": 1058.3489172999746,
+        "p99": 1083.573005859945,
+        "max": 1089.8790279999375,
+        "mean": 206.78788758348674
+      },
+      "receive_to_present_ms": {
+        "count": 14,
+        "missing": 0,
+        "min": 6.000000000003638,
+        "p50": 29.0,
+        "p95": 60.8,
+        "p99": 64.96,
+        "max": 66,
+        "mean": 32.35714285714312
+      },
+      "receive_to_append_ms": {
+        "count": 14,
+        "missing": 0,
+        "min": 0,
+        "p50": 4.5,
+        "p95": 9.350000000002364,
+        "p99": 9.870000000000472,
+        "max": 10,
+        "mean": 4.642857142857403
+      },
+      "receive_to_decode_ms": {
+        "count": 0,
+        "missing": 14,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "receive_to_ack_ms": {
+        "count": 14,
+        "missing": 0,
+        "min": 0,
+        "p50": 4.5,
+        "p95": 9.350000000002364,
+        "p99": 9.870000000000472,
+        "max": 10,
+        "mean": 4.714285714285974
+      },
+      "clock_rtt_ms": {
+        "count": 11,
+        "missing": 3,
+        "min": 38.98133400082588,
+        "p50": 38.98133400082588,
+        "p95": 38.98133400082588,
+        "p99": 38.98133400082588,
+        "max": 38.98133400082588,
+        "mean": 38.98133400082588
+      },
+      "payload_bytes": {
+        "count": 14,
+        "missing": 0,
+        "min": 2502,
+        "p50": 10330.5,
+        "p95": 25245.25,
+        "p99": 27603.449999999997,
+        "max": 28193,
+        "mean": 11752.214285714286
+      },
+      "negative_network_estimates": 0,
+      "payload_length_mismatches": 0,
+      "codec": "h264",
+      "start_reason": "automatic_reconnect",
+      "end_reason": "socket_close_1006",
+      "config": {
+        "codec": "h264",
+        "kbps": 2400,
+        "fps": 20,
+        "semantic": true,
+        "regions": [
+          {
+            "name": "process-A",
+            "x": 0.075,
+            "y": 0.19,
+            "w": 0.275,
+            "h": 0.28,
+            "weight": 6
+          },
+          {
+            "name": "process-B",
+            "x": 0.7,
+            "y": 0.48,
+            "w": 0.18,
+            "h": 0.22,
+            "weight": 4
+          }
+        ]
+      }
+    },
+    {
+      "label": "3",
+      "start_ms": 24261,
+      "end_ms": 86047,
+      "duration_s": 61.786,
+      "frames": 701,
+      "packets": 707,
+      "samples": 247,
+      "visible_active_samples": 247,
+      "observed_fps": 11.345612274625319,
+      "payload_mbps": 1.1847354416858187,
+      "age_ms": {
+        "count": 245,
+        "missing": 2,
+        "min": 137.7333244998008,
+        "p50": 250.7443374991417,
+        "p95": 1556.5809964992102,
+        "p99": 2372.499596498907,
+        "max": 2783.4995964989066,
+        "mean": 456.8566491688697
+      },
+      "presentation_latency_ms": {
+        "count": 699,
+        "missing": 2,
+        "min": 125.7333244998008,
+        "p50": 195.7443374991417,
+        "p95": 1027.265896500275,
+        "p99": 1950.8595964989063,
+        "max": 2752.4995964989066,
+        "mean": 302.5728900044709
+      },
+      "buffer_ms": {
+        "count": 245,
+        "missing": 2,
+        "min": 0,
+        "p50": 30.03595796820857,
+        "p95": 93.75914186679424,
+        "p99": 131.05447464455912,
+        "max": 247.89241813339657,
+        "mean": 33.641491435849446
+      },
+      "queue_bytes": {
+        "count": 247,
+        "missing": 0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 5550.119999999918,
+        "max": 33132,
+        "mean": 217.5748987854251
+      },
+      "frame_gap_ms": {
+        "count": 700,
+        "missing": 0,
+        "min": 17,
+        "p50": 51.0,
+        "p95": 151.0,
+        "p99": 552.6799999999904,
+        "max": 1785.0000000000073,
+        "mean": 87.30714285714286
+      },
+      "age_over_500_pct": 21.224489795918366,
+      "age_over_1000_pct": 12.653061224489797,
+      "events": {
+        "session_start": 1,
+        "socket_open": 1,
+        "server_ready": 1,
+        "video_waiting": 73,
+        "video_playing": 70,
+        "export": 1,
+        "controls_changed": 1,
+        "session_end": 1
+      },
+      "resyncs": [],
+      "longest_gaps": [
+        {
+          "from_s": 63.657,
+          "to_s": 65.44200000000001,
+          "gap_ms": 1785.0000000000073,
+          "cross_session": false
+        },
+        {
+          "from_s": 84.057,
+          "to_s": 85.474,
+          "gap_ms": 1417,
+          "cross_session": false
+        },
+        {
+          "from_s": 68.394,
+          "to_s": 69.528,
+          "gap_ms": 1134,
+          "cross_session": false
+        },
+        {
+          "from_s": 72.397,
+          "to_s": 73.44800000000001,
+          "gap_ms": 1051.0000000000146,
+          "cross_session": false
+        },
+        {
+          "from_s": 77.935,
+          "to_s": 78.952,
+          "gap_ms": 1017,
+          "cross_session": false
+        },
+        {
+          "from_s": 65.675,
+          "to_s": 66.542,
+          "gap_ms": 867,
+          "cross_session": false
+        }
+      ],
+      "dimensions": {
+        "1280x720": 707
+      },
+      "encode_ms": {
+        "count": 707,
+        "missing": 0,
+        "min": 19.184,
+        "p50": 22.61,
+        "p95": 29.8752,
+        "p99": 35.39353999999999,
+        "max": 40.11,
+        "mean": 23.41020084865629
+      },
+      "publication_to_send_ms": {
+        "count": 707,
+        "missing": 0,
+        "min": 90.81087500043213,
+        "p50": 118.56252999976277,
+        "p95": 195.93213329985738,
+        "p99": 469.72944614075107,
+        "max": 1446.0482829995453,
+        "mean": 134.17503410185486
+      },
+      "send_to_receive_estimate_ms": {
+        "count": 704,
+        "missing": 3,
+        "min": 18.54839349910617,
+        "p50": 35.87252999935299,
+        "p95": 824.6773585012184,
+        "p99": 1730.0013683093744,
+        "max": 2548.20671049878,
+        "mean": 135.83520282614734
+      },
+      "publication_to_receive_estimate_ms": {
+        "count": 704,
+        "missing": 3,
+        "min": 117.90659650042653,
+        "p50": 156.7443374991417,
+        "p95": 1042.4495964989069,
+        "p99": 1903.5795964989084,
+        "max": 2708.4995964989066,
+        "mean": 270.08338544690264
+      },
+      "send_to_receive_from_presented_ms": {
+        "count": 699,
+        "missing": 8,
+        "min": 18.54839349910617,
+        "p50": 35.78250149823725,
+        "p95": 762.4295586006716,
+        "p99": 1619.291053960112,
+        "max": 2548.20671049878,
+        "mean": 128.75230853521236
+      },
+      "receive_to_present_ms": {
+        "count": 701,
+        "missing": 6,
+        "min": 0,
+        "p50": 28.000000000007276,
+        "p95": 99.0,
+        "p99": 177.0,
+        "max": 409,
+        "mean": 39.566333808844526
+      },
+      "receive_to_append_ms": {
+        "count": 707,
+        "missing": 0,
+        "min": 0.0,
+        "p50": 3.0,
+        "p95": 12.0,
+        "p99": 14.0,
+        "max": 17.000000000014552,
+        "mean": 4.207920792079218
+      },
+      "receive_to_decode_ms": {
+        "count": 0,
+        "missing": 707,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "receive_to_ack_ms": {
+        "count": 707,
+        "missing": 0,
+        "min": 0.0,
+        "p50": 3.0,
+        "p95": 12.0,
+        "p99": 14.93999999999994,
+        "max": 17.000000000014552,
+        "mean": 4.237623762376273
+      },
+      "clock_rtt_ms": {
+        "count": 704,
+        "missing": 3,
+        "min": 40.97762900032103,
+        "p50": 44.96853700094289,
+        "p95": 48.97598100081086,
+        "p99": 48.97598100081086,
+        "max": 48.97598100081086,
+        "mean": 44.40725958602553
+      },
+      "payload_bytes": {
+        "count": 707,
+        "missing": 0,
+        "min": 2092,
+        "p50": 10919.0,
+        "p95": 32827.9,
+        "p99": 33179.76,
+        "max": 33405,
+        "mean": 12942.019801980197
+      },
+      "negative_network_estimates": 0,
+      "payload_length_mismatches": 0,
+      "codec": "h264",
+      "start_reason": "automatic_reconnect",
+      "end_reason": "user_start",
+      "config": {
+        "codec": "h264",
+        "kbps": 2400,
+        "fps": 20,
+        "semantic": true,
+        "regions": [
+          {
+            "name": "process-A",
+            "x": 0.075,
+            "y": 0.19,
+            "w": 0.275,
+            "h": 0.28,
+            "weight": 6
+          },
+          {
+            "name": "process-B",
+            "x": 0.7,
+            "y": 0.48,
+            "w": 0.18,
+            "h": 0.22,
+            "weight": 4
+          }
+        ]
+      }
+    },
+    {
+      "label": "4",
+      "start_ms": 86048,
+      "end_ms": 107613,
+      "duration_s": 21.565,
+      "frames": 118,
+      "packets": 132,
+      "samples": 86,
+      "visible_active_samples": 86,
+      "observed_fps": 5.471829353118479,
+      "payload_mbps": 1.3427813586830513,
+      "age_ms": {
+        "count": 84,
+        "missing": 2,
+        "min": 101.10126050002873,
+        "p50": 219.60126050002873,
+        "p95": 3834.111774999647,
+        "p99": 4667.281774999648,
+        "max": 4875.611774999648,
+        "mean": 890.4871214047251
+      },
+      "presentation_latency_ms": {
+        "count": 116,
+        "missing": 2,
+        "min": 70.61177499964833,
+        "p50": 101.10126050002873,
+        "p95": 527.7078140005469,
+        "p99": 838.788680849783,
+        "max": 942.4578140005469,
+        "mean": 154.46343297856572
+      },
+      "buffer_ms": {
+        "count": 0,
+        "missing": 86,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "queue_bytes": {
+        "count": 86,
+        "missing": 0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 4111.5000000001555,
+        "max": 27410,
+        "mean": 318.72093023255815
+      },
+      "frame_gap_ms": {
+        "count": 117,
+        "missing": 0,
+        "min": 5,
+        "p50": 121.0,
+        "p95": 170.60000000001162,
+        "p99": 989.400000000002,
+        "max": 2546,
+        "mean": 146.35042735042734
+      },
+      "age_over_500_pct": 34.523809523809526,
+      "age_over_1000_pct": 27.38095238095238,
+      "events": {
+        "session_start": 1,
+        "socket_open": 1,
+        "server_ready": 1,
+        "stale_frame_dropped": 13,
+        "resync": 1,
+        "socket_error": 1,
+        "socket_close": 1,
+        "session_end": 1
+      },
+      "resyncs": [
+        {
+          "at_s": 107.51,
+          "message": "Invalid JPEG bounds"
+        }
+      ],
+      "longest_gaps": [
+        {
+          "from_s": 100.424,
+          "to_s": 102.97,
+          "gap_ms": 2546,
+          "cross_session": false
+        },
+        {
+          "from_s": 87.388,
+          "to_s": 88.471,
+          "gap_ms": 1083,
+          "cross_session": false
+        },
+        {
+          "from_s": 102.97,
+          "to_s": 103.468,
+          "gap_ms": 498,
+          "cross_session": false
+        },
+        {
+          "from_s": 94.825,
+          "to_s": 95.016,
+          "gap_ms": 191,
+          "cross_session": false
+        },
+        {
+          "from_s": 95.31,
+          "to_s": 95.497,
+          "gap_ms": 187,
+          "cross_session": false
+        },
+        {
+          "from_s": 96.491,
+          "to_s": 96.664,
+          "gap_ms": 173,
+          "cross_session": false
+        }
+      ],
+      "dimensions": {
+        "640x360": 132
+      },
+      "encode_ms": {
+        "count": 132,
+        "missing": 0,
+        "min": 19.954,
+        "p50": 20.631500000000003,
+        "p95": 21.524049999999992,
+        "p99": 24.770149999999997,
+        "max": 41.204,
+        "mean": 20.74471212121212
+      },
+      "publication_to_send_ms": {
+        "count": 132,
+        "missing": 0,
+        "min": 27.51986400038004,
+        "p50": 45.43038100004196,
+        "p95": 61.42040770007297,
+        "p99": 63.15267809947952,
+        "max": 74.62381399981678,
+        "mean": 45.484821015136376
+      },
+      "send_to_receive_estimate_ms": {
+        "count": 130,
+        "missing": 2,
+        "min": 25.443453999236226,
+        "p50": 44.23653899971396,
+        "p95": 1341.635845249332,
+        "p99": 1939.3980680698335,
+        "max": 4194.387554999441,
+        "mean": 260.3150309347046
+      },
+      "publication_to_receive_estimate_ms": {
+        "count": 130,
+        "missing": 2,
+        "min": 59.61177499964833,
+        "p50": 92.09065050072968,
+        "p95": 1381.211774999648,
+        "p99": 1976.0717749996475,
+        "max": 4246.611774999648,
+        "mean": 305.92437780392
+      },
+      "send_to_receive_from_presented_ms": {
+        "count": 116,
+        "missing": 16,
+        "min": 25.443453999236226,
+        "p50": 43.383047999828705,
+        "p95": 467.7201475002803,
+        "p99": 785.2380323993042,
+        "max": 890.7897420004156,
+        "mean": 97.84710950444611
+      },
+      "receive_to_present_ms": {
+        "count": 118,
+        "missing": 14,
+        "min": 3,
+        "p50": 11.0,
+        "p95": 14.0,
+        "p99": 16.83,
+        "max": 18.999999999985448,
+        "mean": 11.033898305084007
+      },
+      "receive_to_append_ms": {
+        "count": 0,
+        "missing": 132,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "receive_to_decode_ms": {
+        "count": 131,
+        "missing": 1,
+        "min": 3,
+        "p50": 11.0,
+        "p95": 15.0,
+        "p99": 18.39999999998979,
+        "max": 19,
+        "mean": 11.221374045800971
+      },
+      "receive_to_ack_ms": {
+        "count": 131,
+        "missing": 1,
+        "min": 3,
+        "p50": 12.0,
+        "p95": 15.5,
+        "p99": 18.69999999999417,
+        "max": 19,
+        "mean": 11.480916030533907
+      },
+      "clock_rtt_ms": {
+        "count": 130,
+        "missing": 2,
+        "min": 39.97257399933005,
+        "p50": 42.9738710001111,
+        "p95": 49.970351999625564,
+        "p99": 54.97872200050915,
+        "max": 54.97872200050915,
+        "mean": 43.8811371922662
+      },
+      "payload_bytes": {
+        "count": 132,
+        "missing": 0,
+        "min": 24820,
+        "p50": 27398.5,
+        "p95": 27816.5,
+        "p99": 29626.44,
+        "max": 30251,
+        "mean": 27421.477272727272
+      },
+      "negative_network_estimates": 0,
+      "payload_length_mismatches": 1,
+      "codec": "jpeg",
+      "start_reason": "user_start",
+      "end_reason": "socket_close_1006",
+      "config": {
+        "codec": "jpeg",
+        "kbps": 2400,
+        "fps": 20,
+        "semantic": true,
+        "regions": [
+          {
+            "name": "process-A",
+            "x": 0.075,
+            "y": 0.19,
+            "w": 0.275,
+            "h": 0.28,
+            "weight": 6
+          },
+          {
+            "name": "process-B",
+            "x": 0.7,
+            "y": 0.48,
+            "w": 0.18,
+            "h": 0.22,
+            "weight": 4
+          }
+        ]
+      }
+    },
+    {
+      "label": "5",
+      "start_ms": 108590,
+      "end_ms": 112597.00000000001,
+      "duration_s": 4.007000000000015,
+      "frames": 23,
+      "packets": 23,
+      "samples": 16,
+      "visible_active_samples": 16,
+      "observed_fps": 5.739955078612407,
+      "payload_mbps": 1.248021961567253,
+      "age_ms": {
+        "count": 10,
+        "missing": 6,
+        "min": 147.1724445000291,
+        "p50": 193.1724445000291,
+        "p95": 925.0597644995897,
+        "p99": 931.8997644995898,
+        "max": 933.6097644995898,
+        "mean": 393.93483649976554
+      },
+      "presentation_latency_ms": {
+        "count": 21,
+        "missing": 2,
+        "min": 85.17244450002909,
+        "p50": 112.6097644995898,
+        "p95": 909.6097644995898,
+        "p99": 981.6097644995898,
+        "max": 999.6097644995898,
+        "mean": 331.2854540236294
+      },
+      "buffer_ms": {
+        "count": 0,
+        "missing": 16,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "queue_bytes": {
+        "count": 16,
+        "missing": 0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0,
+        "mean": 0.0
+      },
+      "frame_gap_ms": {
+        "count": 22,
+        "missing": 0,
+        "min": 6,
+        "p50": 93.0,
+        "p95": 133.85,
+        "p99": 841.8399999999992,
+        "max": 1030,
+        "mean": 120.18181818181819
+      },
+      "age_over_500_pct": 30.0,
+      "age_over_1000_pct": 0.0,
+      "events": {
+        "session_start": 1,
+        "socket_open": 1,
+        "server_ready": 1,
+        "session_end": 1
+      },
+      "resyncs": [],
+      "longest_gaps": [
+        {
+          "from_s": 110.444,
+          "to_s": 111.474,
+          "gap_ms": 1030,
+          "cross_session": false
+        },
+        {
+          "from_s": 111.93,
+          "to_s": 112.064,
+          "gap_ms": 134,
+          "cross_session": false
+        },
+        {
+          "from_s": 110.074,
+          "to_s": 110.205,
+          "gap_ms": 131,
+          "cross_session": false
+        },
+        {
+          "from_s": 111.802,
+          "to_s": 111.93,
+          "gap_ms": 128,
+          "cross_session": false
+        },
+        {
+          "from_s": 110.319,
+          "to_s": 110.444,
+          "gap_ms": 125,
+          "cross_session": false
+        },
+        {
+          "from_s": 112.177,
+          "to_s": 112.298,
+          "gap_ms": 121,
+          "cross_session": false
+        }
+      ],
+      "dimensions": {
+        "640x360": 23
+      },
+      "encode_ms": {
+        "count": 23,
+        "missing": 0,
+        "min": 19.928,
+        "p50": 20.597,
+        "p95": 21.8171,
+        "p99": 25.263460000000002,
+        "max": 26.211,
+        "mean": 20.73295652173913
+      },
+      "publication_to_send_ms": {
+        "count": 23,
+        "missing": 0,
+        "min": 31.347907999530435,
+        "p50": 44.05190600082278,
+        "p95": 57.585349100641906,
+        "p99": 60.566408199891455,
+        "max": 61.34755999967456,
+        "mean": 44.978825130459406
+      },
+      "send_to_receive_estimate_ms": {
+        "count": 21,
+        "missing": 2,
+        "min": 28.28546749986708,
+        "p50": 47.234116500243545,
+        "p95": 844.7622205000371,
+        "p99": 932.101176499948,
+        "max": 953.9359154999256,
+        "mean": 275.8171626903294
+      },
+      "publication_to_receive_estimate_ms": {
+        "count": 21,
+        "missing": 2,
+        "min": 73.17244450002909,
+        "p50": 99.6097644995898,
+        "p95": 899.6097644995898,
+        "p99": 970.0097644995899,
+        "max": 987.6097644995898,
+        "mean": 321.4491359283704
+      },
+      "send_to_receive_from_presented_ms": {
+        "count": 21,
+        "missing": 2,
+        "min": 28.28546749986708,
+        "p50": 47.2341165002581,
+        "p95": 844.7622205000225,
+        "p99": 932.101176499945,
+        "max": 953.9359154999256,
+        "mean": 275.55824269034963
+      },
+      "receive_to_present_ms": {
+        "count": 23,
+        "missing": 0,
+        "min": 5.000000000014552,
+        "p50": 11.0,
+        "p95": 12.899999999999999,
+        "p99": 13.0,
+        "max": 13,
+        "mean": 10.173913043479526
+      },
+      "receive_to_append_ms": {
+        "count": 0,
+        "missing": 23,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "receive_to_decode_ms": {
+        "count": 23,
+        "missing": 0,
+        "min": 5.000000000014552,
+        "p50": 11.0,
+        "p95": 12.0,
+        "p99": 12.780000000000001,
+        "max": 13,
+        "mean": 10.130434782609962
+      },
+      "receive_to_ack_ms": {
+        "count": 23,
+        "missing": 0,
+        "min": 5.000000000014552,
+        "p50": 11.0,
+        "p95": 12.899999999999999,
+        "p99": 13.0,
+        "max": 13,
+        "mean": 10.39130434782672
+      },
+      "clock_rtt_ms": {
+        "count": 21,
+        "missing": 2,
+        "min": 53.970332998767844,
+        "p50": 55.97224099934101,
+        "p95": 55.97224099934101,
+        "p99": 55.97224099934101,
+        "max": 55.97224099934101,
+        "mean": 55.018951475258554
+      },
+      "payload_bytes": {
+        "count": 23,
+        "missing": 0,
+        "min": 27008,
+        "p50": 27209.0,
+        "p95": 27303.5,
+        "p99": 27308.68,
+        "max": 27310,
+        "mean": 27178.391304347828
+      },
+      "negative_network_estimates": 0,
+      "payload_length_mismatches": 0,
+      "codec": "jpeg",
+      "start_reason": "regions_changed",
+      "end_reason": "user_start",
+      "config": {
+        "codec": "jpeg",
+        "kbps": 2400,
+        "fps": 20,
+        "semantic": true,
+        "regions": [
+          {
+            "name": "process-A",
+            "x": 0.3780160857908847,
+            "y": 0.45278522490318734,
+            "w": 0.1474530831099196,
+            "h": 0.40035746201966044,
+            "weight": 6
+          },
+          {
+            "name": "process-B",
+            "x": 0.7,
+            "y": 0.48,
+            "w": 0.18,
+            "h": 0.22,
+            "weight": 4
+          }
+        ]
+      }
+    },
+    {
+      "label": "6",
+      "start_ms": 112597.00000000001,
+      "end_ms": 117830,
+      "duration_s": 5.232999999999985,
+      "frames": 6,
+      "packets": 15,
+      "samples": 21,
+      "visible_active_samples": 21,
+      "observed_fps": 1.1465698452130741,
+      "payload_mbps": 0.5945927766099768,
+      "age_ms": {
+        "count": 19,
+        "missing": 2,
+        "min": 159.8884500004351,
+        "p50": 2185.888450000435,
+        "p95": 4208.656862499564,
+        "p99": 4389.376862499565,
+        "max": 4434.556862499565,
+        "mean": 2195.8538217107325
+      },
+      "presentation_latency_ms": {
+        "count": 4,
+        "missing": 2,
+        "min": 79.88845000043511,
+        "p50": 89.88845000043511,
+        "p95": 96.58845000043512,
+        "p99": 96.82845000043511,
+        "max": 96.88845000043511,
+        "mean": 89.13845000043511
+      },
+      "buffer_ms": {
+        "count": 0,
+        "missing": 21,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "queue_bytes": {
+        "count": 21,
+        "missing": 0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0,
+        "mean": 0.0
+      },
+      "frame_gap_ms": {
+        "count": 5,
+        "missing": 0,
+        "min": 57,
+        "p50": 118.0,
+        "p95": 120.8,
+        "p99": 120.96,
+        "max": 121,
+        "mean": 106.6
+      },
+      "age_over_500_pct": 84.21052631578948,
+      "age_over_1000_pct": 73.6842105263158,
+      "events": {
+        "session_start": 1,
+        "socket_open": 1,
+        "server_ready": 1,
+        "stale_frame_dropped": 8,
+        "resync": 1,
+        "socket_error": 1,
+        "socket_close": 1,
+        "session_end": 1
+      },
+      "resyncs": [
+        {
+          "at_s": 117.784,
+          "message": "Invalid JPEG bounds"
+        }
+      ],
+      "longest_gaps": [
+        {
+          "from_s": 113.064,
+          "to_s": 113.185,
+          "gap_ms": 121,
+          "cross_session": false
+        },
+        {
+          "from_s": 113.302,
+          "to_s": 113.422,
+          "gap_ms": 120,
+          "cross_session": false
+        },
+        {
+          "from_s": 112.946,
+          "to_s": 113.064,
+          "gap_ms": 118,
+          "cross_session": false
+        },
+        {
+          "from_s": 113.185,
+          "to_s": 113.302,
+          "gap_ms": 117,
+          "cross_session": false
+        },
+        {
+          "from_s": 112.889,
+          "to_s": 112.946,
+          "gap_ms": 57,
+          "cross_session": false
+        }
+      ],
+      "dimensions": {
+        "640x360": 15
+      },
+      "encode_ms": {
+        "count": 15,
+        "missing": 0,
+        "min": 19.973,
+        "p50": 20.61,
+        "p95": 21.0947,
+        "p99": 21.23414,
+        "max": 21.269,
+        "mean": 20.519466666666666
+      },
+      "publication_to_send_ms": {
+        "count": 15,
+        "missing": 0,
+        "min": 27.801965000107884,
+        "p50": 42.9376880005002,
+        "p95": 55.66864070016891,
+        "p99": 55.78957773987204,
+        "max": 55.81981199979782,
+        "mean": 41.56550333338479
+      },
+      "send_to_receive_estimate_ms": {
+        "count": 13,
+        "missing": 2,
+        "min": 39.51029200106859,
+        "p50": 1931.219957999885,
+        "p95": 2945.349364899099,
+        "p99": 2982.22559337914,
+        "max": 2991.44465049915,
+        "mean": 1594.6498924615578
+      },
+      "publication_to_receive_estimate_ms": {
+        "count": 13,
+        "missing": 2,
+        "min": 69.88845000043511,
+        "p50": 1982.8884500004351,
+        "p95": 2983.556862499565,
+        "p99": 3014.7568624995647,
+        "max": 3022.556862499565,
+        "mean": 1635.7864230770904
+      },
+      "send_to_receive_from_presented_ms": {
+        "count": 4,
+        "missing": 11,
+        "min": 39.51029200106859,
+        "p50": 40.16259850002825,
+        "p95": 41.86273600021377,
+        "p99": 42.04173520030454,
+        "max": 42.08648500032723,
+        "mean": 40.48049350036308
+      },
+      "receive_to_present_ms": {
+        "count": 6,
+        "missing": 9,
+        "min": 10,
+        "p50": 10.0,
+        "p95": 11.0,
+        "p99": 11.0,
+        "max": 11,
+        "mean": 10.333333333333334
+      },
+      "receive_to_append_ms": {
+        "count": 0,
+        "missing": 15,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "receive_to_decode_ms": {
+        "count": 14,
+        "missing": 1,
+        "min": 9,
+        "p50": 11.5,
+        "p95": 14.35,
+        "p99": 14.87,
+        "max": 15,
+        "mean": 11.571428571426493
+      },
+      "receive_to_ack_ms": {
+        "count": 14,
+        "missing": 1,
+        "min": 9,
+        "p50": 11.5,
+        "p95": 14.35,
+        "p99": 14.87,
+        "max": 15,
+        "mean": 11.785714285711167
+      },
+      "clock_rtt_ms": {
+        "count": 13,
+        "missing": 2,
+        "min": 42.97012900002301,
+        "p50": 55.973721999675035,
+        "p95": 55.973721999675035,
+        "p99": 55.973721999675035,
+        "max": 55.973721999675035,
+        "mean": 51.97261646132056
+      },
+      "payload_bytes": {
+        "count": 15,
+        "missing": 0,
+        "min": 9219,
+        "p50": 27116.0,
+        "p95": 27173.3,
+        "p99": 27173.86,
+        "max": 27174,
+        "mean": 25929.2
+      },
+      "negative_network_estimates": 0,
+      "payload_length_mismatches": 1,
+      "codec": "jpeg",
+      "start_reason": "user_start",
+      "end_reason": "socket_close_1006",
+      "config": {
+        "codec": "jpeg",
+        "kbps": 2400,
+        "fps": 20,
+        "semantic": true,
+        "regions": [
+          {
+            "name": "process-A",
+            "x": 0.3780160857908847,
+            "y": 0.45278522490318734,
+            "w": 0.1474530831099196,
+            "h": 0.40035746201966044,
+            "weight": 6
+          },
+          {
+            "name": "process-B",
+            "x": 0.7,
+            "y": 0.48,
+            "w": 0.18,
+            "h": 0.22,
+            "weight": 4
+          }
+        ]
+      }
+    },
+    {
+      "label": "7",
+      "start_ms": 118832.00000000001,
+      "end_ms": 130151.00000000001,
+      "duration_s": 11.319,
+      "frames": 63,
+      "packets": 69,
+      "samples": 45,
+      "visible_active_samples": 45,
+      "observed_fps": 5.565862708719852,
+      "payload_mbps": 1.276203904938599,
+      "age_ms": {
+        "count": 43,
+        "missing": 2,
+        "min": 87.90570249967277,
+        "p50": 178.50268350169063,
+        "p95": 3279.966337499767,
+        "p99": 3701.646337499767,
+        "max": 3807.0663374997675,
+        "mean": 807.8460341977865
+      },
+      "presentation_latency_ms": {
+        "count": 61,
+        "missing": 2,
+        "min": 74.90570249967277,
+        "p50": 91.06633749976754,
+        "p95": 109.06633749976754,
+        "p99": 118.44087590053675,
+        "max": 126.50268350169063,
+        "mean": 93.01992753306862
+      },
+      "buffer_ms": {
+        "count": 0,
+        "missing": 45,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "queue_bytes": {
+        "count": 45,
+        "missing": 0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0,
+        "mean": 0.0
+      },
+      "frame_gap_ms": {
+        "count": 62,
+        "missing": 0,
+        "min": 34,
+        "p50": 117.99999999998545,
+        "p95": 129.79999999999998,
+        "p99": 134.17000000000567,
+        "max": 136.00000000001455,
+        "mean": 116.38709677419355
+      },
+      "age_over_500_pct": 32.55813953488372,
+      "age_over_1000_pct": 27.906976744186046,
+      "events": {
+        "session_start": 1,
+        "socket_open": 1,
+        "server_ready": 1,
+        "stale_frame_dropped": 5,
+        "resync": 1,
+        "socket_error": 1,
+        "socket_close": 1,
+        "session_end": 1
+      },
+      "resyncs": [
+        {
+          "at_s": 130.073,
+          "message": "Invalid JPEG bounds"
+        }
+      ],
+      "longest_gaps": [
+        {
+          "from_s": 121.223,
+          "to_s": 121.35900000000001,
+          "gap_ms": 136.00000000001455,
+          "cross_session": false
+        },
+        {
+          "from_s": 125.538,
+          "to_s": 125.671,
+          "gap_ms": 133,
+          "cross_session": false
+        },
+        {
+          "from_s": 119.311,
+          "to_s": 119.443,
+          "gap_ms": 132,
+          "cross_session": false
+        },
+        {
+          "from_s": 125.777,
+          "to_s": 125.907,
+          "gap_ms": 130,
+          "cross_session": false
+        },
+        {
+          "from_s": 119.555,
+          "to_s": 119.681,
+          "gap_ms": 126,
+          "cross_session": false
+        },
+        {
+          "from_s": 123.071,
+          "to_s": 123.19500000000002,
+          "gap_ms": 124.00000000001455,
+          "cross_session": false
+        }
+      ],
+      "dimensions": {
+        "640x360": 69
+      },
+      "encode_ms": {
+        "count": 69,
+        "missing": 0,
+        "min": 19.884,
+        "p50": 20.546,
+        "p95": 21.0728,
+        "p99": 22.664879999999993,
+        "max": 23.317,
+        "mean": 20.440652173913044
+      },
+      "publication_to_send_ms": {
+        "count": 69,
+        "missing": 0,
+        "min": 28.18146700039506,
+        "p50": 44.260275999084115,
+        "p95": 58.827752200141546,
+        "p99": 61.52629323959349,
+        "max": 62.71521000005305,
+        "mean": 44.83319011589755
+      },
+      "send_to_receive_estimate_ms": {
+        "count": 67,
+        "missing": 2,
+        "min": 31.40643149986863,
+        "p50": 36.882483499124646,
+        "p95": 2791.5860062994057,
+        "p99": 3043.427548500337,
+        "max": 3054.4481955002993,
+        "mean": 290.3118029480327
+      },
+      "publication_to_receive_estimate_ms": {
+        "count": 67,
+        "missing": 2,
+        "min": 64.06633749976754,
+        "p50": 81.06633749976754,
+        "p95": 2831.666337499767,
+        "p99": 3082.1263374997675,
+        "max": 3088.0663374997675,
+        "mean": 334.87482991814613
+      },
+      "send_to_receive_from_presented_ms": {
+        "count": 61,
+        "missing": 8,
+        "min": 31.40643149986863,
+        "p50": 36.52449850179255,
+        "p95": 44.929268499836326,
+        "p99": 51.875945700326696,
+        "max": 55.66834650187229,
+        "mean": 37.48104364785283
+      },
+      "receive_to_present_ms": {
+        "count": 63,
+        "missing": 6,
+        "min": 7,
+        "p50": 11.0,
+        "p95": 13.000000000014552,
+        "p99": 14.380000000000003,
+        "max": 15,
+        "mean": 10.825396825396595
+      },
+      "receive_to_append_ms": {
+        "count": 0,
+        "missing": 69,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "receive_to_decode_ms": {
+        "count": 68,
+        "missing": 1,
+        "min": 7,
+        "p50": 11.0,
+        "p95": 14.000000000009459,
+        "p99": 15.660000000009747,
+        "max": 17,
+        "mean": 11.073529411765135
+      },
+      "receive_to_ack_ms": {
+        "count": 68,
+        "missing": 1,
+        "min": 7,
+        "p50": 11.0,
+        "p95": 14.650000000005091,
+        "p99": 15.660000000009747,
+        "max": 17,
+        "mean": 11.294117647059252
+      },
+      "clock_rtt_ms": {
+        "count": 67,
+        "missing": 2,
+        "min": 45.98466699941491,
+        "p50": 45.98466699941491,
+        "p95": 53.98675899951195,
+        "p99": 53.98675899951195,
+        "max": 53.98675899951195,
+        "mean": 48.66944861146856
+      },
+      "payload_bytes": {
+        "count": 69,
+        "missing": 0,
+        "min": 5623,
+        "p50": 26421.0,
+        "p95": 27299.8,
+        "p99": 27441.0,
+        "max": 27441,
+        "mean": 26169.115942028984
+      },
+      "negative_network_estimates": 0,
+      "payload_length_mismatches": 1,
+      "codec": "jpeg",
+      "start_reason": "automatic_reconnect",
+      "end_reason": "socket_close_1006",
+      "config": {
+        "codec": "jpeg",
+        "kbps": 2400,
+        "fps": 20,
+        "semantic": true,
+        "regions": [
+          {
+            "name": "process-A",
+            "x": 0.3780160857908847,
+            "y": 0.45278522490318734,
+            "w": 0.1474530831099196,
+            "h": 0.40035746201966044,
+            "weight": 6
+          },
+          {
+            "name": "process-B",
+            "x": 0.7,
+            "y": 0.48,
+            "w": 0.18,
+            "h": 0.22,
+            "weight": 4
+          }
+        ]
+      }
+    },
+    {
+      "label": "8",
+      "start_ms": 131152.00000000003,
+      "end_ms": 146394,
+      "duration_s": 15.24199999999997,
+      "frames": 58,
+      "packets": 77,
+      "samples": 61,
+      "visible_active_samples": 61,
+      "observed_fps": 3.805274898307316,
+      "payload_mbps": 1.0683731793727878,
+      "age_ms": {
+        "count": 59,
+        "missing": 2,
+        "min": 86.43396750092506,
+        "p50": 935.0837239995599,
+        "p95": 4222.083723999558,
+        "p99": 4802.08372399956,
+        "max": 4947.08372399956,
+        "mean": 1506.343202864846
+      },
+      "presentation_latency_ms": {
+        "count": 56,
+        "missing": 2,
+        "min": 78.08372399955988,
+        "p50": 106.75884575024247,
+        "p95": 818.1839675009251,
+        "p99": 939.4339675009252,
+        "max": 961.4339675009251,
+        "mean": 271.5759187419234
+      },
+      "buffer_ms": {
+        "count": 0,
+        "missing": 61,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "queue_bytes": {
+        "count": 61,
+        "missing": 0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0,
+        "mean": 0.0
+      },
+      "frame_gap_ms": {
+        "count": 57,
+        "missing": 0,
+        "min": 5,
+        "p50": 114.0,
+        "p95": 424.99999999999756,
+        "p99": 1893.359999999996,
+        "max": 2856,
+        "mean": 177.43859649122808
+      },
+      "age_over_500_pct": 64.40677966101696,
+      "age_over_1000_pct": 49.152542372881356,
+      "events": {
+        "session_start": 1,
+        "socket_open": 1,
+        "server_ready": 1,
+        "stale_frame_dropped": 18,
+        "resync": 1,
+        "socket_error": 1,
+        "socket_close": 1,
+        "session_end": 1
+      },
+      "resyncs": [
+        {
+          "at_s": 146.381,
+          "message": "Invalid JPEG bounds"
+        }
+      ],
+      "longest_gaps": [
+        {
+          "from_s": 137.614,
+          "to_s": 140.47,
+          "gap_ms": 2856,
+          "cross_session": false
+        },
+        {
+          "from_s": 132.364,
+          "to_s": 133.501,
+          "gap_ms": 1137,
+          "cross_session": false
+        },
+        {
+          "from_s": 136.729,
+          "to_s": 137.614,
+          "gap_ms": 885,
+          "cross_session": false
+        },
+        {
+          "from_s": 136.419,
+          "to_s": 136.729,
+          "gap_ms": 310,
+          "cross_session": false
+        },
+        {
+          "from_s": 141.398,
+          "to_s": 141.596,
+          "gap_ms": 198,
+          "cross_session": false
+        },
+        {
+          "from_s": 133.704,
+          "to_s": 133.847,
+          "gap_ms": 143,
+          "cross_session": false
+        }
+      ],
+      "dimensions": {
+        "640x360": 77
+      },
+      "encode_ms": {
+        "count": 77,
+        "missing": 0,
+        "min": 19.873,
+        "p50": 20.554,
+        "p95": 21.570600000000002,
+        "p99": 22.39364,
+        "max": 22.478,
+        "mean": 20.525506493506494
+      },
+      "publication_to_send_ms": {
+        "count": 77,
+        "missing": 0,
+        "min": 27.253383999690413,
+        "p50": 44.661632999777794,
+        "p95": 59.37494719959796,
+        "p99": 62.504645079448814,
+        "max": 63.16865099966526,
+        "mean": 44.37360190907372
+      },
+      "send_to_receive_estimate_ms": {
+        "count": 75,
+        "missing": 2,
+        "min": 31.894102999940515,
+        "p50": 185.28081650100648,
+        "p95": 2213.1297766007483,
+        "p99": 2907.0161666800186,
+        "max": 4422.116932999343,
+        "mean": 621.6524914141496
+      },
+      "publication_to_receive_estimate_ms": {
+        "count": 75,
+        "missing": 2,
+        "min": 67.08372399955988,
+        "p50": 219.43396750092506,
+        "p95": 2254.433967500925,
+        "p99": 2950.6237239995703,
+        "max": 4452.08372399956,
+        "mean": 665.9212781074643
+      },
+      "send_to_receive_from_presented_ms": {
+        "count": 56,
+        "missing": 21,
+        "min": 31.894102999940515,
+        "p50": 48.92002100031823,
+        "p95": 773.9438865003176,
+        "p99": 875.2054975514301,
+        "max": 892.6363665014505,
+        "mean": 215.95540297410636
+      },
+      "receive_to_present_ms": {
+        "count": 58,
+        "missing": 19,
+        "min": 5,
+        "p50": 11.0,
+        "p95": 14.0,
+        "p99": 14.86,
+        "max": 16,
+        "mean": 10.465517241378306
+      },
+      "receive_to_append_ms": {
+        "count": 0,
+        "missing": 77,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "receive_to_decode_ms": {
+        "count": 76,
+        "missing": 1,
+        "min": 5,
+        "p50": 11.0,
+        "p95": 14.0,
+        "p99": 15.25,
+        "max": 16,
+        "mean": 10.763157894736077
+      },
+      "receive_to_ack_ms": {
+        "count": 76,
+        "missing": 1,
+        "min": 5,
+        "p50": 12.0,
+        "p95": 14.0,
+        "p99": 15.25,
+        "max": 16,
+        "mean": 11.013157894737224
+      },
+      "clock_rtt_ms": {
+        "count": 75,
+        "missing": 2,
+        "min": 49.97320399992168,
+        "p50": 50.97942499999772,
+        "p95": 50.97942499999772,
+        "p99": 50.97942499999772,
+        "max": 50.97942499999772,
+        "mean": 50.88551103999062
+      },
+      "payload_bytes": {
+        "count": 77,
+        "missing": 0,
+        "min": 24180,
+        "p50": 26866.0,
+        "p95": 27181.8,
+        "p99": 27410.72,
+        "max": 27451,
+        "mean": 26435.2987012987
+      },
+      "negative_network_estimates": 0,
+      "payload_length_mismatches": 1,
+      "codec": "jpeg",
+      "start_reason": "automatic_reconnect",
+      "end_reason": "socket_close_1006",
+      "config": {
+        "codec": "jpeg",
+        "kbps": 2400,
+        "fps": 20,
+        "semantic": true,
+        "regions": [
+          {
+            "name": "process-A",
+            "x": 0.3780160857908847,
+            "y": 0.45278522490318734,
+            "w": 0.1474530831099196,
+            "h": 0.40035746201966044,
+            "weight": 6
+          },
+          {
+            "name": "process-B",
+            "x": 0.7,
+            "y": 0.48,
+            "w": 0.18,
+            "h": 0.22,
+            "weight": 4
+          }
+        ]
+      }
+    },
+    {
+      "label": "9",
+      "start_ms": 147396.00000000003,
+      "end_ms": 152043,
+      "duration_s": 4.646999999999971,
+      "frames": 37,
+      "packets": 37,
+      "samples": 18,
+      "visible_active_samples": 18,
+      "observed_fps": 7.962126102862111,
+      "payload_mbps": 1.7226322358510975,
+      "age_ms": {
+        "count": 17,
+        "missing": 1,
+        "min": 89.48521099984646,
+        "p50": 144.48521099984646,
+        "p95": 209.88521099984644,
+        "p99": 220.76521099984646,
+        "max": 223.48521099984646,
+        "mean": 149.17374947053545
+      },
+      "presentation_latency_ms": {
+        "count": 35,
+        "missing": 2,
+        "min": 73.83778800070286,
+        "p50": 97.48521099984646,
+        "p95": 112.08521099984645,
+        "p99": 114.14521099984646,
+        "max": 114.48521099984646,
+        "mean": 95.84986485711165
+      },
+      "buffer_ms": {
+        "count": 0,
+        "missing": 18,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "queue_bytes": {
+        "count": 18,
+        "missing": 0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0,
+        "mean": 0.0
+      },
+      "frame_gap_ms": {
+        "count": 36,
+        "missing": 0,
+        "min": 65,
+        "p50": 119.99999999998545,
+        "p95": 129.0,
+        "p99": 134.6,
+        "max": 136,
+        "mean": 118.19444444444444
+      },
+      "age_over_500_pct": 0.0,
+      "age_over_1000_pct": 0.0,
+      "events": {
+        "session_start": 1,
+        "socket_open": 1,
+        "server_ready": 1,
+        "export": 1
+      },
+      "resyncs": [],
+      "longest_gaps": [
+        {
+          "from_s": 149.788,
+          "to_s": 149.924,
+          "gap_ms": 136,
+          "cross_session": false
+        },
+        {
+          "from_s": 148.476,
+          "to_s": 148.608,
+          "gap_ms": 132,
+          "cross_session": false
+        },
+        {
+          "from_s": 148.348,
+          "to_s": 148.476,
+          "gap_ms": 128,
+          "cross_session": false
+        },
+        {
+          "from_s": 151.457,
+          "to_s": 151.583,
+          "gap_ms": 126,
+          "cross_session": false
+        },
+        {
+          "from_s": 150.14600000000002,
+          "to_s": 150.27100000000002,
+          "gap_ms": 125.0,
+          "cross_session": false
+        },
+        {
+          "from_s": 151.219,
+          "to_s": 151.344,
+          "gap_ms": 125,
+          "cross_session": false
+        }
+      ],
+      "dimensions": {
+        "640x360": 37
+      },
+      "encode_ms": {
+        "count": 37,
+        "missing": 0,
+        "min": 19.932,
+        "p50": 20.505,
+        "p95": 20.7372,
+        "p99": 21.21624,
+        "max": 21.456,
+        "mean": 20.358216216216217
+      },
+      "publication_to_send_ms": {
+        "count": 37,
+        "missing": 0,
+        "min": 28.19682800024748,
+        "p50": 44.50134499929845,
+        "p95": 60.491918599605555,
+        "p99": 63.26167508065701,
+        "max": 64.50585200078785,
+        "mean": 45.508713108059524
+      },
+      "send_to_receive_estimate_ms": {
+        "count": 35,
+        "missing": 2,
+        "min": 27.14033400081098,
+        "p50": 38.95293400064111,
+        "p95": 47.920400500483794,
+        "p99": 54.02756766054779,
+        "max": 54.63334600068629,
+        "mean": 39.05712531432509
+      },
+      "publication_to_receive_estimate_ms": {
+        "count": 35,
+        "missing": 2,
+        "min": 64.83778800070286,
+        "p50": 84.83778800070286,
+        "p95": 100.78521099984646,
+        "p99": 101.48521099984646,
+        "max": 101.48521099984646,
+        "mean": 84.3927219999688
+      },
+      "send_to_receive_from_presented_ms": {
+        "count": 35,
+        "missing": 2,
+        "min": 27.14033400081098,
+        "p50": 38.95293400064111,
+        "p95": 47.920400500483794,
+        "p99": 54.02756766054779,
+        "max": 54.63334600068629,
+        "mean": 39.0571253143226
+      },
+      "receive_to_present_ms": {
+        "count": 37,
+        "missing": 0,
+        "min": 8,
+        "p50": 11.000000000029104,
+        "p95": 13.199999999999996,
+        "p99": 14.64,
+        "max": 15,
+        "mean": 11.459459459461819
+      },
+      "receive_to_append_ms": {
+        "count": 0,
+        "missing": 37,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "receive_to_decode_ms": {
+        "count": 37,
+        "missing": 0,
+        "min": 8,
+        "p50": 11.000000000029104,
+        "p95": 13.199999999999996,
+        "p99": 14.64,
+        "max": 15,
+        "mean": 11.459459459461819
+      },
+      "receive_to_ack_ms": {
+        "count": 37,
+        "missing": 0,
+        "min": 8,
+        "p50": 12.0,
+        "p95": 13.199999999999996,
+        "p99": 15.280000000000001,
+        "max": 16,
+        "mean": 11.621621621623982
+      },
+      "clock_rtt_ms": {
+        "count": 35,
+        "missing": 2,
+        "min": 46.974278001114726,
+        "p50": 50.989500001072884,
+        "p95": 50.989500001072884,
+        "p99": 50.989500001072884,
+        "max": 50.989500001072884,
+        "mean": 50.41589685822172
+      },
+      "payload_bytes": {
+        "count": 37,
+        "missing": 0,
+        "min": 26940,
+        "p50": 27040.0,
+        "p95": 27141.0,
+        "p99": 27154.28,
+        "max": 27155,
+        "mean": 27044.162162162163
+      },
+      "negative_network_estimates": 0,
+      "payload_length_mismatches": 0,
+      "codec": "jpeg",
+      "start_reason": "automatic_reconnect",
+      "end_reason": null,
+      "config": {
+        "codec": "jpeg",
+        "kbps": 2400,
+        "fps": 20,
+        "semantic": true,
+        "regions": [
+          {
+            "name": "process-A",
+            "x": 0.3780160857908847,
+            "y": 0.45278522490318734,
+            "w": 0.1474530831099196,
+            "h": 0.40035746201966044,
+            "weight": 6
+          },
+          {
+            "name": "process-B",
+            "x": 0.7,
+            "y": 0.48,
+            "w": 0.18,
+            "h": 0.22,
+            "weight": 4
+          }
+        ]
+      }
+    }
+  ],
+  "invalid_jpeg_packets": [
+    {
+      "session_number": 4,
+      "seq": 131,
+      "at": 107503,
+      "declared_payload_bytes": 27395,
+      "payload_bytes": 24820,
+      "payload_shortfall_bytes": 2575,
+      "publication_to_send_ms": 52.224220000207424,
+      "send_to_receive_estimate_ms": 4194.387554999441,
+      "resync_after_ms": 7,
+      "resync_reason": "Invalid JPEG bounds"
+    },
+    {
+      "session_number": 6,
+      "seq": 14,
+      "at": 117784,
+      "declared_payload_bytes": 26830,
+      "payload_bytes": 9219,
+      "payload_shortfall_bytes": 17611,
+      "publication_to_send_ms": 32.8698789998889,
+      "send_to_receive_estimate_ms": 2241.686983499676,
+      "resync_after_ms": 0,
+      "resync_reason": "Invalid JPEG bounds"
+    },
+    {
+      "session_number": 7,
+      "seq": 68,
+      "at": 130073.00000000001,
+      "declared_payload_bytes": 27169,
+      "payload_bytes": 5623,
+      "payload_shortfall_bytes": 21546,
+      "publication_to_send_ms": 41.31609199941158,
+      "send_to_receive_estimate_ms": 3037.750245500356,
+      "resync_after_ms": 0.0,
+      "resync_reason": "Invalid JPEG bounds"
+    },
+    {
+      "session_number": 8,
+      "seq": 76,
+      "at": 146372,
+      "declared_payload_bytes": 25969,
+      "payload_bytes": 24819,
+      "payload_shortfall_bytes": 1150,
+      "publication_to_send_ms": 29.9667910002172,
+      "send_to_receive_estimate_ms": 4422.116932999343,
+      "resync_after_ms": 9,
+      "resync_reason": "Invalid JPEG bounds"
+    }
+  ],
+  "largest_network_estimates": [
+    {
+      "session_number": 3,
+      "seq": 510,
+      "codec": "h264",
+      "at": 66525,
+      "publication_to_send_ms": 117.2928860001266,
+      "send_to_receive_estimate_ms": 2548.20671049878,
+      "receive_to_present_ms": 34,
+      "clock_rtt_ms": 42.95820300094783,
+      "payload_shortfall_bytes": null
+    },
+    {
+      "session_number": 3,
+      "seq": 511,
+      "codec": "h264",
+      "at": 66632,
+      "publication_to_send_ms": 197.10451900027692,
+      "send_to_receive_estimate_ms": 2511.3950774986297,
+      "receive_to_present_ms": 44,
+      "clock_rtt_ms": 42.95820300094783,
+      "payload_shortfall_bytes": null
+    },
+    {
+      "session_number": 3,
+      "seq": 509,
+      "codec": "h264",
+      "at": 66133,
+      "publication_to_send_ms": 109.41545899957418,
+      "send_to_receive_estimate_ms": 2232.0841374993324,
+      "receive_to_present_ms": 409,
+      "clock_rtt_ms": 42.95820300094783,
+      "payload_shortfall_bytes": null
+    },
+    {
+      "session_number": 3,
+      "seq": 508,
+      "codec": "h264",
+      "at": 65891,
+      "publication_to_send_ms": 112.04389500059187,
+      "send_to_receive_estimate_ms": 2055.4557014983147,
+      "receive_to_present_ms": null,
+      "clock_rtt_ms": 42.95820300094783,
+      "payload_shortfall_bytes": null
+    },
+    {
+      "session_number": 1,
+      "seq": 126,
+      "codec": "h264",
+      "at": 12401,
+      "publication_to_send_ms": 114.95326299965382,
+      "send_to_receive_estimate_ms": 1986.825579000637,
+      "receive_to_present_ms": 16,
+      "clock_rtt_ms": 42.97592600062512,
+      "payload_shortfall_bytes": null
+    },
+    {
+      "session_number": 1,
+      "seq": 127,
+      "codec": "h264",
+      "at": 12402.000000000002,
+      "publication_to_send_ms": 117.2677749991417,
+      "send_to_receive_estimate_ms": 1917.511067001149,
+      "receive_to_present_ms": 64.99999999999818,
+      "clock_rtt_ms": 42.97592600062512,
+      "payload_shortfall_bytes": null
+    },
+    {
+      "session_number": 3,
+      "seq": 507,
+      "codec": "h264",
+      "at": 65648,
+      "publication_to_send_ms": 106.14781000092626,
+      "send_to_receive_estimate_ms": 1882.3517864979804,
+      "receive_to_present_ms": 27,
+      "clock_rtt_ms": 42.95820300094783,
+      "payload_shortfall_bytes": null
+    },
+    {
+      "session_number": 3,
+      "seq": 504,
+      "codec": "h264",
+      "at": 65429,
+      "publication_to_send_ms": 108.27774100005627,
+      "send_to_receive_estimate_ms": 1861.2218554988503,
+      "receive_to_present_ms": 13.000000000007276,
+      "clock_rtt_ms": 42.95820300094783,
+      "payload_shortfall_bytes": null
+    },
+    {
+      "session_number": 8,
+      "seq": 76,
+      "codec": "jpeg",
+      "at": 146372,
+      "publication_to_send_ms": 29.9667910002172,
+      "send_to_receive_estimate_ms": 4422.116932999343,
+      "receive_to_present_ms": null,
+      "clock_rtt_ms": 49.97320399992168,
+      "payload_shortfall_bytes": 1150
+    },
+    {
+      "session_number": 4,
+      "seq": 131,
+      "codec": "jpeg",
+      "at": 107503,
+      "publication_to_send_ms": 52.224220000207424,
+      "send_to_receive_estimate_ms": 4194.387554999441,
+      "receive_to_present_ms": null,
+      "clock_rtt_ms": 39.97257399933005,
+      "payload_shortfall_bytes": 2575
+    },
+    {
+      "session_number": 7,
+      "seq": 63,
+      "codec": "jpeg",
+      "at": 129485.99999999999,
+      "publication_to_send_ms": 33.61814199946821,
+      "send_to_receive_estimate_ms": 3054.4481955002993,
+      "receive_to_present_ms": null,
+      "clock_rtt_ms": 45.98466699941491,
+      "payload_shortfall_bytes": 0
+    },
+    {
+      "session_number": 7,
+      "seq": 68,
+      "codec": "jpeg",
+      "at": 130073.00000000001,
+      "publication_to_send_ms": 41.31609199941158,
+      "send_to_receive_estimate_ms": 3037.750245500356,
+      "receive_to_present_ms": null,
+      "clock_rtt_ms": 45.98466699941491,
+      "payload_shortfall_bytes": 21546
+    },
+    {
+      "session_number": 6,
+      "seq": 13,
+      "codec": "jpeg",
+      "at": 117332.00000000001,
+      "publication_to_send_ms": 31.11221200041473,
+      "send_to_receive_estimate_ms": 2991.44465049915,
+      "receive_to_present_ms": null,
+      "clock_rtt_ms": 42.97012900002301,
+      "payload_shortfall_bytes": 0
+    },
+    {
+      "session_number": 7,
+      "seq": 64,
+      "codec": "jpeg",
+      "at": 129496.00000000001,
+      "publication_to_send_ms": 54.554261999204755,
+      "send_to_receive_estimate_ms": 2943.512075500563,
+      "receive_to_present_ms": null,
+      "clock_rtt_ms": 45.98466699941491,
+      "payload_shortfall_bytes": 0
+    },
+    {
+      "session_number": 6,
+      "seq": 12,
+      "codec": "jpeg",
+      "at": 117135,
+      "publication_to_send_ms": 42.9376880005002,
+      "send_to_receive_estimate_ms": 2914.6191744990647,
+      "receive_to_present_ms": null,
+      "clock_rtt_ms": 42.97012900002301,
+      "payload_shortfall_bytes": 0
+    },
+    {
+      "session_number": 7,
+      "seq": 65,
+      "codec": "jpeg",
+      "at": 129500,
+      "publication_to_send_ms": 43.561068000271916,
+      "send_to_receive_estimate_ms": 2826.5052694994956,
+      "receive_to_present_ms": null,
+      "clock_rtt_ms": 45.98466699941491,
+      "payload_shortfall_bytes": 0
+    }
+  ],
+  "events": {
+    "session_start": 9,
+    "socket_open": 9,
+    "server_ready": 9,
+    "video_waiting": 95,
+    "video_playing": 90,
+    "socket_close": 8,
+    "session_end": 8,
+    "video_stalled": 1,
+    "resync": 5,
+    "socket_error": 7,
+    "export": 2,
+    "controls_changed": 1,
+    "stale_frame_dropped": 44
+  },
+  "session_starts": {
+    "initial": 1,
+    "automatic_reconnect": 5,
+    "user_start": 2,
+    "regions_changed": 1
+  },
+  "auto_reconnects_export": 5
+}

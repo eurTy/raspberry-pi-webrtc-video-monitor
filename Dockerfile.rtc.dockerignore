@@ -1,0 +1,9 @@
+**
+!experiment_v06/
+!experiment_v06/**
+!wheelhouse/
+!wheelhouse/rtc/
+!wheelhouse/rtc/*.whl
+!Dockerfile.rtc
+**/__pycache__/**
+**/*.pyc

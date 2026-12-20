@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "source": "SYNTHETIC_ONLY",
+  "initial": {
+    "simulated_source": false,
+    "link_ok": false,
+    "quality_code": 0,
+    "camera_ready": false,
+    "roi_verified": false,
+    "frame_age_ms": 65535,
+    "max_frame_age_ms": 250,
+    "sample_seq": 0,
+    "boot_tag": 0,
+    "max_stall_ms": 500,
+    "motion_candidate": false
+  },
+  "steps": [
+    {
+      "at_ms": 0,
+      "label": "fail_closed_defaults",
+      "set": {},
+      "expect": {"sim_fault_code": 90, "sim_sample_qualified": false, "sim_motion_observed": false}
+    },
+    {
+      "at_ms": 100,
+      "label": "first_synthetic_sample",
+      "set": {
+        "simulated_source": true,
+        "link_ok": true,
+        "quality_code": 1,
+        "camera_ready": true,
+        "roi_verified": true,
+        "frame_age_ms": 100,
+        "sample_seq": 1,
+        "boot_tag": 7,
+        "motion_candidate": true
+      },
+      "expect": {"sim_fault_code": 70, "sim_sample_qualified": false, "sim_motion_observed": false}
+    },
+    {
+      "at_ms": 200,
+      "label": "second_sample_qualifies",
+      "set": {"sample_seq": 2},
+      "expect": {"sim_fault_code": 0, "sim_sample_qualified": true, "sim_motion_observed": true}
+    },
+    {
+      "at_ms": 250,
+      "label": "healthy_no_motion",
+      "set": {"motion_candidate": false},
+      "expect": {"sim_fault_code": 0, "sim_sample_qualified": true, "sim_motion_observed": false}
+    },
+    {
+      "at_ms": 800,
+      "label": "sequence_stalled",
+      "set": {},
+      "expect": {"sim_fault_code": 60, "sim_sample_qualified": false, "sim_motion_observed": false}
+    },
+    {
+      "at_ms": 850,
+      "label": "new_sample_recovers",
+      "set": {"sample_seq": 3, "motion_candidate": true},
+      "expect": {"sim_fault_code": 0, "sim_sample_qualified": true, "sim_motion_observed": true}
+    },
+    {
+      "at_ms": 900,
+      "label": "frame_age_over_limit",
+      "set": {"frame_age_ms": 251},
+      "expect": {"sim_fault_code": 50, "sim_sample_qualified": false, "sim_motion_observed": false}
+    },
+    {
+      "at_ms": 950,
+      "label": "frame_age_at_limit",
+      "set": {"frame_age_ms": 250},
+      "expect": {"sim_fault_code": 0, "sim_sample_qualified": true, "sim_motion_observed": true}
+    },
+    {
+      "at_ms": 1000,
+      "label": "quality_rejected",
+      "set": {"quality_code": 2},
+      "expect": {"sim_fault_code": 20, "sim_sample_qualified": false, "sim_motion_observed": false}
+    },
+    {
+      "at_ms": 1050,
+      "label": "quality_recovers",
+      "set": {"quality_code": 1},
+      "expect": {"sim_fault_code": 0, "sim_sample_qualified": true, "sim_motion_observed": true}
+    },
+    {
+      "at_ms": 1100,
+      "label": "link_lost",
+      "set": {"link_ok": false},
+      "expect": {"sim_fault_code": 10, "sim_sample_qualified": false, "sim_motion_observed": false}
+    },
+    {
+      "at_ms": 1150,
+      "label": "link_restored_requires_baseline",
+      "set": {"link_ok": true, "sample_seq": 4},
+      "expect": {"sim_fault_code": 70, "sim_sample_qualified": false, "sim_motion_observed": false}
+    },
+    {
+      "at_ms": 1200,
+      "label": "link_recovery_confirmed",
+      "set": {"sample_seq": 5},
+      "expect": {"sim_fault_code": 0, "sim_sample_qualified": true, "sim_motion_observed": true}
+    },
+    {
+      "at_ms": 1250,
+      "label": "boot_tag_changes",
+      "set": {"boot_tag": 8, "sample_seq": 1},
+      "expect": {"sim_fault_code": 70, "sim_sample_qualified": false, "sim_motion_observed": false}
+    },
+    {
+      "at_ms": 1300,
+      "label": "new_boot_confirmed",
+      "set": {"sample_seq": 2},
+      "expect": {"sim_fault_code": 0, "sim_sample_qualified": true, "sim_motion_observed": true}
+    },
+    {
+      "at_ms": 1350,
+      "label": "synthetic_roi_unverified",
+      "set": {"roi_verified": false},
+      "expect": {"sim_fault_code": 40, "sim_sample_qualified": false, "sim_motion_observed": false}
+    },
+    {
+      "at_ms": 1400,
+      "label": "synthetic_roi_restored",
+      "set": {"roi_verified": true},
+      "expect": {"sim_fault_code": 0, "sim_sample_qualified": true, "sim_motion_observed": true}
+    },
+    {
+      "at_ms": 1450,
+      "label": "camera_unavailable",
+      "set": {"camera_ready": false},
+      "expect": {"sim_fault_code": 30, "sim_sample_qualified": false, "sim_motion_observed": false}
+    },
+    {
+      "at_ms": 1500,
+      "label": "camera_recovers",
+      "set": {"camera_ready": true},
+      "expect": {"sim_fault_code": 0, "sim_sample_qualified": true, "sim_motion_observed": true}
+    },
+    {
+      "at_ms": 1550,
+      "label": "non_synthetic_source_rejected",
+      "set": {"simulated_source": false},
+      "expect": {"sim_fault_code": 90, "sim_sample_qualified": false, "sim_motion_observed": false}
+    },
+    {
+      "at_ms": 1600,
+      "label": "synthetic_source_rearms",
+      "set": {"simulated_source": true, "sample_seq": 3},
+      "expect": {"sim_fault_code": 70, "sim_sample_qualified": false, "sim_motion_observed": false}
+    },
+    {
+      "at_ms": 1650,
+      "label": "synthetic_source_confirmed",
+      "set": {"sample_seq": 4},
+      "expect": {"sim_fault_code": 0, "sim_sample_qualified": true, "sim_motion_observed": true}
+    }
+  ]
+}

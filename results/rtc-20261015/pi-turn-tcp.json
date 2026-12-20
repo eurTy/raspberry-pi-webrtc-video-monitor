@@ -1,0 +1,1 @@
+{"frames": 35, "metadata_frames": 36, "connection": "connected", "resolution": [1280, 720], "decode_fps": 20.20696471301282, "encode_ms_last": 15.293116999790072, "scope": "Same-host RTP decode, not phone latency", "turn_test": "tcp", "selected_local_type": "relay", "selected_remote_type": "host"}

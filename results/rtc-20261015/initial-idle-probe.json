@@ -1,0 +1,2105 @@
+{
+  "scope": "Numerical browser reports, not optical latency; codec/config stored when available. Repeated or stale reports are not independent samples.",
+  "samples": [
+    {
+      "at_utc": "2026-10-15T14:07:44.445945+00:00",
+      "elapsed_s": 0.0,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:07:45.474313+00:00",
+      "elapsed_s": 1.030999999999949,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:07:46.494495+00:00",
+      "elapsed_s": 2.063000000000102,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:07:47.562466+00:00",
+      "elapsed_s": 3.125,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:07:48.639390+00:00",
+      "elapsed_s": 4.20299999999952,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:07:49.710851+00:00",
+      "elapsed_s": 5.265999999999622,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:07:50.768949+00:00",
+      "elapsed_s": 6.32799999999952,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:07:51.848511+00:00",
+      "elapsed_s": 7.405999999999949,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:07:52.909409+00:00",
+      "elapsed_s": 8.469000000000051,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:07:53.981962+00:00",
+      "elapsed_s": 9.54699999999957,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:07:55.042970+00:00",
+      "elapsed_s": 10.609999999999673,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:07:56.120964+00:00",
+      "elapsed_s": 11.688000000000102,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:07:57.195168+00:00",
+      "elapsed_s": 12.75,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:07:58.283535+00:00",
+      "elapsed_s": 13.844000000000051,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:07:59.361018+00:00",
+      "elapsed_s": 14.92199999999957,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:00.435255+00:00",
+      "elapsed_s": 16.0,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:01.510901+00:00",
+      "elapsed_s": 17.07799999999952,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:02.589740+00:00",
+      "elapsed_s": 18.15599999999995,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:03.665088+00:00",
+      "elapsed_s": 19.234999999999673,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:04.729469+00:00",
+      "elapsed_s": 20.29699999999957,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:05.808560+00:00",
+      "elapsed_s": 21.375,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:06.871418+00:00",
+      "elapsed_s": 22.438000000000102,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:07.948237+00:00",
+      "elapsed_s": 23.51599999999962,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:09.028792+00:00",
+      "elapsed_s": 24.59400000000005,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:10.107563+00:00",
+      "elapsed_s": 25.67199999999957,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:11.181197+00:00",
+      "elapsed_s": 26.75,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:12.246039+00:00",
+      "elapsed_s": 27.813000000000102,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:13.324372+00:00",
+      "elapsed_s": 28.89099999999962,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:14.402234+00:00",
+      "elapsed_s": 29.96900000000005,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:15.474808+00:00",
+      "elapsed_s": 31.03099999999995,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:16.561358+00:00",
+      "elapsed_s": 32.125,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:17.621235+00:00",
+      "elapsed_s": 33.1880000000001,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:18.710966+00:00",
+      "elapsed_s": 34.26599999999962,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:20.020942+00:00",
+      "elapsed_s": 35.57799999999952,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:21.081008+00:00",
+      "elapsed_s": 36.64099999999962,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:22.152201+00:00",
+      "elapsed_s": 37.71900000000005,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:23.212287+00:00",
+      "elapsed_s": 38.78099999999995,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:24.305961+00:00",
+      "elapsed_s": 39.875,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:25.411046+00:00",
+      "elapsed_s": 40.96900000000005,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:26.484371+00:00",
+      "elapsed_s": 42.04699999999957,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:27.541775+00:00",
+      "elapsed_s": 43.10999999999967,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:28.618670+00:00",
+      "elapsed_s": 44.1880000000001,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:29.694125+00:00",
+      "elapsed_s": 45.25,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:30.755193+00:00",
+      "elapsed_s": 46.3130000000001,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:31.828301+00:00",
+      "elapsed_s": 47.39099999999962,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:32.902913+00:00",
+      "elapsed_s": 48.46900000000005,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:33.968983+00:00",
+      "elapsed_s": 49.53099999999995,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:35.029786+00:00",
+      "elapsed_s": 50.59400000000005,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:36.106638+00:00",
+      "elapsed_s": 51.67199999999957,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:37.184185+00:00",
+      "elapsed_s": 52.75,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:38.271106+00:00",
+      "elapsed_s": 53.82799999999952,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:39.359729+00:00",
+      "elapsed_s": 54.92199999999957,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:40.433029+00:00",
+      "elapsed_s": 56.0,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:41.488394+00:00",
+      "elapsed_s": 57.04699999999957,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:42.545841+00:00",
+      "elapsed_s": 58.10999999999967,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:43.620960+00:00",
+      "elapsed_s": 59.1880000000001,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:44.695083+00:00",
+      "elapsed_s": 60.25,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:45.723768+00:00",
+      "elapsed_s": 61.28099999999995,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:46.781851+00:00",
+      "elapsed_s": 62.34400000000005,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:47.874077+00:00",
+      "elapsed_s": 63.4380000000001,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:48.941144+00:00",
+      "elapsed_s": 64.5,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:50.015887+00:00",
+      "elapsed_s": 65.57799999999952,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:51.091296+00:00",
+      "elapsed_s": 66.65599999999995,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:52.181056+00:00",
+      "elapsed_s": 67.75,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:53.242456+00:00",
+      "elapsed_s": 68.79699999999957,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:54.317168+00:00",
+      "elapsed_s": 69.875,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:55.396824+00:00",
+      "elapsed_s": 70.95299999999952,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:56.470865+00:00",
+      "elapsed_s": 72.03099999999995,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:57.530036+00:00",
+      "elapsed_s": 73.09400000000005,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:58.611303+00:00",
+      "elapsed_s": 74.17199999999957,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:08:59.689128+00:00",
+      "elapsed_s": 75.25,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:09:00.763520+00:00",
+      "elapsed_s": 76.32799999999952,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:09:01.819707+00:00",
+      "elapsed_s": 77.375,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:09:02.898522+00:00",
+      "elapsed_s": 78.45299999999952,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:09:03.991675+00:00",
+      "elapsed_s": 79.54699999999957,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:09:05.070894+00:00",
+      "elapsed_s": 80.625,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:09:06.143304+00:00",
+      "elapsed_s": 81.70299999999952,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:09:07.219187+00:00",
+      "elapsed_s": 82.78099999999995,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:09:08.296051+00:00",
+      "elapsed_s": 83.85999999999967,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:09:09.368829+00:00",
+      "elapsed_s": 84.9380000000001,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:09:10.440992+00:00",
+      "elapsed_s": 86.0,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:09:11.518701+00:00",
+      "elapsed_s": 87.07799999999952,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:09:12.597926+00:00",
+      "elapsed_s": 88.15599999999995,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    },
+    {
+      "at_utc": "2026-10-15T14:09:13.672979+00:00",
+      "elapsed_s": 89.23499999999967,
+      "status": {
+        "project": "semantic-rtc-v06",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "resolution": [
+          1280,
+          720
+        ],
+        "transport": "WebRTC/DTLS-SRTP/UDP",
+        "legacy_services_modified": false,
+        "connection": "idle",
+        "ice": "idle",
+        "encode_ms": null,
+        "effective_fps": null,
+        "input_errors": null,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "events": {}
+      }
+    }
+  ]
+}

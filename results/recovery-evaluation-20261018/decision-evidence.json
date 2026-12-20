@@ -1,0 +1,985 @@
+{
+  "contacted_pi": false,
+  "sources": [
+    {
+      "name": "svt-8091-h264-2026-10-18T14-48-45-324Z-ddho9lth.json",
+      "sha256": "fe975f291f4358862f324bb6419a60d00cc6d8e3844c1b4ed3a4e2194014d421"
+    },
+    {
+      "name": "svt-8091-mixed-2026-10-18T14-49-23-172Z-y2lvw7v8.json",
+      "sha256": "9bc15e6ab782d3e163aa3ed7d19c7777978e105c12fd1776e23ef80261822b7e"
+    },
+    {
+      "name": "mobile-v05 (4).json",
+      "sha256": "a13f34d038b737cf2f0c4aeb41705847ff4b80dec0d23c26d9a94d64c232168a"
+    },
+    {
+      "name": "mobile-v05 (5).json",
+      "sha256": "38c1192ce3d8bcaaab20d7e93f7135452640684a9dfb7fc7119803b297678650"
+    },
+    {
+      "name": "task-freshness-v04.json",
+      "sha256": "0ab9aac1a8ef746ebc2a87df2a7f53aa19c28db899ab1c32f9225c5d3e0e7422"
+    }
+  ],
+  "modern_profiles": [
+    {
+      "label": "h264",
+      "start_ms": 1413,
+      "end_ms": 51868,
+      "duration_s": 50.455,
+      "frames": 514,
+      "packets": 528,
+      "samples": 201,
+      "visible_active_samples": 201,
+      "observed_fps": 10.18729560994946,
+      "payload_mbps": 1.05813322762858,
+      "age_ms": {
+        "count": 200,
+        "missing": 1,
+        "min": 124.78970200009644,
+        "p50": 262.3410542504862,
+        "p95": 1463.0424065008738,
+        "p99": 2583.4024065008734,
+        "max": 3082.892406500876,
+        "mean": 447.559379250519
+      },
+      "presentation_latency_ms": {
+        "count": 514,
+        "missing": 0,
+        "min": 111.89240650087595,
+        "p50": 194.89240650087595,
+        "p95": 372.5756485753691,
+        "p99": 1037.1224065008764,
+        "max": 1614.892406500876,
+        "mean": 225.76217047317888
+      },
+      "buffer_ms": {
+        "count": 196,
+        "missing": 5,
+        "min": 0,
+        "p50": 26.333333310436636,
+        "p95": 98.13913574227007,
+        "p99": 154.11304620248364,
+        "max": 196.74483400000042,
+        "mean": 31.91734823677508
+      },
+      "queue_bytes": {
+        "count": 201,
+        "missing": 0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 773,
+        "mean": 3.845771144278607
+      },
+      "frame_gap_ms": {
+        "count": 513,
+        "missing": 0,
+        "min": 19,
+        "p50": 51.0,
+        "p95": 190.39999999999964,
+        "p99": 616.0,
+        "max": 2218.0000000000073,
+        "mean": 97.44444444444444
+      },
+      "age_over_500_pct": 19.0,
+      "age_over_1000_pct": 10.0,
+      "events": {
+        "session_start": 1,
+        "socket_open": 1,
+        "server_ready": 1,
+        "video_waiting": 87,
+        "video_playing": 84,
+        "media_reset": 2,
+        "export": 1,
+        "controls_changed": 1,
+        "session_end": 1
+      },
+      "resyncs": [],
+      "longest_gaps": [
+        {
+          "from_s": 39.021,
+          "to_s": 41.239000000000004,
+          "gap_ms": 2218.0000000000073,
+          "cross_session": false
+        },
+        {
+          "from_s": 43.458,
+          "to_s": 44.942,
+          "gap_ms": 1484,
+          "cross_session": false
+        },
+        {
+          "from_s": 31.565,
+          "to_s": 32.933,
+          "gap_ms": 1368,
+          "cross_session": false
+        },
+        {
+          "from_s": 37.987,
+          "to_s": 38.938,
+          "gap_ms": 951,
+          "cross_session": false
+        },
+        {
+          "from_s": 48.523,
+          "to_s": 49.196,
+          "gap_ms": 673,
+          "cross_session": false
+        },
+        {
+          "from_s": 22.259,
+          "to_s": 22.875,
+          "gap_ms": 616,
+          "cross_session": false
+        }
+      ],
+      "dimensions": {
+        "1280x720": 528
+      },
+      "encode_ms": {
+        "count": 528,
+        "missing": 0,
+        "min": 17.828,
+        "p50": 22.3385,
+        "p95": 32.901849999999996,
+        "p99": 37.90663000000001,
+        "max": 47.606,
+        "mean": 23.55675
+      },
+      "publication_to_send_ms": {
+        "count": 528,
+        "missing": 0,
+        "min": 79.72576400078833,
+        "p50": 117.49564949981868,
+        "p95": 236.63730490002777,
+        "p99": 496.46738231943937,
+        "max": 932.3701610006392,
+        "mean": 138.0902893465704
+      },
+      "send_to_receive_estimate_ms": {
+        "count": 525,
+        "missing": 3,
+        "min": 15.007057501003146,
+        "p50": 28.2626150008291,
+        "p95": 127.74144590012726,
+        "p99": 748.2142406605923,
+        "max": 1484.8199035003781,
+        "mean": 54.07900116044496
+      },
+      "publication_to_receive_estimate_ms": {
+        "count": 525,
+        "missing": 3,
+        "min": 98.89240650087595,
+        "p50": 151.78970200009644,
+        "p95": 370.89240650087595,
+        "p99": 1051.2524065008752,
+        "max": 1589.892406500876,
+        "mean": 192.33990322518562
+      },
+      "send_to_receive_from_presented_ms": {
+        "count": 514,
+        "missing": 14,
+        "min": 15.007057501003146,
+        "p50": 28.23569825012237,
+        "p95": 125.93638690058137,
+        "p99": 756.0561616706293,
+        "max": 1484.8199035003781,
+        "mean": 53.01596005296471
+      },
+      "receive_to_present_ms": {
+        "count": 514,
+        "missing": 14,
+        "min": 0,
+        "p50": 28.0,
+        "p95": 98.0,
+        "p99": 131.74,
+        "max": 191,
+        "mean": 38.22373540856018
+      },
+      "receive_to_append_ms": {
+        "count": 528,
+        "missing": 0,
+        "min": 0,
+        "p50": 4.0,
+        "p95": 12.0,
+        "p99": 15.999999999999018,
+        "max": 21,
+        "mean": 4.964015151515177
+      },
+      "receive_to_decode_ms": {
+        "count": 0,
+        "missing": 528,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "receive_to_ack_ms": {
+        "count": 528,
+        "missing": 0,
+        "min": 0,
+        "p50": 4.0,
+        "p95": 12.0,
+        "p99": 15.999999999999018,
+        "max": 21,
+        "mean": 4.992424242424272
+      },
+      "clock_rtt_ms": {
+        "count": 525,
+        "missing": 3,
+        "min": 33.974871000278654,
+        "p50": 38.95662999898195,
+        "p95": 51.97640699893236,
+        "p99": 51.97640699893236,
+        "max": 51.97640699893236,
+        "mean": 38.45556853282098
+      },
+      "payload_bytes": {
+        "count": 528,
+        "missing": 0,
+        "min": 1431,
+        "p50": 10776.5,
+        "p95": 31413.04999999999,
+        "p99": 32930.06,
+        "max": 33074,
+        "mean": 12639.23106060606
+      },
+      "negative_network_estimates": 0,
+      "payload_length_mismatches": 0
+    },
+    {
+      "label": "jpeg",
+      "start_ms": 51868,
+      "end_ms": 86348,
+      "duration_s": 34.48,
+      "frames": 132,
+      "packets": 136,
+      "samples": 138,
+      "visible_active_samples": 138,
+      "observed_fps": 3.82830626450116,
+      "payload_mbps": 0.8672570765661253,
+      "age_ms": {
+        "count": 136,
+        "missing": 2,
+        "min": 79.4232430011034,
+        "p50": 301.54701300058514,
+        "p95": 1764.868240499869,
+        "p99": 2355.734172499554,
+        "max": 2693.4606129992753,
+        "mean": 494.1221562575494
+      },
+      "presentation_latency_ms": {
+        "count": 130,
+        "missing": 2,
+        "min": 67.67078300006688,
+        "p50": 111.4232430011034,
+        "p95": 299.4551894996314,
+        "p99": 674.8798336998365,
+        "max": 919.6707830000669,
+        "mean": 149.07641613480564
+      },
+      "buffer_ms": {
+        "count": 0,
+        "missing": 138,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "queue_bytes": {
+        "count": 138,
+        "missing": 0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0,
+        "mean": 0.0
+      },
+      "frame_gap_ms": {
+        "count": 131,
+        "missing": 0,
+        "min": 52,
+        "p50": 233.99999999999272,
+        "p95": 365.9999999999927,
+        "p99": 1947.999999999999,
+        "max": 2661.0000000000146,
+        "mean": 260.4732824427481
+      },
+      "age_over_500_pct": 21.323529411764707,
+      "age_over_1000_pct": 11.764705882352942,
+      "events": {
+        "session_start": 1,
+        "socket_open": 1,
+        "server_ready": 1,
+        "stale_frame_dropped": 4,
+        "export": 1
+      },
+      "resyncs": [],
+      "longest_gaps": [
+        {
+          "from_s": 73.921,
+          "to_s": 76.58200000000001,
+          "gap_ms": 2661.0000000000146,
+          "cross_session": false
+        },
+        {
+          "from_s": 67.84,
+          "to_s": 69.815,
+          "gap_ms": 1975,
+          "cross_session": false
+        },
+        {
+          "from_s": 57.884,
+          "to_s": 59.769,
+          "gap_ms": 1885,
+          "cross_session": false
+        },
+        {
+          "from_s": 61.882,
+          "to_s": 62.974000000000004,
+          "gap_ms": 1092.0000000000073,
+          "cross_session": false
+        },
+        {
+          "from_s": 69.815,
+          "to_s": 70.298,
+          "gap_ms": 483,
+          "cross_session": false
+        },
+        {
+          "from_s": 66.833,
+          "to_s": 67.269,
+          "gap_ms": 436,
+          "cross_session": false
+        }
+      ],
+      "dimensions": {
+        "640x360": 136
+      },
+      "encode_ms": {
+        "count": 136,
+        "missing": 0,
+        "min": 20.005,
+        "p50": 20.631999999999998,
+        "p95": 21.430500000000002,
+        "p99": 24.611349999999998,
+        "max": 24.76,
+        "mean": 20.634051470588236
+      },
+      "publication_to_send_ms": {
+        "count": 136,
+        "missing": 0,
+        "min": 27.731241000816226,
+        "p50": 47.30563300009817,
+        "p95": 81.35445850063115,
+        "p99": 364.00800854955025,
+        "max": 959.7380730006844,
+        "mean": 58.339561757343986
+      },
+      "send_to_receive_estimate_ms": {
+        "count": 134,
+        "missing": 2,
+        "min": 23.67030099965632,
+        "p50": 48.234020001254976,
+        "p95": 418.84432210018855,
+        "p99": 1260.0966899497384,
+        "max": 1836.26485699974,
+        "mean": 117.46150785466351
+      },
+      "publication_to_receive_estimate_ms": {
+        "count": 134,
+        "missing": 2,
+        "min": 55.670783000066876,
+        "p50": 99.4232430011034,
+        "p95": 505.69722349978935,
+        "p99": 1453.7707830000666,
+        "max": 1897.4606129992753,
+        "mean": 175.60751536958364
+      },
+      "send_to_receive_from_presented_ms": {
+        "count": 130,
+        "missing": 6,
+        "min": 23.67030099965632,
+        "p50": 46.094708249904215,
+        "p95": 205.26589615029152,
+        "p99": 498.41448608903977,
+        "max": 870.2032740004288,
+        "mean": 84.74994305019707
+      },
+      "receive_to_present_ms": {
+        "count": 132,
+        "missing": 4,
+        "min": 3,
+        "p50": 13.0,
+        "p95": 15.0,
+        "p99": 16.69000000000451,
+        "max": 19.000000000014552,
+        "mean": 12.719696969697576
+      },
+      "receive_to_append_ms": {
+        "count": 0,
+        "missing": 136,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "receive_to_decode_ms": {
+        "count": 132,
+        "missing": 4,
+        "min": 3,
+        "p50": 13.0,
+        "p95": 15.0,
+        "p99": 16.69000000000451,
+        "max": 18,
+        "mean": 12.681818181818622
+      },
+      "receive_to_ack_ms": {
+        "count": 136,
+        "missing": 0,
+        "min": 1.999999999992724,
+        "p50": 13.0,
+        "p95": 15.0,
+        "p99": 17.650000000000006,
+        "max": 19.000000000014552,
+        "mean": 12.63235294117738
+      },
+      "clock_rtt_ms": {
+        "count": 134,
+        "missing": 2,
+        "min": 37.976648001000285,
+        "p50": 44.97057399899495,
+        "p95": 44.98848100007308,
+        "p99": 44.98848100007308,
+        "max": 44.98848100007308,
+        "mean": 43.093730917567015
+      },
+      "payload_bytes": {
+        "count": 136,
+        "missing": 0,
+        "min": 26849,
+        "p50": 27491.0,
+        "p95": 27733.0,
+        "p99": 27981.05,
+        "max": 28161,
+        "mean": 27484.397058823528
+      },
+      "negative_network_estimates": 0,
+      "payload_length_mismatches": 0
+    }
+  ],
+  "legacy_profiles": [
+    {
+      "label": "v05 H264, port not recorded",
+      "window_start_ms": 1143,
+      "window_end_ms": 38203,
+      "duration_s": 37.06,
+      "sample_span_s": 37.06,
+      "frames": 279,
+      "samples": 149,
+      "observed_fps": 7.528332433890987,
+      "presented_frame_span_fps": 7.535100558356373,
+      "age_ms": {
+        "count": 138,
+        "missing": 11,
+        "min": 150.5095850005746,
+        "p50": 415.2276150006801,
+        "p95": 3923.248766500504,
+        "p99": 5295.248766500502,
+        "max": 5638.748766500503,
+        "mean": 1019.1788098480066
+      },
+      "presentation_latency_ms": {
+        "count": 270,
+        "missing": 9,
+        "min": 122.71399899944663,
+        "p50": 187.71399899944663,
+        "p95": 491.11823970004906,
+        "p99": 1424.1486945955476,
+        "max": 2135.084306500852,
+        "mean": 240.3616227907715
+      },
+      "display_fps": {
+        "count": 149,
+        "missing": 0,
+        "min": 0,
+        "p50": 6.0,
+        "p95": 19.299999999999997,
+        "p99": 20.0,
+        "max": 20,
+        "mean": 7.2885906040268456
+      },
+      "buffer_ms": {
+        "count": 141,
+        "missing": 8,
+        "min": 0,
+        "p50": 22.240291010825697,
+        "p95": 95.1412082988321,
+        "p99": 100.13222515605348,
+        "max": 106.18154167854055,
+        "mean": 27.515508570597177
+      },
+      "encode_ms": {
+        "count": 279,
+        "missing": 0,
+        "min": 17.828,
+        "p50": 22.276,
+        "p95": 27.95179999999999,
+        "p99": 32.93815999999995,
+        "max": 38.203,
+        "mean": 22.829838709677418
+      },
+      "frame_interval_ms": {
+        "count": 278,
+        "missing": 0,
+        "min": 15.999999999992724,
+        "p50": 50.0,
+        "p95": 351.6999999999996,
+        "p99": 1529.2800000000116,
+        "max": 6655.000000000004,
+        "mean": 132.71223021582733
+      },
+      "sample_interval_ms": {
+        "count": 148,
+        "missing": 0,
+        "min": 249.00000000000364,
+        "p50": 250.0,
+        "p95": 251.00000000000267,
+        "p99": 252.0,
+        "max": 252.00000000000364,
+        "mean": 250.40540540540542
+      },
+      "sample_gaps_over_750ms": 0,
+      "sampling_gap_excess_over_250ms_s": 0.0,
+      "width_counts": {
+        "1280": 279
+      },
+      "reconnects_export_total": 3,
+      "sequence_resets": [
+        {
+          "at_s": 18.036000000000005,
+          "old_seq": 116,
+          "new_seq": 0,
+          "presentation_gap_ms": 6655.000000000004
+        },
+        {
+          "at_s": 23.206,
+          "old_seq": 38,
+          "new_seq": 0,
+          "presentation_gap_ms": 1383
+        },
+        {
+          "at_s": 27.259,
+          "old_seq": 16,
+          "new_seq": 0,
+          "presentation_gap_ms": 1317
+        }
+      ],
+      "age_over_500ms_percent_of_valid_samples": 45.65217391304348,
+      "age_over_1000ms_percent_of_valid_samples": 29.71014492753623,
+      "zero_fps_samples": 22,
+      "stale_over_500ms_and_buffer_below_50ms_samples": 62,
+      "stale_over_500ms_with_known_buffer_samples": 63,
+      "gaps_over_500ms": 10,
+      "gaps_over_1000ms": 6,
+      "longest_gaps": [
+        {
+          "start_s": 11.381,
+          "end_s": 18.036000000000005,
+          "gap_ms": 6655.000000000004,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 23.841,
+          "end_s": 25.909,
+          "gap_ms": 2068,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 19.804,
+          "end_s": 21.823,
+          "gap_ms": 2019,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 21.823,
+          "end_s": 23.206,
+          "gap_ms": 1383,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 25.942,
+          "end_s": 27.259,
+          "gap_ms": 1317,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 34.816,
+          "end_s": 35.83400000000001,
+          "gap_ms": 1018.0000000000073,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 7.211000000000002,
+          "end_s": 7.978,
+          "gap_ms": 766.9999999999982,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 9.531,
+          "end_s": 10.265,
+          "gap_ms": 734,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 31.113,
+          "end_s": 31.83,
+          "gap_ms": 717,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 10.265,
+          "end_s": 10.980000000000002,
+          "gap_ms": 715.0000000000018,
+          "sequence_reset": false
+        }
+      ],
+      "frame_timestamp_reversals": 0,
+      "sample_timestamp_reversals": 0,
+      "duplicate_frame_rows": 0
+    },
+    {
+      "label": "v05 JPEG suffix, port not recorded",
+      "window_start_ms": 42073,
+      "window_end_ms": 69680,
+      "duration_s": 27.607,
+      "sample_span_s": 27.33,
+      "frames": 131,
+      "samples": 110,
+      "observed_fps": 4.745173325605824,
+      "presented_frame_span_fps": 4.708950628463795,
+      "age_ms": {
+        "count": 105,
+        "missing": 5,
+        "min": 67.4450404997915,
+        "p50": 344.1020504999906,
+        "p95": 1832.8450404997907,
+        "p99": 2877.4050404997897,
+        "max": 3138.4450404997915,
+        "mean": 515.6555793570443
+      },
+      "presentation_latency_ms": {
+        "count": 127,
+        "missing": 4,
+        "min": 57.4450404997915,
+        "p50": 86.4450404997915,
+        "p95": 291.50205049999033,
+        "p99": 758.8620504999878,
+        "max": 933.1020504999906,
+        "mean": 123.14029970457118
+      },
+      "display_fps": {
+        "count": 110,
+        "missing": 0,
+        "min": 0,
+        "p50": 2.5,
+        "p95": 11.0,
+        "p99": 11.0,
+        "max": 11,
+        "mean": 4.677272727272728
+      },
+      "buffer_ms": {
+        "count": 0,
+        "missing": 110,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "encode_ms": {
+        "count": 131,
+        "missing": 0,
+        "min": 19.954,
+        "p50": 20.526,
+        "p95": 21.2975,
+        "p99": 23.855499999999985,
+        "max": 25.703,
+        "mean": 20.554648854961833
+      },
+      "frame_interval_ms": {
+        "count": 130,
+        "missing": 0,
+        "min": 37,
+        "p50": 95.5,
+        "p95": 626.9499999999999,
+        "p99": 1255.9699999999948,
+        "max": 4233.000000000007,
+        "mean": 212.36153846153846
+      },
+      "sample_interval_ms": {
+        "count": 109,
+        "missing": 0,
+        "min": 250,
+        "p50": 251.0,
+        "p95": 252.0,
+        "p99": 254.84,
+        "max": 255,
+        "mean": 250.73394495412845
+      },
+      "sample_gaps_over_750ms": 0,
+      "sampling_gap_excess_over_250ms_s": 0.0,
+      "width_counts": {
+        "640": 131
+      },
+      "reconnects_export_total": null,
+      "sequence_resets": [
+        {
+          "at_s": 13.099000000000007,
+          "old_seq": 96,
+          "new_seq": 0,
+          "presentation_gap_ms": 4233.000000000007
+        }
+      ],
+      "age_over_500ms_percent_of_valid_samples": 33.33333333333333,
+      "age_over_1000ms_percent_of_valid_samples": 11.428571428571429,
+      "zero_fps_samples": 9,
+      "stale_over_500ms_and_buffer_below_50ms_samples": 0,
+      "stale_over_500ms_with_known_buffer_samples": 0,
+      "gaps_over_500ms": 15,
+      "gaps_over_1000ms": 2,
+      "longest_gaps": [
+        {
+          "start_s": 8.866,
+          "end_s": 13.099000000000007,
+          "gap_ms": 4233.000000000007,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 13.763,
+          "end_s": 15.253,
+          "gap_ms": 1490,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 26.924,
+          "end_s": 27.607,
+          "gap_ms": 683,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 24.054,
+          "end_s": 24.715,
+          "gap_ms": 661,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 18.965000000000007,
+          "end_s": 19.624,
+          "gap_ms": 658.9999999999927,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 21.801,
+          "end_s": 22.445,
+          "gap_ms": 644,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 22.924,
+          "end_s": 23.564,
+          "gap_ms": 640,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 26.313,
+          "end_s": 26.924,
+          "gap_ms": 611,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 20.094,
+          "end_s": 20.678000000000008,
+          "gap_ms": 584.0000000000073,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 21.223,
+          "end_s": 21.801,
+          "gap_ms": 578,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 25.183,
+          "end_s": 25.754,
+          "gap_ms": 571,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 25.754,
+          "end_s": 26.313,
+          "gap_ms": 559,
+          "sequence_reset": false
+        }
+      ],
+      "frame_timestamp_reversals": 0,
+      "sample_timestamp_reversals": 0,
+      "duplicate_frame_rows": 0
+    }
+  ],
+  "v04": {
+    "rows": 194,
+    "base_shown": 188,
+    "base_rejected": 6,
+    "patch_shown": 17,
+    "reconnects": 4,
+    "shown_latency_ms": {
+      "count": 183,
+      "missing": 5,
+      "min": 29.297367999330163,
+      "p50": 53.29736799933016,
+      "p95": 88.89736799933019,
+      "p99": 116.78182540085182,
+      "max": 136.29736799933016,
+      "mean": 55.573027781582354
+    },
+    "shown_finalization_gap_ms": {
+      "count": 187,
+      "missing": 0,
+      "min": 46,
+      "p50": 73.0,
+      "p95": 506.59999999999513,
+      "p99": 4519.619999999987,
+      "max": 6456,
+      "mean": 208.57754010695186
+    },
+    "current_age": "unavailable; no periodic samples",
+    "time_semantics": "finalization after base display, patch completion or patch deadline; not presentation time"
+  },
+  "quality": {
+    "overlap": [
+      {
+        "earlier_export_at_ms": 48499,
+        "exact_prefix": {
+          "frames": true,
+          "samples": true,
+          "events": true,
+          "clocks": true
+        },
+        "shared_frames": 491,
+        "shared_samples": 188,
+        "shared_packets": 504
+      }
+    ],
+    "retention": {
+      "limit_per_array": 10000,
+      "discarded": {
+        "frames": 0,
+        "samples": 0,
+        "packets": 0,
+        "events": 0,
+        "clocks": 0,
+        "sessions": 0
+      }
+    },
+    "duplicate_frame_keys": 0,
+    "duplicate_packet_keys": 0,
+    "orphan_records": {
+      "frames": 0,
+      "packets": 0,
+      "samples": 0,
+      "events": 0,
+      "clocks": 0
+    },
+    "nonmonotonic_timestamps": {
+      "frames": 0,
+      "packets": 0,
+      "samples": 0,
+      "events": 0,
+      "clocks": 0
+    },
+    "visibility_counts": {
+      "visible": 339
+    },
+    "sampling_interval_ms": {
+      "count": 338,
+      "missing": 1,
+      "min": 236,
+      "p50": 250.0,
+      "p95": 251.00000000000728,
+      "p99": 252.00000000000728,
+      "max": 256,
+      "mean": 250.43491124260356
+    },
+    "sampling_gaps_over_750ms": 0,
+    "recorded_conditions": {
+      "phone_network": "unknown",
+      "vpn_route": "unknown",
+      "note": "",
+      "evidence": "user-declared; not independently verified"
+    },
+    "session_config_mismatches": [],
+    "sample_codec_mismatches": [],
+    "frame_packet_missing": []
+  },
+  "legacy_overlap": {
+    "frames": 279,
+    "samples": 149,
+    "extra_h264_frames_excluded_after_first_export": 9,
+    "jpeg_boundary_inferred_from_width_and_sequence_reset": true
+  },
+  "integrity": {
+    "packets": 664,
+    "length_mismatch_count": 0,
+    "crc_mismatch_count": 0,
+    "auto_reconnects": 0,
+    "server_trace_selection": "fault neighborhoods and session edges",
+    "server_trace_events_exported": 67,
+    "server_trace_counter_before_client_filter": 134,
+    "server_event_counts": {
+      "session_start": 2,
+      "write_start": 20,
+      "write_buffered": 21,
+      "ack": 20,
+      "media_reset": 2,
+      "session_end": 1,
+      "client_report": 1
+    },
+    "close_context": "code 1006 on old H264 session 96 ms after user_start; server peer_closed; not an automatic reconnect"
+  },
+  "budget": {
+    "kbps": 2400,
+    "fps": 20,
+    "bytes_per_frame_without_overhead": 15000.0,
+    "observed_jpeg_mean_bytes": 27484.397058823528,
+    "same_mean_at_20fps_payload_mbps": 4.397503529411765
+  },
+  "validation": [
+    "h264 age_ms P50/P95 independently matched numpy.quantile",
+    "h264 presentation_latency_ms P50/P95 independently matched numpy.quantile",
+    "h264 encode_ms P50/P95 independently matched numpy.quantile",
+    "jpeg age_ms P50/P95 independently matched numpy.quantile",
+    "jpeg presentation_latency_ms P50/P95 independently matched numpy.quantile",
+    "jpeg encode_ms P50/P95 independently matched numpy.quantile"
+  ],
+  "limitations": [
+    "Sequential, short, nonrandomized runs; network route not recorded; not a causal codec comparison.",
+    "Software publication timestamps, not exposure-to-screen optical latency.",
+    "v05 files omit port, build, per-frame codec and visibility. Port attribution remains unknown.",
+    "v05 JPEG begins at first 640-wide frame after sequence reset; transition time is excluded.",
+    "H264 is a 720p encoded raster with semantic background pre-filtering; JPEG base is 640x360 plus native ROI crops.",
+    "encode_ms includes task preprocessing, encoding and mux work but excludes source decode, scheduler wait and transport.",
+    "Native MJPEG is supported by historical capture audit and current source ABI; no live format or bandwidth check this turn."
+  ]
+}

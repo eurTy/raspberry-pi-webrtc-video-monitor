@@ -1,0 +1,27 @@
+name: semantic-mobile-v05
+services:
+  viewer:
+    build:
+      context: .
+      dockerfile: Dockerfile.mobile
+    image: semantic-mobile-v05:local
+    command: [python, -m, experiment_v05.server, --host, 0.0.0.0, --port, "8090", --source, shm, --source-path, /input/video_shm]
+    ports: ["8090:8090"]
+    restart: unless-stopped
+    init: true
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    group_add: ["${SHM_READER_GID:?Set the existing input directory group}"]
+    volumes:
+      - type: bind
+        source: /dev/shm/pi-video
+        target: /input
+        read_only: true
+        bind: {create_host_path: false}
+    tmpfs: ["/tmp:size=64m,mode=1777"]
+    cpus: 1.5
+    pids_limit: 64
+    logging:
+      driver: json-file
+      options: {max-size: 5m, max-file: "2"}

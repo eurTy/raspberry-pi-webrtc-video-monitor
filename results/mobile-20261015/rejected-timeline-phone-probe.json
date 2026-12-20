@@ -1,0 +1,929 @@
+{
+  "scope": "Numerical browser reports, not optical latency; codec/config stored when available. Repeated or stale reports are not independent samples.",
+  "samples": [
+    {
+      "at_utc": "2026-10-15T13:30:57.595151+00:00",
+      "elapsed_s": 0.0,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:30:58.622591+00:00",
+      "elapsed_s": 1.0320000000001528,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:30:59.641693+00:00",
+      "elapsed_s": 2.0470000000000255,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:00.660487+00:00",
+      "elapsed_s": 3.063000000000102,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:01.671529+00:00",
+      "elapsed_s": 4.079000000000178,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:02.683997+00:00",
+      "elapsed_s": 5.094000000000051,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:03.712843+00:00",
+      "elapsed_s": 6.125,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:04.737068+00:00",
+      "elapsed_s": 7.141000000000076,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:05.768859+00:00",
+      "elapsed_s": 8.172000000000025,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:06.781529+00:00",
+      "elapsed_s": 9.188000000000102,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:07.813049+00:00",
+      "elapsed_s": 10.219000000000051,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:08.835325+00:00",
+      "elapsed_s": 11.235000000000127,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:09.855505+00:00",
+      "elapsed_s": 12.266000000000076,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:10.878303+00:00",
+      "elapsed_s": 13.282000000000153,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:11.888120+00:00",
+      "elapsed_s": 14.297000000000025,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:12.908744+00:00",
+      "elapsed_s": 15.313000000000102,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:13.928752+00:00",
+      "elapsed_s": 16.32900000000018,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:14.948014+00:00",
+      "elapsed_s": 17.360000000000127,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:15.961973+00:00",
+      "elapsed_s": 18.375,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:16.983627+00:00",
+      "elapsed_s": 19.391000000000076,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:18.000307+00:00",
+      "elapsed_s": 20.407000000000153,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:19.027230+00:00",
+      "elapsed_s": 21.438000000000102,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:20.047648+00:00",
+      "elapsed_s": 22.45400000000018,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:21.068781+00:00",
+      "elapsed_s": 23.46900000000005,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:22.085886+00:00",
+      "elapsed_s": 24.485000000000127,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:23.113146+00:00",
+      "elapsed_s": 25.516000000000076,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:24.136723+00:00",
+      "elapsed_s": 26.547000000000025,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:25.155604+00:00",
+      "elapsed_s": 27.563000000000102,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:26.183643+00:00",
+      "elapsed_s": 28.59400000000005,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:27.207057+00:00",
+      "elapsed_s": 29.610000000000127,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:28.229367+00:00",
+      "elapsed_s": 30.641000000000076,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:29.253105+00:00",
+      "elapsed_s": 31.657000000000153,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:30.278673+00:00",
+      "elapsed_s": 32.6880000000001,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:31.298365+00:00",
+      "elapsed_s": 33.70400000000018,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:32.321993+00:00",
+      "elapsed_s": 34.73500000000013,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:33.343747+00:00",
+      "elapsed_s": 35.75,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:34.367868+00:00",
+      "elapsed_s": 36.766000000000076,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:35.385643+00:00",
+      "elapsed_s": 37.797000000000025,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:36.408382+00:00",
+      "elapsed_s": 38.8130000000001,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:37.428567+00:00",
+      "elapsed_s": 39.82900000000018,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:38.450405+00:00",
+      "elapsed_s": 40.86000000000013,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:39.472855+00:00",
+      "elapsed_s": 41.875,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:40.495438+00:00",
+      "elapsed_s": 42.90700000000015,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    },
+    {
+      "at_utc": "2026-10-15T13:31:41.845414+00:00",
+      "elapsed_s": 44.25,
+      "status": {
+        "project": "semantic-mobile-v05",
+        "source": "shm",
+        "sessions": 0,
+        "viewer_limit": 1,
+        "transports": [
+          "h264-fmp4-websocket",
+          "jpeg-websocket"
+        ],
+        "events": {},
+        "legacy_services_modified": false,
+        "client_report": null,
+        "client_report_age_ms": null,
+        "client_samples": 0,
+        "client_config": null,
+        "client_age_p95_ms": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+FROM semantic-adaptive-v2:local
+USER root
+COPY wheelhouse/rtc /tmp/rtc-wheels
+COPY experiment_v06/requirements.txt /tmp/rtc-requirements.txt
+RUN pip install --no-cache-dir --no-index --find-links=/tmp/rtc-wheels -r /tmp/rtc-requirements.txt && rm -rf /tmp/rtc-wheels
+WORKDIR /app
+COPY --chown=10001:10001 experiment_v06 ./experiment_v06
+USER 10001:10001
+EXPOSE 8091
+HEALTHCHECK --interval=30s --timeout=3s CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8091/api/status',timeout=2)"
+CMD ["python","-m","experiment_v06.server","--host","0.0.0.0","--port","8091"]

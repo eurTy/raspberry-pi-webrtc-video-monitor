@@ -1,0 +1,19 @@
+[Unit]
+Description=Read-only Pi camera observations for future PLC tests
+After=network.target pi-observer.service
+
+[Service]
+Type=simple
+User=pi-vision
+WorkingDirectory=/opt/pi-plc-vision
+Environment=PYTHONPATH=/opt/pi-plc-vision:/opt/observer-unified-v1
+ExecStart=/opt/pi-plc-vision/.venv/bin/python -m pi_plc_prep.bridge --config /opt/pi-plc-vision/config.json
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

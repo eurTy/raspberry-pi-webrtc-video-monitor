@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "measured-performance",
+      "title": "本次手机导出：编码耗时与画面帧龄不是同一指标",
+      "queries": [
+        {
+          "id": "offline-quantiles",
+          "source": {
+            "label": "用户手机测量文件",
+            "files": [
+              "svt-8091-h264-2026-10-18T14-48-45-324Z-ddho9lth.json",
+              "svt-8091-mixed-2026-10-18T14-49-23-172Z-y2lvw7v8.json",
+              "mobile-v05 (4).json",
+              "mobile-v05 (5).json"
+            ],
+            "metricDefinitions": [
+              {
+                "text": "当前帧龄统计定时采样时屏幕旧画面的年龄，停顿会继续计入。"
+              },
+              {
+                "text": "观察帧率为阶段内已呈现帧数除以阶段时长，包含停顿。"
+              },
+              {
+                "text": "编码耗时为代码记录的预处理、编码和封装执行时间，不包括全部采集及等待。"
+              }
+            ],
+            "filters": [
+              "8091 使用最后一次累计导出，按会话编码分段。",
+              "8091 帧龄只用前台活动且数值有效的采样。",
+              "旧 v05 H264 使用 (4) 文件；JPEG 使用 (5) 中首个 640 像素宽帧之后的记录。"
+            ],
+            "caveats": [
+              "这些测试时段先后发生，不能据此断言某编码造成了网络尖峰。",
+              "旧 v05 文件没有端口标识，不能从文件证明其来自 8090。",
+              "JPEG 实际底图为 640x360 加重点区域，不能当作与 H264 整幅编码等画质的实验。",
+              "所有延迟均为软件时间戳估计，不是光学总延迟。"
+            ],
+            "evidenceFlow": [
+              {
+                "kind": "validation",
+                "title": "累计记录去重",
+                "body": "两份 8091 文件共享 491 帧前缀；两份 v05 文件共享 279 帧前缀，未重复累计。"
+              },
+              {
+                "kind": "validation",
+                "title": "独立分位数复核",
+                "body": "8091 两种编码的帧龄、呈现延迟和编码耗时 P50/P95 均与 numpy.quantile 一致。"
+              }
+            ]
+          },
+          "rows": [
+            {
+              "version": "8091 h264",
+              "duration_s": 50.455,
+              "frames": 514,
+              "fps": 10.19,
+              "age_p50_ms": 262.3,
+              "age_p95_ms": 1463.0,
+              "encode_p50_ms": 22.34,
+              "encode_p95_ms": 32.9
+            },
+            {
+              "version": "8091 jpeg",
+              "duration_s": 34.48,
+              "frames": 132,
+              "fps": 3.83,
+              "age_p50_ms": 301.5,
+              "age_p95_ms": 1764.9,
+              "encode_p50_ms": 20.63,
+              "encode_p95_ms": 21.43
+            },
+            {
+              "version": "v05 H264, port not recorded",
+              "duration_s": 37.06,
+              "frames": 279,
+              "fps": 7.53,
+              "age_p50_ms": 415.2,
+              "age_p95_ms": 3923.2,
+              "encode_p50_ms": 22.28,
+              "encode_p95_ms": 27.95
+            },
+            {
+              "version": "v05 JPEG suffix, port not recorded",
+              "duration_s": 27.607,
+              "frames": 131,
+              "fps": 4.75,
+              "age_p50_ms": 344.1,
+              "age_p95_ms": 1832.8,
+              "encode_p50_ms": 20.53,
+              "encode_p95_ms": 21.3
+            }
+          ],
+          "columns": [
+            "version",
+            "duration_s",
+            "frames",
+            "fps",
+            "age_p50_ms",
+            "age_p95_ms",
+            "encode_p50_ms",
+            "encode_p95_ms"
+          ],
+          "preview": {
+            "kind": "aggregate",
+            "note": "按编码阶段汇总，非配对性能排名。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "integrity-and-stalls",
+      "title": "8091 本次未记录短包或自动重连，但仍有长时间无新画面",
+      "queries": [
+        {
+          "id": "packet-and-trace",
+          "source": {
+            "label": "8091 两端关联导出",
+            "files": [
+              "svt-8091-mixed-2026-10-18T14-49-23-172Z-y2lvw7v8.json"
+            ],
+            "caveats": [
+              "零异常仅覆盖此次约 85 秒记录，不证明长期问题已彻底解决。",
+              "服务端导出是故障邻域和会话边缘的筛选记录，并非完整网络抓包。"
+            ]
+          },
+          "rows": [
+            {
+              "packets": 664,
+              "length_mismatch": 0,
+              "crc_mismatch": 0,
+              "automatic_reconnects": 0,
+              "h264_media_resets": 2,
+              "h264_max_presentation_gap_ms": 2218.0000000000073,
+              "jpeg_max_presentation_gap_ms": 2661.0000000000146
+            }
+          ],
+          "columns": [
+            "packets",
+            "length_mismatch",
+            "crc_mismatch",
+            "automatic_reconnects",
+            "h264_media_resets",
+            "h264_max_presentation_gap_ms",
+            "jpeg_max_presentation_gap_ms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bandwidth-floor",
+      "title": "JPEG 当前帧大小已超过 2400 kbps、20 fps 的平均预算",
+      "queries": [
+        {
+          "id": "payload-budget",
+          "source": {
+            "label": "8091 JPEG 数据包长度",
+            "files": [
+              "svt-8091-mixed-2026-10-18T14-49-23-172Z-y2lvw7v8.json"
+            ],
+            "caveats": [
+              "4.40 Mbps 是按本次已接收 JPEG 平均帧大小推算，不是实测链路容量，也不是原生 MJPEG 大小。",
+              "计算未包含协议开销；单纯绕过编码不能保证帧率和时效。"
+            ]
+          },
+          "rows": [
+            {
+              "kbps": 2400,
+              "fps": 20,
+              "bytes_per_frame_without_overhead": 15000.0,
+              "observed_jpeg_mean_bytes": 27484.397058823528,
+              "same_mean_at_20fps_payload_mbps": 4.397503529411765
+            }
+          ],
+          "columns": [
+            "kbps",
+            "fps",
+            "bytes_per_frame_without_overhead",
+            "observed_jpeg_mean_bytes",
+            "same_mean_at_20fps_payload_mbps"
+          ],
+          "methods": [
+            {
+              "language": "calculation",
+              "code": "2400 * 1000 / 8 / 20 = 15000 bytes/frame\n27484.397058823528 * 20 * 8 / 1000000 = 4.397503529411765 Mbps"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-coverage",
+      "title": "v04 逐帧延迟不能代替持续画面新鲜度",
+      "queries": [
+        {
+          "id": "v04-finalization",
+          "source": {
+            "label": "任务新鲜度 v04 导出",
+            "files": [
+              "task-freshness-v04.json"
+            ],
+            "filters": [
+              "仅 base=true 的记录进入已显示帧延迟统计。"
+            ],
+            "caveats": [
+              "导出没有定时帧龄采样，不能计算与 v05/v07 相同口径的帧龄 P95。",
+              "time 是补丁完成或超时后的处理完成时刻，不是精确画面呈现时刻。",
+              "正常呈现帧的低延迟不包括没有新画面的空档。"
+            ]
+          },
+          "rows": [
+            {
+              "base_shown": 188,
+              "base_rejected": 6,
+              "reconnects": 4,
+              "shown_latency_p50_ms": 53.29736799933016,
+              "max_shown_finalization_gap_ms": 6456
+            }
+          ],
+          "columns": [
+            "base_shown",
+            "base_rejected",
+            "reconnects",
+            "shown_latency_p50_ms",
+            "max_shown_finalization_gap_ms"
+          ]
+        }
+      ]
+    }
+  ]
+}

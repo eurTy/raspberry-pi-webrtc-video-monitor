@@ -1,0 +1,32 @@
+{
+  "scope": "PC synthetic seed 7, paired source frames, configured budget equal but achieved rates differ; not cellular/optical/industrial evidence",
+  "kbps": 2400,
+  "fps": 20,
+  "results": [
+    {
+      "codec": "h264-uniform",
+      "frames": 90,
+      "payload_kbps_at_20fps": 2065.528888888889,
+      "encode_mean_ms": 6.042366666666667,
+      "roi_psnr_db": 30.975404868382107,
+      "background_psnr_db": 27.671095131032093
+    },
+    {
+      "codec": "h264-task",
+      "frames": 90,
+      "payload_kbps_at_20fps": 2007.080888888889,
+      "encode_mean_ms": 7.836944444444445,
+      "roi_psnr_db": 34.46056201867347,
+      "background_psnr_db": 24.685570351299035
+    },
+    {
+      "codec": "v04-jpeg-fast-ack-assumption",
+      "frames": 90,
+      "payload_kbps_at_20fps": 1232.1866666666667,
+      "encode_mean_ms": 2.467477777777778,
+      "mean_regions_per_frame": 1,
+      "roi_psnr_db": 14.932938940202352,
+      "background_psnr_db": 22.38658750412143
+    }
+  ]
+}

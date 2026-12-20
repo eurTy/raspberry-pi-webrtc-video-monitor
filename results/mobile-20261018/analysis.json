@@ -1,0 +1,1708 @@
+{
+  "schema": 1,
+  "analysis_date": "2026-10-18",
+  "contacted_pi": false,
+  "port_attribution": "User supplied; export lacks port and build id",
+  "method": {
+    "quantiles": "Linear interpolation, rank (n-1)*p; finite values only",
+    "age_scope": "Sample-weighted current-frame age; not glass-to-glass or a wall-time proportion",
+    "fps_scope": "Presentations divided by the union of frame/sample elapsed windows; interruptions included",
+    "gap_scope": "No recorded presentation; pause/background/reconnect cannot be separated without events",
+    "jpeg_scope": "From first 640-wide frame onward; first JPEG-adjacent samples may include transition"
+  },
+  "files": [
+    {
+      "file": "mobile-v05.json",
+      "sha256": "ff319519cc6e808d925d2d482c739d30afa68737f39a8aa0a24d2e0ee20265bb",
+      "schema": 5,
+      "final_config": {
+        "codec": "h264",
+        "kbps": 2400,
+        "fps": 20,
+        "semantic": true,
+        "regions": [
+          {
+            "name": "process-A",
+            "x": 0.075,
+            "y": 0.19,
+            "w": 0.275,
+            "h": 0.28,
+            "weight": 6
+          },
+          {
+            "name": "process-B",
+            "x": 0.7,
+            "y": 0.48,
+            "w": 0.18,
+            "h": 0.22,
+            "weight": 4
+          }
+        ]
+      },
+      "source": "LIVE_READ_ONLY_ADAPTER"
+    },
+    {
+      "file": "mobile-v05 (2).json",
+      "sha256": "8ae529b115f1e2e61b4c3f86c622c1ac953cb95eca3774f82ae0c17b8c210f99",
+      "schema": 5,
+      "final_config": {
+        "codec": "h264",
+        "kbps": 2400,
+        "fps": 20,
+        "semantic": true,
+        "regions": [
+          {
+            "name": "process-A",
+            "x": 0.075,
+            "y": 0.19,
+            "w": 0.275,
+            "h": 0.28,
+            "weight": 6
+          },
+          {
+            "name": "process-B",
+            "x": 0.7,
+            "y": 0.48,
+            "w": 0.18,
+            "h": 0.22,
+            "weight": 4
+          }
+        ]
+      },
+      "source": "LIVE_READ_ONLY_ADAPTER"
+    },
+    {
+      "file": "mobile-v05 (3).json",
+      "sha256": "9127793489d221f67873a24bda7ed6153eaab88db034a88cf044f8c708a33d2c",
+      "schema": 5,
+      "final_config": {
+        "codec": "jpeg",
+        "kbps": 2400,
+        "fps": 20,
+        "semantic": true,
+        "regions": [
+          {
+            "name": "process-A",
+            "x": 0.075,
+            "y": 0.19,
+            "w": 0.275,
+            "h": 0.28,
+            "weight": 6
+          },
+          {
+            "name": "process-B",
+            "x": 0.7,
+            "y": 0.48,
+            "w": 0.18,
+            "h": 0.22,
+            "weight": 4
+          }
+        ]
+      },
+      "source": "LIVE_READ_ONLY_ADAPTER"
+    }
+  ],
+  "overlap": {
+    "baseline_frames_exact_prefix": 117,
+    "baseline_samples_exact_prefix": 116,
+    "extra_h264_frames_after_baseline_export": 9,
+    "jpeg_first_frame_at_ms": 37464,
+    "jpeg_first_frame": {
+      "at": 37464,
+      "id": 223891,
+      "seq": 0,
+      "latency_ms": null,
+      "captured_ms": 7490297,
+      "width": 640,
+      "encode_ms": 20.787
+    },
+    "last_h264_before_switch": {
+      "at": 34538.00000000001,
+      "id": 223766,
+      "seq": 124,
+      "latency_ms": 1366.0247945003211,
+      "captured_ms": 7486133,
+      "width": 1280,
+      "encode_ms": 27.983
+    }
+  },
+  "segments": [
+    {
+      "label": "8091 H.264",
+      "window_start_ms": 1033,
+      "window_end_ms": 138316,
+      "duration_s": 137.283,
+      "sample_span_s": 137.283,
+      "frames": 861,
+      "samples": 486,
+      "observed_fps": 6.2717160901204085,
+      "presented_frame_span_fps": 6.270369587249276,
+      "age_ms": {
+        "count": 462,
+        "missing": 24,
+        "min": 159.59984949976206,
+        "p50": 419.0610982500948,
+        "p95": 2493.845844574784,
+        "p99": 3424.721661639632,
+        "max": 3912.09462349955,
+        "mean": 727.3666188278643
+      },
+      "presentation_latency_ms": {
+        "count": 848,
+        "missing": 13,
+        "min": 129.96186449937522,
+        "p50": 205.87779100006446,
+        "p95": 703.7451412251216,
+        "p99": 1758.154027559995,
+        "max": 2575.599849499762,
+        "mean": 279.2004356591277
+      },
+      "display_fps": {
+        "count": 486,
+        "missing": 0,
+        "min": 0,
+        "p50": 4.5,
+        "p95": 20.0,
+        "p99": 20.0,
+        "max": 20,
+        "mean": 6.938271604938271
+      },
+      "buffer_ms": {
+        "count": 460,
+        "missing": 26,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 95.58951186567711,
+        "p99": 130.62014538030598,
+        "max": 158.49258409668622,
+        "mean": 27.982303274967638
+      },
+      "encode_ms": {
+        "count": 861,
+        "missing": 0,
+        "min": 16.472,
+        "p50": 22.459,
+        "p95": 33.836,
+        "p99": 38.992,
+        "max": 48.366,
+        "mean": 23.76917537746806
+      },
+      "frame_interval_ms": {
+        "count": 860,
+        "missing": 0,
+        "min": 16,
+        "p50": 50.0,
+        "p95": 566.0999999999999,
+        "p99": 1478.9099999999953,
+        "max": 18410,
+        "mean": 159.48023255813953
+      },
+      "sample_interval_ms": {
+        "count": 485,
+        "missing": 0,
+        "min": 249,
+        "p50": 250.0,
+        "p95": 251.00000000000082,
+        "p99": 252.16000000000608,
+        "max": 13513,
+        "mean": 283.0577319587629
+      },
+      "sample_gaps_over_750ms": 4,
+      "sampling_gap_excess_over_250ms_s": 15.85,
+      "width_counts": {
+        "1280": 861
+      },
+      "reconnects_export_total": 5,
+      "sequence_resets": [
+        {
+          "at_s": 31.181,
+          "old_seq": 277,
+          "new_seq": 0,
+          "presentation_gap_ms": 1217
+        },
+        {
+          "at_s": 50.58,
+          "old_seq": 138,
+          "new_seq": 0,
+          "presentation_gap_ms": 2218
+        },
+        {
+          "at_s": 54.783,
+          "old_seq": 20,
+          "new_seq": 0,
+          "presentation_gap_ms": 1417
+        },
+        {
+          "at_s": 86.621,
+          "old_seq": 79,
+          "new_seq": 0,
+          "presentation_gap_ms": 18410
+        },
+        {
+          "at_s": 109.188,
+          "old_seq": 160,
+          "new_seq": 0,
+          "presentation_gap_ms": 4870
+        },
+        {
+          "at_s": 117.828,
+          "old_seq": 106,
+          "new_seq": 0,
+          "presentation_gap_ms": 1417
+        },
+        {
+          "at_s": 136.927,
+          "old_seq": 125,
+          "new_seq": 0,
+          "presentation_gap_ms": 1617
+        }
+      ],
+      "age_over_500ms_percent_of_valid_samples": 45.02164502164502,
+      "age_over_1000ms_percent_of_valid_samples": 20.77922077922078,
+      "zero_fps_samples": 33,
+      "stale_over_500ms_and_buffer_below_50ms_samples": 189,
+      "stale_over_500ms_with_known_buffer_samples": 205,
+      "gaps_over_500ms": 47,
+      "gaps_over_1000ms": 19,
+      "longest_gaps": [
+        {
+          "start_s": 68.211,
+          "end_s": 86.621,
+          "gap_ms": 18410,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 104.318,
+          "end_s": 109.188,
+          "gap_ms": 4870,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 132.791,
+          "end_s": 135.276,
+          "gap_ms": 2485,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 48.362,
+          "end_s": 50.58,
+          "gap_ms": 2218,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 46.21,
+          "end_s": 48.362,
+          "gap_ms": 2152,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 114.376,
+          "end_s": 116.394,
+          "gap_ms": 2018,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 51.364,
+          "end_s": 53.332,
+          "gap_ms": 1968,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 135.31,
+          "end_s": 136.927,
+          "gap_ms": 1617,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 38.771,
+          "end_s": 40.339,
+          "gap_ms": 1568,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 53.366,
+          "end_s": 54.783,
+          "gap_ms": 1417,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 116.411,
+          "end_s": 117.828,
+          "gap_ms": 1417,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 43.025,
+          "end_s": 44.342,
+          "gap_ms": 1317,
+          "sequence_reset": false
+        }
+      ],
+      "frame_timestamp_reversals": 0,
+      "sample_timestamp_reversals": 0,
+      "duplicate_frame_rows": 0
+    },
+    {
+      "label": "8090 H.264",
+      "window_start_ms": 1129,
+      "window_end_ms": 29905,
+      "duration_s": 28.776,
+      "sample_span_s": 28.776,
+      "frames": 117,
+      "samples": 116,
+      "observed_fps": 4.065888240200167,
+      "presented_frame_span_fps": 4.071746990066341,
+      "age_ms": {
+        "count": 110,
+        "missing": 6,
+        "min": 202.0766474995762,
+        "p50": 574.0507209999487,
+        "p95": 1709.5766474995755,
+        "p99": 2600.486647499575,
+        "max": 2873.076647499576,
+        "mean": 716.1079293183982
+      },
+      "presentation_latency_ms": {
+        "count": 115,
+        "missing": 2,
+        "min": 186.0766474995762,
+        "p50": 325.58387000020593,
+        "p95": 936.9247945003209,
+        "p99": 2086.5566474995762,
+        "max": 2105.076647499576,
+        "mean": 436.26392675669786
+      },
+      "display_fps": {
+        "count": 116,
+        "missing": 0,
+        "min": 0,
+        "p50": 3.5,
+        "p95": 10.5,
+        "p99": 11.0,
+        "max": 11,
+        "mean": 3.8663793103448274
+      },
+      "buffer_ms": {
+        "count": 110,
+        "missing": 6,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 78.87738343941527,
+        "p99": 95.3713937596302,
+        "max": 134.4672499347478,
+        "mean": 12.960781052654685
+      },
+      "encode_ms": {
+        "count": 117,
+        "missing": 0,
+        "min": 17.515,
+        "p50": 22.16,
+        "p95": 28.940999999999995,
+        "p99": 36.136720000000004,
+        "max": 39.955,
+        "mean": 22.973188034188034
+      },
+      "frame_interval_ms": {
+        "count": 116,
+        "missing": 0,
+        "min": 16,
+        "p50": 100.00000000000091,
+        "p95": 1038.0,
+        "p99": 1878.4499999999953,
+        "max": 2268.000000000001,
+        "mean": 245.5948275862069
+      },
+      "sample_interval_ms": {
+        "count": 115,
+        "missing": 0,
+        "min": 250,
+        "p50": 250.0,
+        "p95": 251.0,
+        "p99": 251.00000000000364,
+        "max": 251.99999999999818,
+        "mean": 250.22608695652173
+      },
+      "sample_gaps_over_750ms": 0,
+      "sampling_gap_excess_over_250ms_s": 0.0,
+      "width_counts": {
+        "1280": 117
+      },
+      "reconnects_export_total": 1,
+      "sequence_resets": [
+        {
+          "at_s": 5.487000000000001,
+          "old_seq": 25,
+          "new_seq": 0,
+          "presentation_gap_ms": 2268.000000000001
+        }
+      ],
+      "age_over_500ms_percent_of_valid_samples": 60.909090909090914,
+      "age_over_1000ms_percent_of_valid_samples": 20.0,
+      "zero_fps_samples": 6,
+      "stale_over_500ms_and_buffer_below_50ms_samples": 64,
+      "stale_over_500ms_with_known_buffer_samples": 67,
+      "gaps_over_500ms": 13,
+      "gaps_over_1000ms": 7,
+      "longest_gaps": [
+        {
+          "start_s": 3.219,
+          "end_s": 5.487000000000001,
+          "gap_ms": 2268.000000000001,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 1.134,
+          "end_s": 3.135,
+          "gap_ms": 2001,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 8.957,
+          "end_s": 10.141,
+          "gap_ms": 1184,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 23.502,
+          "end_s": 24.636,
+          "gap_ms": 1134,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 18.848,
+          "end_s": 19.965,
+          "gap_ms": 1117,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 13.094,
+          "end_s": 14.144,
+          "gap_ms": 1050,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 16.029,
+          "end_s": 17.063,
+          "gap_ms": 1034,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 20.949,
+          "end_s": 21.9,
+          "gap_ms": 951,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 25.97,
+          "end_s": 26.671,
+          "gap_ms": 701,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 15.112,
+          "end_s": 15.795,
+          "gap_ms": 683,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 20.149,
+          "end_s": 20.733000000000004,
+          "gap_ms": 584.0000000000036,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 26.671,
+          "end_s": 27.238,
+          "gap_ms": 567,
+          "sequence_reset": false
+        }
+      ],
+      "frame_timestamp_reversals": 0,
+      "sample_timestamp_reversals": 0,
+      "duplicate_frame_rows": 0
+    },
+    {
+      "label": "8090 JPEG (after codec switch)",
+      "window_start_ms": 37464,
+      "window_end_ms": 57979,
+      "duration_s": 20.515,
+      "sample_span_s": 20.309,
+      "frames": 118,
+      "samples": 82,
+      "observed_fps": 5.751888861808433,
+      "presented_frame_span_fps": 5.794374009508716,
+      "age_ms": {
+        "count": 82,
+        "missing": 0,
+        "min": 79.96817900054157,
+        "p50": 204.96817900054157,
+        "p95": 570.0681790005416,
+        "p99": 870.9281790005414,
+        "max": 938.9681790005416,
+        "mean": 260.87231098833246
+      },
+      "presentation_latency_ms": {
+        "count": 114,
+        "missing": 4,
+        "min": 66.96817900054157,
+        "p50": 93.97092450037599,
+        "p95": 408.1181790005387,
+        "p99": 866.6381790005418,
+        "max": 880.9681790005416,
+        "mean": 136.7302395224473
+      },
+      "display_fps": {
+        "count": 82,
+        "missing": 0,
+        "min": 2,
+        "p50": 4.5,
+        "p95": 11.0,
+        "p99": 11.189999999999998,
+        "max": 12,
+        "mean": 5.640243902439025
+      },
+      "buffer_ms": {
+        "count": 0,
+        "missing": 82,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "encode_ms": {
+        "count": 118,
+        "missing": 0,
+        "min": 19.993,
+        "p50": 20.579,
+        "p95": 21.3239,
+        "p99": 21.6661,
+        "max": 22.576,
+        "mean": 20.542677966101696
+      },
+      "frame_interval_ms": {
+        "count": 117,
+        "missing": 0,
+        "min": 8,
+        "p50": 111.0,
+        "p95": 375.99999999999847,
+        "p99": 760.4000000000015,
+        "max": 870,
+        "mean": 172.5811965811966
+      },
+      "sample_interval_ms": {
+        "count": 81,
+        "missing": 0,
+        "min": 250,
+        "p50": 251.0,
+        "p95": 251.00000000000728,
+        "p99": 252.2,
+        "max": 253,
+        "mean": 250.7283950617284
+      },
+      "sample_gaps_over_750ms": 0,
+      "sampling_gap_excess_over_250ms_s": 0.0,
+      "width_counts": {
+        "640": 118
+      },
+      "reconnects_export_total": null,
+      "sequence_resets": [],
+      "age_over_500ms_percent_of_valid_samples": 8.536585365853659,
+      "age_over_1000ms_percent_of_valid_samples": 0.0,
+      "zero_fps_samples": 0,
+      "stale_over_500ms_and_buffer_below_50ms_samples": 0,
+      "stale_over_500ms_with_known_buffer_samples": 0,
+      "gaps_over_500ms": 2,
+      "gaps_over_1000ms": 0,
+      "longest_gaps": [
+        {
+          "start_s": 8.746,
+          "end_s": 9.616,
+          "gap_ms": 870,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 4.771,
+          "end_s": 5.597,
+          "gap_ms": 826,
+          "sequence_reset": false
+        }
+      ],
+      "frame_timestamp_reversals": 0,
+      "sample_timestamp_reversals": 0,
+      "duplicate_frame_rows": 0
+    }
+  ],
+  "first_5_seconds_excluded": [
+    {
+      "label": "8091 H.264 (first 5 s excluded)",
+      "window_start_ms": 6178,
+      "window_end_ms": 138316,
+      "duration_s": 132.138,
+      "sample_span_s": 132.021,
+      "frames": 763,
+      "samples": 465,
+      "observed_fps": 5.774266297355794,
+      "presented_frame_span_fps": 5.767702380501835,
+      "age_ms": {
+        "count": 442,
+        "missing": 23,
+        "min": 159.59984949976206,
+        "p50": 451.6332237496972,
+        "p95": 2499.0605399752967,
+        "p99": 3432.222706839674,
+        "max": 3912.09462349955,
+        "mean": 749.249020946781
+      },
+      "presentation_latency_ms": {
+        "count": 752,
+        "missing": 11,
+        "min": 129.96186449937522,
+        "p50": 202.38061074959114,
+        "p95": 737.3461426744688,
+        "p99": 1849.3400500003252,
+        "max": 2575.599849499762,
+        "mean": 287.28148719010517
+      },
+      "display_fps": {
+        "count": 465,
+        "missing": 0,
+        "min": 0,
+        "p50": 4.5,
+        "p95": 19.5,
+        "p99": 20.0,
+        "max": 20,
+        "mean": 6.568817204301075
+      },
+      "buffer_ms": {
+        "count": 440,
+        "missing": 25,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 83.16952711775328,
+        "p99": 130.44942327001766,
+        "max": 146.28824999999998,
+        "mean": 25.0812489657474
+      },
+      "encode_ms": {
+        "count": 763,
+        "missing": 0,
+        "min": 16.472,
+        "p50": 22.352,
+        "p95": 32.997699999999995,
+        "p99": 39.12398,
+        "max": 48.366,
+        "mean": 23.544676277850588
+      },
+      "frame_interval_ms": {
+        "count": 762,
+        "missing": 0,
+        "min": 16,
+        "p50": 50.00000000000182,
+        "p95": 599.199999999999,
+        "p99": 1587.1099999999992,
+        "max": 18410,
+        "mean": 173.37926509186352
+      },
+      "sample_interval_ms": {
+        "count": 464,
+        "missing": 0,
+        "min": 249,
+        "p50": 250.0,
+        "p95": 251.00000000000153,
+        "p99": 252.37000000000458,
+        "max": 13513,
+        "mean": 284.5280172413793
+      },
+      "sample_gaps_over_750ms": 4,
+      "sampling_gap_excess_over_250ms_s": 15.85,
+      "width_counts": {
+        "1280": 763
+      },
+      "reconnects_export_total": null,
+      "sequence_resets": [
+        {
+          "at_s": 26.036,
+          "old_seq": 277,
+          "new_seq": 0,
+          "presentation_gap_ms": 1217
+        },
+        {
+          "at_s": 45.435,
+          "old_seq": 138,
+          "new_seq": 0,
+          "presentation_gap_ms": 2218
+        },
+        {
+          "at_s": 49.638,
+          "old_seq": 20,
+          "new_seq": 0,
+          "presentation_gap_ms": 1417
+        },
+        {
+          "at_s": 81.476,
+          "old_seq": 79,
+          "new_seq": 0,
+          "presentation_gap_ms": 18410
+        },
+        {
+          "at_s": 104.043,
+          "old_seq": 160,
+          "new_seq": 0,
+          "presentation_gap_ms": 4870
+        },
+        {
+          "at_s": 112.683,
+          "old_seq": 106,
+          "new_seq": 0,
+          "presentation_gap_ms": 1417
+        },
+        {
+          "at_s": 131.782,
+          "old_seq": 125,
+          "new_seq": 0,
+          "presentation_gap_ms": 1617
+        }
+      ],
+      "age_over_500ms_percent_of_valid_samples": 47.05882352941176,
+      "age_over_1000ms_percent_of_valid_samples": 21.71945701357466,
+      "zero_fps_samples": 32,
+      "stale_over_500ms_and_buffer_below_50ms_samples": 189,
+      "stale_over_500ms_with_known_buffer_samples": 205,
+      "gaps_over_500ms": 47,
+      "gaps_over_1000ms": 19,
+      "longest_gaps": [
+        {
+          "start_s": 63.066,
+          "end_s": 81.476,
+          "gap_ms": 18410,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 99.173,
+          "end_s": 104.043,
+          "gap_ms": 4870,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 127.646,
+          "end_s": 130.131,
+          "gap_ms": 2485,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 43.217,
+          "end_s": 45.435,
+          "gap_ms": 2218,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 41.065,
+          "end_s": 43.217,
+          "gap_ms": 2152,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 109.231,
+          "end_s": 111.249,
+          "gap_ms": 2018,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 46.219,
+          "end_s": 48.187,
+          "gap_ms": 1968,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 130.165,
+          "end_s": 131.782,
+          "gap_ms": 1617,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 33.626,
+          "end_s": 35.194,
+          "gap_ms": 1568,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 48.221,
+          "end_s": 49.638,
+          "gap_ms": 1417,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 111.266,
+          "end_s": 112.683,
+          "gap_ms": 1417,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 37.88,
+          "end_s": 39.197,
+          "gap_ms": 1317,
+          "sequence_reset": false
+        }
+      ],
+      "frame_timestamp_reversals": 0,
+      "sample_timestamp_reversals": 0,
+      "duplicate_frame_rows": 0
+    },
+    {
+      "label": "8090 H.264 (first 5 s excluded)",
+      "window_start_ms": 6383,
+      "window_end_ms": 29905,
+      "duration_s": 23.522,
+      "sample_span_s": 23.522,
+      "frames": 92,
+      "samples": 95,
+      "observed_fps": 3.9112320380919994,
+      "presented_frame_span_fps": 3.9390528958531728,
+      "age_ms": {
+        "count": 94,
+        "missing": 1,
+        "min": 261.02479450032115,
+        "p50": 558.0242522503249,
+        "p95": 1145.874794500321,
+        "p99": 1330.1747945003208,
+        "max": 1372.0247945003211,
+        "mean": 620.5281475003254
+      },
+      "presentation_latency_ms": {
+        "count": 92,
+        "missing": 0,
+        "min": 227.02479450032115,
+        "p50": 342.24471450038254,
+        "p95": 859.4247945003212,
+        "p99": 1095.204794500322,
+        "max": 1279.0247945003211,
+        "mean": 433.26726831010865
+      },
+      "display_fps": {
+        "count": 95,
+        "missing": 0,
+        "min": 0,
+        "p50": 3.5,
+        "p95": 7.799999999999997,
+        "p99": 10.5,
+        "max": 10.5,
+        "mean": 3.731578947368421
+      },
+      "buffer_ms": {
+        "count": 94,
+        "missing": 1,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 48.039241549999936,
+        "p99": 99.4340337454321,
+        "max": 134.4672499347478,
+        "mean": 11.737653806987291
+      },
+      "encode_ms": {
+        "count": 92,
+        "missing": 0,
+        "min": 18.805,
+        "p50": 21.85,
+        "p95": 26.7726,
+        "p99": 28.761820000000004,
+        "max": 29.397,
+        "mean": 22.37255434782609
+      },
+      "frame_interval_ms": {
+        "count": 91,
+        "missing": 0,
+        "min": 16,
+        "p50": 151.0,
+        "p95": 992.5,
+        "p99": 1138.9999999999998,
+        "max": 1184,
+        "mean": 253.86813186813185
+      },
+      "sample_interval_ms": {
+        "count": 94,
+        "missing": 0,
+        "min": 250,
+        "p50": 250.0,
+        "p95": 251.00000000000063,
+        "p99": 251.07000000000326,
+        "max": 251.99999999999818,
+        "mean": 250.2340425531915
+      },
+      "sample_gaps_over_750ms": 0,
+      "sampling_gap_excess_over_250ms_s": 0.0,
+      "width_counts": {
+        "1280": 92
+      },
+      "reconnects_export_total": null,
+      "sequence_resets": [],
+      "age_over_500ms_percent_of_valid_samples": 59.57446808510638,
+      "age_over_1000ms_percent_of_valid_samples": 13.829787234042554,
+      "zero_fps_samples": 1,
+      "stale_over_500ms_and_buffer_below_50ms_samples": 53,
+      "stale_over_500ms_with_known_buffer_samples": 56,
+      "gaps_over_500ms": 11,
+      "gaps_over_1000ms": 5,
+      "longest_gaps": [
+        {
+          "start_s": 3.703,
+          "end_s": 4.887,
+          "gap_ms": 1184,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 18.248,
+          "end_s": 19.382,
+          "gap_ms": 1134,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 13.594,
+          "end_s": 14.711,
+          "gap_ms": 1117,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 7.84,
+          "end_s": 8.89,
+          "gap_ms": 1050,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 10.775,
+          "end_s": 11.809,
+          "gap_ms": 1034,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 15.695,
+          "end_s": 16.646,
+          "gap_ms": 951,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 20.716,
+          "end_s": 21.417,
+          "gap_ms": 701,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 9.858,
+          "end_s": 10.541,
+          "gap_ms": 683,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 14.895,
+          "end_s": 15.479000000000003,
+          "gap_ms": 584.0000000000036,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 21.417,
+          "end_s": 21.984,
+          "gap_ms": 567,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 6.755,
+          "end_s": 7.272000000000002,
+          "gap_ms": 517.0000000000018,
+          "sequence_reset": false
+        }
+      ],
+      "frame_timestamp_reversals": 0,
+      "sample_timestamp_reversals": 0,
+      "duplicate_frame_rows": 0
+    },
+    {
+      "label": "8090 JPEG (after codec switch) (first 5 s excluded)",
+      "window_start_ms": 42683,
+      "window_end_ms": 57979,
+      "duration_s": 15.296,
+      "sample_span_s": 15.296,
+      "frames": 63,
+      "samples": 62,
+      "observed_fps": 4.118723849372385,
+      "presented_frame_span_fps": 4.248030147310723,
+      "age_ms": {
+        "count": 62,
+        "missing": 0,
+        "min": 79.96817900054157,
+        "p50": 276.46817900054157,
+        "p95": 792.3181790005406,
+        "p99": 887.7281790005416,
+        "max": 938.9681790005416,
+        "mean": 301.2746306134448
+      },
+      "presentation_latency_ms": {
+        "count": 63,
+        "missing": 0,
+        "min": 69.96817900054157,
+        "p50": 104.96817900054157,
+        "p95": 813.7681790005415,
+        "p99": 875.3881790005416,
+        "max": 880.9681790005416,
+        "mean": 175.76182979419235
+      },
+      "display_fps": {
+        "count": 62,
+        "missing": 0,
+        "min": 2.5,
+        "p50": 4.0,
+        "p95": 7.474999999999998,
+        "p99": 8.085,
+        "max": 9,
+        "mean": 4.443548387096774
+      },
+      "buffer_ms": {
+        "count": 0,
+        "missing": 62,
+        "min": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "mean": null
+      },
+      "encode_ms": {
+        "count": 63,
+        "missing": 0,
+        "min": 19.993,
+        "p50": 20.554,
+        "p95": 20.9836,
+        "p99": 21.36182,
+        "max": 21.541,
+        "mean": 20.453603174603174
+      },
+      "frame_interval_ms": {
+        "count": 62,
+        "missing": 0,
+        "min": 8,
+        "p50": 237.49999999999636,
+        "p95": 381.9000000000065,
+        "p99": 593.0600000000003,
+        "max": 870,
+        "mean": 235.40322580645162
+      },
+      "sample_interval_ms": {
+        "count": 61,
+        "missing": 0,
+        "min": 250,
+        "p50": 251.0,
+        "p95": 251.00000000000728,
+        "p99": 252.4,
+        "max": 253,
+        "mean": 250.75409836065575
+      },
+      "sample_gaps_over_750ms": 0,
+      "sampling_gap_excess_over_250ms_s": 0.0,
+      "width_counts": {
+        "640": 63
+      },
+      "reconnects_export_total": null,
+      "sequence_resets": [],
+      "age_over_500ms_percent_of_valid_samples": 11.29032258064516,
+      "age_over_1000ms_percent_of_valid_samples": 0.0,
+      "zero_fps_samples": 0,
+      "stale_over_500ms_and_buffer_below_50ms_samples": 0,
+      "stale_over_500ms_with_known_buffer_samples": 0,
+      "gaps_over_500ms": 1,
+      "gaps_over_1000ms": 0,
+      "longest_gaps": [
+        {
+          "start_s": 3.527,
+          "end_s": 4.397,
+          "gap_ms": 870,
+          "sequence_reset": false
+        }
+      ],
+      "frame_timestamp_reversals": 0,
+      "sample_timestamp_reversals": 0,
+      "duplicate_frame_rows": 0
+    }
+  ],
+  "raw_export_profiles": [
+    {
+      "label": "mobile-v05.json",
+      "window_start_ms": 1033,
+      "window_end_ms": 138316,
+      "duration_s": 137.283,
+      "sample_span_s": 137.283,
+      "frames": 861,
+      "samples": 486,
+      "observed_fps": 6.2717160901204085,
+      "presented_frame_span_fps": 6.270369587249276,
+      "age_ms": {
+        "count": 462,
+        "missing": 24,
+        "min": 159.59984949976206,
+        "p50": 419.0610982500948,
+        "p95": 2493.845844574784,
+        "p99": 3424.721661639632,
+        "max": 3912.09462349955,
+        "mean": 727.3666188278643
+      },
+      "presentation_latency_ms": {
+        "count": 848,
+        "missing": 13,
+        "min": 129.96186449937522,
+        "p50": 205.87779100006446,
+        "p95": 703.7451412251216,
+        "p99": 1758.154027559995,
+        "max": 2575.599849499762,
+        "mean": 279.2004356591277
+      },
+      "display_fps": {
+        "count": 486,
+        "missing": 0,
+        "min": 0,
+        "p50": 4.5,
+        "p95": 20.0,
+        "p99": 20.0,
+        "max": 20,
+        "mean": 6.938271604938271
+      },
+      "buffer_ms": {
+        "count": 460,
+        "missing": 26,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 95.58951186567711,
+        "p99": 130.62014538030598,
+        "max": 158.49258409668622,
+        "mean": 27.982303274967638
+      },
+      "encode_ms": {
+        "count": 861,
+        "missing": 0,
+        "min": 16.472,
+        "p50": 22.459,
+        "p95": 33.836,
+        "p99": 38.992,
+        "max": 48.366,
+        "mean": 23.76917537746806
+      },
+      "frame_interval_ms": {
+        "count": 860,
+        "missing": 0,
+        "min": 16,
+        "p50": 50.0,
+        "p95": 566.0999999999999,
+        "p99": 1478.9099999999953,
+        "max": 18410,
+        "mean": 159.48023255813953
+      },
+      "sample_interval_ms": {
+        "count": 485,
+        "missing": 0,
+        "min": 249,
+        "p50": 250.0,
+        "p95": 251.00000000000082,
+        "p99": 252.16000000000608,
+        "max": 13513,
+        "mean": 283.0577319587629
+      },
+      "sample_gaps_over_750ms": 4,
+      "sampling_gap_excess_over_250ms_s": 15.85,
+      "width_counts": {
+        "1280": 861
+      },
+      "reconnects_export_total": 5,
+      "sequence_resets": [
+        {
+          "at_s": 31.181,
+          "old_seq": 277,
+          "new_seq": 0,
+          "presentation_gap_ms": 1217
+        },
+        {
+          "at_s": 50.58,
+          "old_seq": 138,
+          "new_seq": 0,
+          "presentation_gap_ms": 2218
+        },
+        {
+          "at_s": 54.783,
+          "old_seq": 20,
+          "new_seq": 0,
+          "presentation_gap_ms": 1417
+        },
+        {
+          "at_s": 86.621,
+          "old_seq": 79,
+          "new_seq": 0,
+          "presentation_gap_ms": 18410
+        },
+        {
+          "at_s": 109.188,
+          "old_seq": 160,
+          "new_seq": 0,
+          "presentation_gap_ms": 4870
+        },
+        {
+          "at_s": 117.828,
+          "old_seq": 106,
+          "new_seq": 0,
+          "presentation_gap_ms": 1417
+        },
+        {
+          "at_s": 136.927,
+          "old_seq": 125,
+          "new_seq": 0,
+          "presentation_gap_ms": 1617
+        }
+      ],
+      "age_over_500ms_percent_of_valid_samples": 45.02164502164502,
+      "age_over_1000ms_percent_of_valid_samples": 20.77922077922078,
+      "zero_fps_samples": 33,
+      "stale_over_500ms_and_buffer_below_50ms_samples": 189,
+      "stale_over_500ms_with_known_buffer_samples": 205,
+      "gaps_over_500ms": 47,
+      "gaps_over_1000ms": 19,
+      "longest_gaps": [
+        {
+          "start_s": 68.211,
+          "end_s": 86.621,
+          "gap_ms": 18410,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 104.318,
+          "end_s": 109.188,
+          "gap_ms": 4870,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 132.791,
+          "end_s": 135.276,
+          "gap_ms": 2485,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 48.362,
+          "end_s": 50.58,
+          "gap_ms": 2218,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 46.21,
+          "end_s": 48.362,
+          "gap_ms": 2152,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 114.376,
+          "end_s": 116.394,
+          "gap_ms": 2018,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 51.364,
+          "end_s": 53.332,
+          "gap_ms": 1968,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 135.31,
+          "end_s": 136.927,
+          "gap_ms": 1617,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 38.771,
+          "end_s": 40.339,
+          "gap_ms": 1568,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 53.366,
+          "end_s": 54.783,
+          "gap_ms": 1417,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 116.411,
+          "end_s": 117.828,
+          "gap_ms": 1417,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 43.025,
+          "end_s": 44.342,
+          "gap_ms": 1317,
+          "sequence_reset": false
+        }
+      ],
+      "frame_timestamp_reversals": 0,
+      "sample_timestamp_reversals": 0,
+      "duplicate_frame_rows": 0
+    },
+    {
+      "label": "mobile-v05 (2).json",
+      "window_start_ms": 1129,
+      "window_end_ms": 29905,
+      "duration_s": 28.776,
+      "sample_span_s": 28.776,
+      "frames": 117,
+      "samples": 116,
+      "observed_fps": 4.065888240200167,
+      "presented_frame_span_fps": 4.071746990066341,
+      "age_ms": {
+        "count": 110,
+        "missing": 6,
+        "min": 202.0766474995762,
+        "p50": 574.0507209999487,
+        "p95": 1709.5766474995755,
+        "p99": 2600.486647499575,
+        "max": 2873.076647499576,
+        "mean": 716.1079293183982
+      },
+      "presentation_latency_ms": {
+        "count": 115,
+        "missing": 2,
+        "min": 186.0766474995762,
+        "p50": 325.58387000020593,
+        "p95": 936.9247945003209,
+        "p99": 2086.5566474995762,
+        "max": 2105.076647499576,
+        "mean": 436.26392675669786
+      },
+      "display_fps": {
+        "count": 116,
+        "missing": 0,
+        "min": 0,
+        "p50": 3.5,
+        "p95": 10.5,
+        "p99": 11.0,
+        "max": 11,
+        "mean": 3.8663793103448274
+      },
+      "buffer_ms": {
+        "count": 110,
+        "missing": 6,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 78.87738343941527,
+        "p99": 95.3713937596302,
+        "max": 134.4672499347478,
+        "mean": 12.960781052654685
+      },
+      "encode_ms": {
+        "count": 117,
+        "missing": 0,
+        "min": 17.515,
+        "p50": 22.16,
+        "p95": 28.940999999999995,
+        "p99": 36.136720000000004,
+        "max": 39.955,
+        "mean": 22.973188034188034
+      },
+      "frame_interval_ms": {
+        "count": 116,
+        "missing": 0,
+        "min": 16,
+        "p50": 100.00000000000091,
+        "p95": 1038.0,
+        "p99": 1878.4499999999953,
+        "max": 2268.000000000001,
+        "mean": 245.5948275862069
+      },
+      "sample_interval_ms": {
+        "count": 115,
+        "missing": 0,
+        "min": 250,
+        "p50": 250.0,
+        "p95": 251.0,
+        "p99": 251.00000000000364,
+        "max": 251.99999999999818,
+        "mean": 250.22608695652173
+      },
+      "sample_gaps_over_750ms": 0,
+      "sampling_gap_excess_over_250ms_s": 0.0,
+      "width_counts": {
+        "1280": 117
+      },
+      "reconnects_export_total": 1,
+      "sequence_resets": [
+        {
+          "at_s": 5.487000000000001,
+          "old_seq": 25,
+          "new_seq": 0,
+          "presentation_gap_ms": 2268.000000000001
+        }
+      ],
+      "age_over_500ms_percent_of_valid_samples": 60.909090909090914,
+      "age_over_1000ms_percent_of_valid_samples": 20.0,
+      "zero_fps_samples": 6,
+      "stale_over_500ms_and_buffer_below_50ms_samples": 64,
+      "stale_over_500ms_with_known_buffer_samples": 67,
+      "gaps_over_500ms": 13,
+      "gaps_over_1000ms": 7,
+      "longest_gaps": [
+        {
+          "start_s": 3.219,
+          "end_s": 5.487000000000001,
+          "gap_ms": 2268.000000000001,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 1.134,
+          "end_s": 3.135,
+          "gap_ms": 2001,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 8.957,
+          "end_s": 10.141,
+          "gap_ms": 1184,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 23.502,
+          "end_s": 24.636,
+          "gap_ms": 1134,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 18.848,
+          "end_s": 19.965,
+          "gap_ms": 1117,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 13.094,
+          "end_s": 14.144,
+          "gap_ms": 1050,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 16.029,
+          "end_s": 17.063,
+          "gap_ms": 1034,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 20.949,
+          "end_s": 21.9,
+          "gap_ms": 951,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 25.97,
+          "end_s": 26.671,
+          "gap_ms": 701,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 15.112,
+          "end_s": 15.795,
+          "gap_ms": 683,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 20.149,
+          "end_s": 20.733000000000004,
+          "gap_ms": 584.0000000000036,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 26.671,
+          "end_s": 27.238,
+          "gap_ms": 567,
+          "sequence_reset": false
+        }
+      ],
+      "frame_timestamp_reversals": 0,
+      "sample_timestamp_reversals": 0,
+      "duplicate_frame_rows": 0
+    },
+    {
+      "label": "mobile-v05 (3).json",
+      "window_start_ms": 1129,
+      "window_end_ms": 57979,
+      "duration_s": 56.85,
+      "sample_span_s": 56.85,
+      "frames": 244,
+      "samples": 228,
+      "observed_fps": 4.291996481970097,
+      "presented_frame_span_fps": 4.306449040353023,
+      "age_ms": {
+        "count": 217,
+        "missing": 11,
+        "min": 79.96817900054157,
+        "p50": 416.02479450032115,
+        "p95": 2006.4351651001712,
+        "p99": 2722.9930909802024,
+        "max": 2992.024794500321,
+        "mean": 618.2397308229267
+      },
+      "presentation_latency_ms": {
+        "count": 238,
+        "missing": 6,
+        "min": 66.96817900054157,
+        "p50": 204.0766474995762,
+        "p95": 849.0663021753536,
+        "p99": 1920.83746188985,
+        "max": 2105.076647499576,
+        "mean": 299.6126976179922
+      },
+      "display_fps": {
+        "count": 228,
+        "missing": 0,
+        "min": 0,
+        "p50": 3.5,
+        "p95": 11.0,
+        "p99": 11.0,
+        "max": 12,
+        "mean": 4.206140350877193
+      },
+      "buffer_ms": {
+        "count": 135,
+        "missing": 93,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 60.80348350498399,
+        "p99": 91.41102920304755,
+        "max": 134.4672499347478,
+        "mean": 10.872663576237153
+      },
+      "encode_ms": {
+        "count": 244,
+        "missing": 0,
+        "min": 17.515,
+        "p50": 20.832500000000003,
+        "p95": 26.8878,
+        "p99": 35.959059999999994,
+        "max": 39.955,
+        "mean": 21.829229508196722
+      },
+      "frame_interval_ms": {
+        "count": 243,
+        "missing": 0,
+        "min": 8,
+        "p50": 112.0,
+        "p95": 813.4999999999972,
+        "p99": 1882.1399999999956,
+        "max": 2925.9999999999927,
+        "mean": 232.20987654320987
+      },
+      "sample_interval_ms": {
+        "count": 227,
+        "missing": 0,
+        "min": 250,
+        "p50": 250.0,
+        "p95": 251.0000000000062,
+        "p99": 251.99999999999952,
+        "max": 253,
+        "mean": 250.44052863436124
+      },
+      "sample_gaps_over_750ms": 0,
+      "sampling_gap_excess_over_250ms_s": 0.0,
+      "width_counts": {
+        "1280": 126,
+        "640": 118
+      },
+      "reconnects_export_total": 1,
+      "sequence_resets": [
+        {
+          "at_s": 5.487000000000001,
+          "old_seq": 25,
+          "new_seq": 0,
+          "presentation_gap_ms": 2268.000000000001
+        },
+        {
+          "at_s": 36.335,
+          "old_seq": 124,
+          "new_seq": 0,
+          "presentation_gap_ms": 2925.9999999999927
+        }
+      ],
+      "age_over_500ms_percent_of_valid_samples": 43.31797235023041,
+      "age_over_1000ms_percent_of_valid_samples": 17.050691244239633,
+      "zero_fps_samples": 11,
+      "stale_over_500ms_and_buffer_below_50ms_samples": 84,
+      "stale_over_500ms_with_known_buffer_samples": 87,
+      "gaps_over_500ms": 19,
+      "gaps_over_1000ms": 10,
+      "longest_gaps": [
+        {
+          "start_s": 33.409000000000006,
+          "end_s": 36.335,
+          "gap_ms": 2925.9999999999927,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 3.219,
+          "end_s": 5.487000000000001,
+          "gap_ms": 2268.000000000001,
+          "sequence_reset": true
+        },
+        {
+          "start_s": 1.134,
+          "end_s": 3.135,
+          "gap_ms": 2001,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 31.658,
+          "end_s": 33.376,
+          "gap_ms": 1718,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 8.957,
+          "end_s": 10.141,
+          "gap_ms": 1184,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 23.502,
+          "end_s": 24.636,
+          "gap_ms": 1134,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 18.848,
+          "end_s": 19.965,
+          "gap_ms": 1117,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 28.589,
+          "end_s": 29.640000000000004,
+          "gap_ms": 1051.0000000000036,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 13.094,
+          "end_s": 14.144,
+          "gap_ms": 1050,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 16.029,
+          "end_s": 17.063,
+          "gap_ms": 1034,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 20.949,
+          "end_s": 21.9,
+          "gap_ms": 951,
+          "sequence_reset": false
+        },
+        {
+          "start_s": 45.081,
+          "end_s": 45.951,
+          "gap_ms": 870,
+          "sequence_reset": false
+        }
+      ],
+      "frame_timestamp_reversals": 0,
+      "sample_timestamp_reversals": 0,
+      "duplicate_frame_rows": 0
+    }
+  ]
+}

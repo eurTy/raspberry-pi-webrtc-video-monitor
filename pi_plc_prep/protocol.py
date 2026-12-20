@@ -1,0 +1,9 @@
+"""Shared read-only vision register contract (zero-based Modbus offsets)."""
+
+REGISTER_COUNT = 13
+QUALITY_NO_DATA = 0
+QUALITY_GOOD = 1
+QUALITY_STALE = 2
+QUALITY_UNAVAILABLE = 3
+QUALITY_DECODE_ERROR = 4
+QUALITY_LIGHTING_CHANGE = 5

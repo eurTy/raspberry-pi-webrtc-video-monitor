@@ -1,0 +1,5 @@
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+WORKDIR /app
+COPY --chown=10001:10001 experiment_v07/server.py experiment_v07/delivery.py experiment_v07/diagnostics.py ./experiment_v07/
+COPY --chown=10001:10001 experiment_v07/web/app.js experiment_v07/web/integrity.js ./experiment_v07/web/

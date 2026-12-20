@@ -272,4 +272,4 @@ AccMPEG 研究面向远端视觉推理的编码质量分配，利用任务相关
 
 [8] aiohttp Documentation. Web Server Reference. https://docs.aiohttp.org/en/stable/web_reference.html
 
-[9] 本项目源码与实验记录. research/semantic-adaptive-v2 分支及 results 目录, 2026. https://github.com/eurTy/DIFF_WebRTC_Raspi5b/tree/research/semantic-adaptive-v2
+[9] 本项目源码与实验记录. research/semantic-adaptive-v2 分支及 results 目录, 2026. https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/tree/research/semantic-adaptive-v2

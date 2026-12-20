@@ -13,3 +13,13 @@ node_modules/
 .DS_Store
 thesis/render/
 wheelhouse/
+
+# Local recovery, signing material and generated files
+RECOVERY-KEYS.txt
+*-private.zip
+*.keystore
+*.jks
+local.properties
+Thumbs.db
+*.tmp
+*.swp

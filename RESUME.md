@@ -1,6 +1,8 @@
-# 在新电脑上继续语义自适应视频研究
+# 树莓派 5 · 语义自适应视频研究 · 换机接续
 
-这条分支从 [2026-11-10 研究封存标签](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/tree/thesis-archive-2026-11-10) 的 `d035c0d` 接续。它保留当时的 v0.4 至 v0.7 实现，补齐两个工作区中可公开的实验结果、工程配置、PC 仿真样例、视觉桥接代码和后续方案。`main` 仍用于原监测版。项目沿革与各分支职责见 [主线交接文档](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/main/process/PROJECT_HANDOVER.md)。
+[项目首页](README.md) · [项目交接](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/main/process/PROJECT_HANDOVER.md) · [加密原件恢复](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/tree/migration/encrypted-20261220)
+
+这条分支从 [2026-11-10 研究封存标签](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/tree/thesis-archive-2026-11-10) 的 `d035c0d` 接续。它保留当时的 v0.4 至 v0.7 实现，补齐两个工作区中可公开的实验结果、工程配置、PC 仿真样例、视觉桥接代码和后续方案。`main` 仍用于原监测版。项目沿革与各分支职责见 [主线交接文档](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/main/process/PROJECT_HANDOVER.md)。
 
 优先从第 1 节验证离线环境，随后按第 2 节选研究入口。目录里的部署记录只描述对应日期的状态。换机、拉取或运行测试都不需要重启设备、获取相机控制权或打开 PLC 工程。
 
@@ -9,7 +11,7 @@
 以下命令适用于 Windows PowerShell 和 64 位 CPython 3.12。若已经检出本分支，从创建虚拟环境开始。安装依赖时需要访问 Python 包源，测试数据和回环服务器在本机运行。
 
 ```powershell
-git clone --branch continuation/semantic-adaptive-20261220 https://github.com/eurTy/DIFF_WebRTC_Raspi5b.git video-research
+git clone --branch continuation/semantic-adaptive-20261220 https://github.com/eurTy/raspberry-pi-webrtc-video-monitor.git video-research
 Set-Location video-research
 git rev-parse --short thesis-archive-2026-11-10
 py -3.12 -m venv .venv
@@ -76,3 +78,7 @@ git worktree add --detach ../video-observer 83247e7e7cd450f2369320e7fa4500ca722e
 - 旧 `compose.mobile.yml` 默认向宿主机所有网络接口发布 8090。`compose.rtc.yml` 涉及 VPN、TURN、设备和 UDP 映射。不要在新机直接执行旧编排。先核对端口范围、授权网络、共享目录读取组、基础镜像和回退材料。`ops/deploy-*.sh` 依赖特定旧镜像、归档包和时间戳，路径已替换为示例值。
 - ARM64 离线依赖包、镜像与历史补丁包要按目标系统恢复。`wheelhouse/rtc/` 应与 Python 3.12、设备架构及 [版本清单](experiment_v06/requirements.txt) 匹配。桌面版依赖和容器镜像分开管理。
 - 身份配置、密钥、VPN 状态与 TURN 配置需要单独配置。TIA/PLCSIM 原工程、现场截图、原始记录、论文个人文件和大快照仅通过获准的非公开渠道迁移。保留旧机副本，先在新机独立目录核验快照大小与 [SHA-256](PUBLIC_ARCHIVE.md)，再解包。
+
+## 原件恢复
+
+使用新目录单独克隆加密分支。按该分支的 `README.md` 和线下保存的恢复工具操作。解压目标应在 Git 仓库外，密钥单独保管。日常构建不需要恢复全部原件。

@@ -1,4 +1,17 @@
-# 受限环境下的语义自适应视频传输系统设计与实现
+# 树莓派 5 · 语义自适应视频研究
+
+研究带宽受限时如何优先传输重要区域，并评估画面时效与判读效果。
+
+[换机接续](RESUME.md) · [项目交接](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/main/process/PROJECT_HANDOVER.md) · [加密原件](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/tree/migration/encrypted-20261220)
+
+| 2026-12-20 交接 | 内容 |
+| --- | --- |
+| 当前版本 | 从 2026-11-10 封存点接续，监测基线和封存标签独立保留。 |
+| 工程入口 | [研究范围](PROJECT_BRIEF.md) · [研究代码](semantic_video/) · [离线仿真](pi_plc_prep/) |
+| 实验与验证 | [实验结果](results/) · [复现步骤](RESUME.md) |
+| 下一步 | 先跑本机与回环用例，再用相同输入、相同字节预算对照全帧和区域优先策略。 |
+
+## 研究背景与版本记录
 
 面向测控技术与仪器专业的独立研究项目。目标是在受限带宽与边缘算力下，衡量并改善远程观察中“重点细节是否可辨”和“所见状态是否足够新鲜”的矛盾。本系统没有执行器控制接口，不承担安全联锁或机器闭环控制。
 

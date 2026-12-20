@@ -2,7 +2,7 @@
 
 研究带宽受限时如何优先传输重要区域，并评估画面时效与判读效果。
 
-[换机接续](RESUME.md) · [项目交接](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/main/process/PROJECT_HANDOVER.md) · [加密原件](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/tree/migration/encrypted-20261220)
+[换机接续](RESUME.md) · [项目交接](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/main/process/PROJECT_HANDOVER.md) · [文档撰写与命名规则](CONTRIBUTING.md) · [加密原件](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/tree/migration/encrypted-20261220)
 
 | 2026-12-20 交接 | 内容 |
 | --- | --- |

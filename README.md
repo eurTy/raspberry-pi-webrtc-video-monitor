@@ -2,7 +2,7 @@
 
 用树莓派 5 采集视频和运行状态，在浏览器查看实时画面、历史事件及诊断证据。
 
-[换机接续](process/RESUME.md) · [项目交接](process/PROJECT_HANDOVER.md) · [加密原件](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/tree/migration/encrypted-20261220)
+[换机接续](process/RESUME.md) · [项目交接](process/PROJECT_HANDOVER.md) · [文档撰写与命名规则](CONTRIBUTING.md) · [加密原件](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/tree/migration/encrypted-20261220)
 
 | 2026-12-20 交接 | 内容 |
 | --- | --- |

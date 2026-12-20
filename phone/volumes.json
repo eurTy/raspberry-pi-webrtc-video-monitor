@@ -1,0 +1,15 @@
+{
+  "repo": "eurTy/DIFF_WebRTC_Raspi5b",
+  "archive": "source.zip",
+  "format": "OpenPGP (GnuPG AES256)",
+  "plain_sha256": "679d58531f4501f1b2f10f9422fc1475e8148e321bfee82582906c7fa8cd53ef",
+  "encrypted_sha256": "c102bfe96ebf7bb357d9dbdf6d5bf873730f1ebcb2617db5835c06f396b9a20a",
+  "count": 11,
+  "parts": [
+    {
+      "name": "payload.gpg.001",
+      "bytes": 755841,
+      "sha256": "c102bfe96ebf7bb357d9dbdf6d5bf873730f1ebcb2617db5835c06f396b9a20a"
+    }
+  ]
+}

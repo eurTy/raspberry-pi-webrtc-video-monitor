@@ -18,3 +18,11 @@ python restore.py ../RECOVERY-KEYS.txt ../DIFF_WebRTC_Raspi5b-private.zip
 程序逐卷核对、解密后校验 ZIP 和全部文件，再将结果写到仓库外。恢复包会保留原始的历史文件。请在独立目录解压，核对日期和相对路径后选择需要的内容。不要覆盖新工作区，也不要直接执行其中的配置、脚本和镜像。旧版测试不能替代新设备验证。
 
 密钥遗失后，公开仓库中的文件无法自行恢复。不要把密钥发到 Issue、PR、终端命令行参数或日志中。
+
+## 补充手机实验
+
+另有 11 份手机输入，原始 SHA-256 与历史记录一致。与主包共用同一项目的恢复密钥，在本目录另执行下列命令，得到独立 ZIP。
+
+```powershell
+python restore.py ../RECOVERY-KEYS.txt ../phone-exports.zip --source phone
+```

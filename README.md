@@ -1,10 +1,21 @@
-# DIFF WebRTC Raspi5B
+# 树莓派 5 · WebRTC 视频监测
 
-树莓派 5 视频与状态协同监测项目。当前版本已完成 USB 摄像头原生 MJPEG、共享内存、WebRTC / WebSocket 和浏览器显示，并加入真实 Linux 状态、数据新鲜度、故障事件及前后证据。当前毕业设计主线是**设备远程运维观测与诊断**，不是小车或模拟往复控制；没有接入真实电机或 PLC。
+用树莓派 5 采集视频和运行状态，在浏览器查看实时画面、历史事件及诊断证据。
 
-## 当前入口与交付
+[换机接续](process/RESUME.md) · [项目交接](process/PROJECT_HANDOVER.md) · [加密原件](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/tree/migration/encrypted-20261220)
 
-- [监测界面](http://192.168.3.19:8080/monitor/)：真实视频、CPU/温度/Wi-Fi、独立状态质量、事件与 JSON 导出。
+| 2026-12-20 交接 | 内容 |
+| --- | --- |
+| 当前版本 | main 保留监测基线。语义自适应传输、移动网络实验与 PLC 仿真使用独立研究分支。 |
+| 工程入口 | [监测服务](monitoring/README.md) · [视频工程](project_0321plus/) · [信令](signaling-server/) |
+| 实验与验证 | [监测实测](docs/monitoring/2026-10-11/README.md) · [研究复验](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/continuation/semantic-adaptive-20261220/RESUME.md) |
+| 下一步 | 先选开发分支。研究版先运行离线用例，监测网关需先补齐 libdatachannel 源码依赖。 |
+
+> 这里记录 2026 年 10 月的监测版。历史地址、端口、部署命令和运行状态仅作复核依据。研究版部署前先阅读其 `AGENTS.md`，核查现有端口和相机占用。不要在运行中的设备上照录旧命令。
+
+## 监测基线与历史交付
+
+- 监测路径 `/monitor/`：真实视频、CPU/温度/Wi-Fi、独立状态质量、事件与 JSON 导出。
 - [部署与操作](monitoring/README.md)：只读 API、规则、隐私、安全边界和回退。
 - [本轮审计与实测](docs/monitoring/2026-10-11/README.md)：保留无线长尾和失败结果，不宣称延迟彻底解决。
 - [本科论文完整初稿](docs/thesis/draft/thesis.md)及 [Word 文件](docs/thesis/draft/thesis-draft.docx)：基于真实数据，不编造电机、产线或 AI 实验。
@@ -24,7 +35,7 @@
 ```text
 Web client version: 20260607b
 Target viewer: PC browser now, mobile browser next
-Pi address in current test LAN: 192.168.3.19
+Pi address in your test LAN: <pi-ip>
 Current application: read-only measured observer + video/event correlation
 Archived option: simulated Modbus station (disabled on current Pi)
 Boundary: laboratory prototype, not an industrial safety/control system
@@ -150,17 +161,17 @@ H264/H265 的时延取决于编码参数、硬件和缓冲策略，低延迟配�
 └── README.md
 ```
 
-`libdatachannel` 以源码副本放入仓库，原因是树莓派端网络不稳定时 Docker 构建不能依赖实时从 GitHub 拉取源码。
+`project_0321plus/webrtc-gateway/libdatachannel/` 只保留部分源码。缺少顶层 `CMakeLists.txt`、`include/` 和 `deps/`，当前 Dockerfile 不能凭这份副本完成全新构建。恢复匹配版本的依赖并验证编译后再考虑部署。
 
 `early_yuyv_dct_lz4` 是早期“YUYV/DCT/LZ4 变化域”路线归档，用来保留频域低频系数压缩和 UDP 发送的原型代码，不属于当前主线运行链路。
 
-## 当前实测环境
+## 历史实测环境
 
-当前联调环境：
+以下端口来自旧版监测实验，地址按实际网络填写。
 
 ```text
-PC: 192.168.3.3
-Raspberry Pi: 192.168.3.19
+PC: <pc-ip>
+Raspberry Pi: <pi-ip>
 Web/signaling port: 8080
 Camera: /dev/video0
 ```
@@ -168,7 +179,7 @@ Camera: /dev/video0
 浏览器访问：
 
 ```text
-http://192.168.3.19:8080/?t=1
+http://<pi-ip>:8080/?t=1
 ```
 
 摄像头实测支持：
@@ -181,20 +192,20 @@ MJPG 640x480 30fps
 
 当前 Compose 按 `1280x720`、`30fps`、`MJPG` 采集，保留摄像头自身 MJPEG 压缩数据，不做二次编码。实际浏览器帧率受网络、网关流控及不完整帧丢弃影响，不保证达到 30fps；采集程序未配置环境变量时仍回退到 10fps。
 
-## 部署步骤
+## 历史部署步骤
 
 ### 1. 安装信令服务依赖
 
 ```bash
-cd /home/eur/signaling-server
+cd ~/signaling-server
 npm install
 ```
 
 如果是从本仓库部署到树莓派，建议目录保持为：
 
 ```text
-/home/eur/signaling-server
-/home/eur/project_0321plus
+~/signaling-server
+~/project_0321plus
 ```
 
 ### 2. 安装 systemd 信令服务
@@ -216,7 +227,7 @@ curl -i http://127.0.0.1:8080/?t=1
 ### 3. 构建并启动视频容器
 
 ```bash
-cd /home/eur/project_0321plus
+cd ~/project_0321plus
 docker compose build
 docker compose up -d
 ```
@@ -229,7 +240,7 @@ docker compose logs --tail=80 video-processor
 docker compose logs --tail=80 webrtc-gateway
 ```
 
-## 当前运行状态
+## 当时的运行状态
 
 第一版已经完成：
 
@@ -425,7 +436,7 @@ curl -i http://127.0.0.1:8080/?t=1
 检查容器：
 
 ```bash
-cd /home/eur/project_0321plus
+cd ~/project_0321plus
 docker compose ps
 docker compose logs --tail=100 video-processor
 docker compose logs --tail=100 webrtc-gateway
@@ -442,7 +453,7 @@ v4l2-ctl -d /dev/video0 --list-formats-ext
 
 ```bash
 sudo systemctl restart pi-signaling.service
-cd /home/eur/project_0321plus
+cd ~/project_0321plus
 docker compose restart webrtc-gateway video-processor
 ```
 
@@ -461,10 +472,10 @@ docker compose restart webrtc-gateway video-processor
 实时延迟本身不改变共享内存 ABI。要完整部署本次采集及网关优化，需同步网页的 `index.html`、`latency.js`、`video-frames.js`、测试文件及 Compose 配置，并重建两个容器：
 
 ```bash
-cd /home/eur/project_0321plus
+cd ~/project_0321plus
 docker compose build video-processor webrtc-gateway
 docker compose up -d
-cd /home/eur/signaling-server
+cd ~/signaling-server
 npm test
 ```
 

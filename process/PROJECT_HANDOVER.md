@@ -1,4 +1,8 @@
-# 树莓派 5 视频传输与工业状态观察项目交接
+# 树莓派 5 · WebRTC 视频监测 · 项目交接
+
+[项目首页](../README.md) · [换机接续](RESUME.md)
+
+> 2026-12-20 整理。下文按需求发生时的版本记录，保留当时的本机路径和发布状态。当前分支已收录后续工程和实验资料，实际入口见换机接续。
 
 **资料核对日期为 2026 年 12 月 20 日。** 论文题目为《受限环境下的语义自适应视频传输系统设计与实现》。当前要回答的问题很具体。控制柜旁的风扇一直在转，报警灯忽然变红，数字也变了。上行带宽只够先发一个清晰局部时，手机能否先看清报警，同时知道它位于哪台设备，随后及时读出数字？
 
@@ -6,10 +10,10 @@
 
 | 接手目的 | 第一份资料 | 应先做的事 |
 | --- | --- | --- |
-| 恢复论文开发 | [11 月归档及重启计划](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/d035c0d98db7b90c5b7452484ae58679b9faeaf6/THESIS_RESTART.md)和下文第 5 节 | 固定 12 月送审稿的两组对照，先用可重复录像测试绘制确认和区域帧龄 |
-| 排查手机卡顿 | [8091 手机复测](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/d035c0d98db7b90c5b7452484ae58679b9faeaf6/results/delivery-retest-20261018/README.md)和第 4 节 | 检查是否有包含服务端诊断的同次导出，先按会话和序号对齐异常包 |
-| 维护原采集器和监测页 | [原始观测版](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/tree/d31ff5420a3038e4f518ae7599b4690af371683f)和第 3 节 | 核对实际摄像头占用者、服务和监听端口，保留既有可用入口 |
-| 继续 PLC 教学仿真 | [隔离仿真目录](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/tree/d035c0d98db7b90c5b7452484ae58679b9faeaf6/pc_inspection)和第 7 节 | 先恢复离线样例，核对许可、虚拟实例和初始值。该支线保持暂停 |
+| 恢复论文开发 | [11 月归档及重启计划](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/d035c0d98db7b90c5b7452484ae58679b9faeaf6/THESIS_RESTART.md)和下文第 5 节 | 固定 12 月送审稿的两组对照，先用可重复录像测试绘制确认和区域帧龄 |
+| 排查手机卡顿 | [8091 手机复测](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/d035c0d98db7b90c5b7452484ae58679b9faeaf6/results/delivery-retest-20261018/README.md)和第 4 节 | 检查是否有包含服务端诊断的同次导出，先按会话和序号对齐异常包 |
+| 维护原采集器和监测页 | [原始观测版](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/tree/d31ff5420a3038e4f518ae7599b4690af371683f)和第 3 节 | 核对实际摄像头占用者、服务和监听端口，保留既有可用入口 |
+| 继续 PLC 教学仿真 | [隔离仿真目录](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/tree/d035c0d98db7b90c5b7452484ae58679b9faeaf6/pc_inspection)和第 7 节 | 先恢复离线样例，核对许可、虚拟实例和初始值。该支线保持暂停 |
 
 ## 1. 先选对版本
 
@@ -17,10 +21,10 @@
 
 | 版本或标签 | 交接前的提交 | 内容及适用范围 |
 | --- | --- | --- |
-| `main`，标签 `observer-v1-frozen-20261011` | [d31ff54](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/commit/d31ff5420a3038e4f518ae7599b4690af371683f) | 原生 MJPEG、DataChannel、最新帧 WebSocket、监测与事件证据。根 README 和旧论文对应 10 月 11 日的设备观测方向 |
-| `release/observer-integrated-v1` | [83247e7](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/tree/83247e7e7cd450f2369320e7fa4500ca722ea4e1) | 在原工程上新增 `project.py`、`integration/project.json` 和校验清单。10 月 12 日核对 39 个核心文件一致，独立目录就位，原服务仍沿用原路径 |
-| `research/semantic-adaptive-v2` | [396abf7](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/tree/396abf73a7647c2eb51582b649cddbbb78af7675) | 从 `55e73fe` 起独立开发，已提交到 v0.4，最后澄清服务器收到 ACK 的时刻只提供显示帧龄的代理值 |
-| `archive/semantic-adaptive-2026-11-10`，标签 `thesis-archive-2026-11-10` | [d035c0d](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/tree/d035c0d98db7b90c5b7452484ae58679b9faeaf6) | 在研究版之上封存 v0.5～v0.7、仿真、分析脚本、可公开结果及重启计划。优先从此处取研究代码。它没有打包全部现场环境 |
+| `main`，标签 `observer-v1-frozen-20261011` | [d31ff54](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/commit/d31ff5420a3038e4f518ae7599b4690af371683f) | 原生 MJPEG、DataChannel、最新帧 WebSocket、监测与事件证据。根 README 和旧论文对应 10 月 11 日的设备观测方向 |
+| `release/observer-integrated-v1` | [83247e7](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/tree/83247e7e7cd450f2369320e7fa4500ca722ea4e1) | 在原工程上新增 `project.py`、`integration/project.json` 和校验清单。10 月 12 日核对 39 个核心文件一致，独立目录就位，原服务仍沿用原路径 |
+| `research/semantic-adaptive-v2` | [396abf7](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/tree/396abf73a7647c2eb51582b649cddbbb78af7675) | 从 `55e73fe` 起独立开发，已提交到 v0.4，最后澄清服务器收到 ACK 的时刻只提供显示帧龄的代理值 |
+| `archive/semantic-adaptive-2026-11-10`，标签 `thesis-archive-2026-11-10` | [d035c0d](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/tree/d035c0d98db7b90c5b7452484ae58679b9faeaf6) | 在研究版之上封存 v0.5～v0.7、仿真、分析脚本、可公开结果及重启计划。优先从此处取研究代码。它没有打包全部现场环境 |
 
 **本机差异。** 项目目录中的研究工作区与原桌面工作区内的 `_semantic_adaptive_v2` 均停在 `396abf7`。两个目录都包含未提交的 v0.4 调整及后续实现。前者另有论文源码与 Word 改动。按 11 月标签的 238 个文件逐个比对，项目目录中有 236 个同路径文件，统一换行后 233 个内容相符。差异在 `pc_inspection/__init__.py`、`thesis/manuscript.md` 和 `thesis/semantic-adaptive-thesis.docx`。另两份 `PUBLIC_ARCHIVE.md` 和 `THESIS_RESTART.md` 应从归档提交读取。这个计数只覆盖标签内路径，现场部署脚本、私有材料和后添文件另算。
 
@@ -43,7 +47,7 @@
 | 10-15 | 手机 4G 看得到、看得清、重点区域能刷新，且不能破坏已有入口。增加 JPEG/H.264 对照，在独立入口尝试 WebRTC 媒体传输 | v0.5 的 8090 可播放。v0.6 的 8091 手机没有出画。桌面与同机中继通过仍不足以替代手机验收 |
 | 10-18 | 视频网页总计至多三个，端口固定，日常地址不追加参数。仅在 8091 试验。JSON 需要写清端口、实现标识、配置与条件，先查 JPEG 长度异常，再处理排队、超时、恢复 | 8091 由 v0.6 改为 v0.7，增加 schema 8、完整性检测和两端日志关联。取消把单张截图当成稳定性能的判断方式 |
 | 10-19 至 11-03 | 另做装配检查、100 点 I/O 规划、TIA 与虚拟输送工序，要求逐步说明目的、截图、失败与恢复方式。经历暂停、恢复和再次冻结 | 离线模拟与读数探针各有证据，树莓派到虚拟 PLC 的自动写入未完成。11 月讨论过保留博图的桥接方案，未取代论文主线 |
-| 11-05 至 11-17 | 任务书覆盖后续工作与工业使用场景。题目保持不变。11 月 10 日明确放弃 Pi 上软件 H.264 作为论文主线，要求封存全部既有工作、重新组织论文。17 日校验后清理重复材料 | [封存说明](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/d035c0d98db7b90c5b7452484ae58679b9faeaf6/PUBLIC_ARCHIVE.md)。保留 H.264 代码和失败样本供参考，采用 JPEG 全景及局部图。软件编码开销不能独立解释全部停顿 |
+| 11-05 至 11-17 | 任务书覆盖后续工作与工业使用场景。题目保持不变。11 月 10 日明确放弃 Pi 上软件 H.264 作为论文主线，要求封存全部既有工作、重新组织论文。17 日校验后清理重复材料 | [封存说明](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/d035c0d98db7b90c5b7452484ae58679b9faeaf6/PUBLIC_ARCHIVE.md)。保留 H.264 代码和失败样本供参考，采用 JPEG 全景及局部图。软件编码开销不能独立解释全部停顿 |
 | 11-23 至 11-26 | 增补文献矩阵、相似开源实现、预算调度与画质标定方案，讨论固定检查位配件缺失、错装和半导体设备观察的迁移价值 | 可选第二场景应在工件到位或定期补发时检查静态缺陷。真值仅用于事后评价，不喂给算法。未验收自动缺陷检测 |
 | 12-02 至 12-03 | 评审稿要书面、直接、本科生可解释。弱化设备调试流水账，简化成两组实验，第 3 节至少一页，保留可编辑且能由实验复核的两条公式 | 以两个工作区中内容相同的送审修订稿为最近有对话与成品共同支持的起点。未见导师批准记录 |
 | 12-04 | 本机出现 `build_new_opening_report_formatted.py` 和 `fig3_1_yolov8_kalman_arch.png`，拟加入自动检测、可读性预测和卡尔曼带宽估计 | 核对时未见该脚本指定的新版输出，也未查到对应运行模块、模型与评测集。这是一套待确认的扩展方案，不据文件时间覆盖两组对照的送审要求 |
@@ -86,17 +90,17 @@
 
 ### 4.1 旧链路留下的可复用结论
 
-- [10 月 10 日发送节奏试验](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/d31ff5420a3038e4f518ae7599b4690af371683f/docs/latency/2026-10-10/flow-control.md)按解码后确认、完整收包后确认、双帧窗口及逆序共测六轮。900.096 秒内成功解码 21,412 帧，14 次相邻间隔超过 200 ms。双帧窗口两轮发布至解码 P95 为 135.0 和 132.0 ms，解码后确认两轮为 98.4 和 77.9 ms。增加在途量能重叠解码与传输，也可能使旧帧等得更久，旧默认仍为解码后确认。
-- [10 月 11 日设备观测审计](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/d31ff5420a3038e4f518ae7599b4690af371683f/docs/monitoring/2026-10-11/README.md)记录三轮采集进程暂停，每轮约 6 秒。每轮各有一次告警和恢复，触发约 1.39～2.26 秒，恢复约 1.17～1.57 秒。此试验只覆盖采集暂停。网络排队参数临时调整后，恢复原设置的一轮结果更好，因此未固化新参数。
-- [v0.3 配对试验](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/d035c0d98db7b90c5b7452484ae58679b9faeaf6/results/convergence-20261013/README.md)使用 1200 kbps、10 fps 配置，实际中继限速为 128/512 kbps，三种纹理、两种反馈共 12 个单元。128 kbps 时两种策略的软件新鲜覆盖率均为 100%，任务代理分均为 0。512 kbps 时 single 为 0.514，realtime 为 0.470。**高刷新率和低帧龄并不能保证数字可读。**
+- [10 月 10 日发送节奏试验](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/d31ff5420a3038e4f518ae7599b4690af371683f/docs/latency/2026-10-10/flow-control.md)按解码后确认、完整收包后确认、双帧窗口及逆序共测六轮。900.096 秒内成功解码 21,412 帧，14 次相邻间隔超过 200 ms。双帧窗口两轮发布至解码 P95 为 135.0 和 132.0 ms，解码后确认两轮为 98.4 和 77.9 ms。增加在途量能重叠解码与传输，也可能使旧帧等得更久，旧默认仍为解码后确认。
+- [10 月 11 日设备观测审计](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/d31ff5420a3038e4f518ae7599b4690af371683f/docs/monitoring/2026-10-11/README.md)记录三轮采集进程暂停，每轮约 6 秒。每轮各有一次告警和恢复，触发约 1.39～2.26 秒，恢复约 1.17～1.57 秒。此试验只覆盖采集暂停。网络排队参数临时调整后，恢复原设置的一轮结果更好，因此未固化新参数。
+- [v0.3 配对试验](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/d035c0d98db7b90c5b7452484ae58679b9faeaf6/results/convergence-20261013/README.md)使用 1200 kbps、10 fps 配置，实际中继限速为 128/512 kbps，三种纹理、两种反馈共 12 个单元。128 kbps 时两种策略的软件新鲜覆盖率均为 100%，任务代理分均为 0。512 kbps 时 single 为 0.514，realtime 为 0.470。**高刷新率和低帧龄并不能保证数字可读。**
 - 同一份结果里的旧原生 JPEG 对照按 WS、WebRTC、WebRTC、WS 各 60 秒。两次 WS 发布到浏览器解码 P95 为 80.70/78.32 ms，WebRTC 为 524.62/514.99 ms。负载码率约为 19.7 与 22.2 Mbps，远高于新方案的 2.4 Mbps 预算。不能由此推论任意网络上哪一种协议更快。
 - 受控断流后，等待校时完成的 Pi 样本约 1.287 秒恢复，另一次续测为 357 ms。首次收帧超时和校时未就绪的失败记录也在 `results/convergence-20261013/`。旧 `ops/capture_guard.py` 处理采集进程恢复，拔插热恢复仍需单独验证。
 
 ### 4.2 手机播放和短包问题
 
-10 月 15 日的 [8090 手机记录](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/d035c0d98db7b90c5b7452484ae58679b9faeaf6/results/mobile-20261015/README.md)确认 iPhone 通过 4G 和私有连接可以播放。当时观察 JPEG 约 80～240 ms、H.264 约 120～400 ms。它们是现场观察范围，不能当作分位数。10 月 18 日 v0.6 手机虽能完成部分信令，媒体未通过。v0.7 改用 WebSocket，单帧等待时出现约 1 fps 和 2.68 秒帧龄。改为有限并行并切换接入路径后，常见反馈为 12～14 fps、180～250 ms，仍有秒级尖峰。传输策略与路径先后均改变，不能单独归因。
+10 月 15 日的 [8090 手机记录](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/d035c0d98db7b90c5b7452484ae58679b9faeaf6/results/mobile-20261015/README.md)确认 iPhone 通过 4G 和私有连接可以播放。当时观察 JPEG 约 80～240 ms、H.264 约 120～400 ms。它们是现场观察范围，不能当作分位数。10 月 18 日 v0.6 手机虽能完成部分信令，媒体未通过。v0.7 改用 WebSocket，单帧等待时出现约 1 fps 和 2.68 秒帧龄。改为有限并行并切换接入路径后，常见反馈为 12～14 fps、180～250 ms，仍有秒级尖峰。传输策略与路径先后均改变，不能单独归因。
 
-下表采用 8091 的 [schema 8 离线分析](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/d035c0d98db7b90c5b7452484ae58679b9faeaf6/results/mobile-metrics8-20261018/README.md)和[完整性与窗口更新后的复测](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/d035c0d98db7b90c5b7452484ae58679b9faeaf6/results/delivery-retest-20261018/README.md)。均以 2400 kbps 为上限、20 fps 为目标。观察时间包含重连等待。
+下表采用 8091 的 [schema 8 离线分析](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/d035c0d98db7b90c5b7452484ae58679b9faeaf6/results/mobile-metrics8-20261018/README.md)和[完整性与窗口更新后的复测](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/d035c0d98db7b90c5b7452484ae58679b9faeaf6/results/delivery-retest-20261018/README.md)。均以 2400 kbps 为上限、20 fps 为目标。观察时间包含重连等待。
 
 | 编码与阶段 | 有效窗口（秒） | 实际显示 fps | 当前帧龄 P50 / P95（ms） | 自动重连 |
 | --- | ---: | ---: | ---: | ---: |

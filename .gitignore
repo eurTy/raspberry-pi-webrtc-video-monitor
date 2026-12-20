@@ -40,3 +40,11 @@ Thumbs.db
 .env.*
 id_rsa
 id_ed25519
+
+# Local recovery, signing material and generated files
+RECOVERY-KEYS.txt
+*-private.zip
+*.keystore
+*.jks
+local.properties
+*.pyc

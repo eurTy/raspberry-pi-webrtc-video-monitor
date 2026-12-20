@@ -22,7 +22,7 @@ window2 两轮均值 64.5/69.9 ms，P95 135.0/132.0 ms，不作为低延迟默�
 
 新增“工业执行机构状态监测与远程测试”方案，包含 Modbus 模拟工位、命令去重、动作互锁、报警矩阵、事件与视频关联、测试报告、实施排期及开题摘要。现有设备即可先做零新增硬件的模拟阶段；尚未实现这些工业功能，也没有接入电机、限位、电流传感器或 PLC。
 
-详细记录：[发送节奏实验](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/main/docs/latency/2026-10-10/flow-control.md)、[工业执行机构方案](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/main/docs/industrial-roadmap/README.md)。
+详细记录：[发送节奏实验](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/main/docs/latency/2026-10-10/flow-control.md)、[工业执行机构方案](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/main/docs/industrial-roadmap/README.md)。
 
 ## 运行与备份
 

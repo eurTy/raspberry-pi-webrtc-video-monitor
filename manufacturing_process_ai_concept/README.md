@@ -40,9 +40,9 @@
 | signaling-server | 静态页面及 WebRTC 信令转发 | 保留连接功能，不在其消息处理流程中执行 AI 推理 |
 | early_yuyv_dct_lz4 | 早期实验归档 | 保留为历史记录，不作为此次扩展的运行基础 |
 
-当前采集默认为 1280×720、10 fps。共享内存是当前帧结构，不是历史录像；网关有主动丢帧逻辑。浏览器的 fps 统计也不是完整录像或精确的物理显示测量。[仓库说明](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/main/README.md)
+当前采集默认为 1280×720、10 fps。共享内存是当前帧结构，不是历史录像；网关有主动丢帧逻辑。浏览器的 fps 统计也不是完整录像或精确的物理显示测量。[仓库说明](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/main/README.md)
 
-代码中的 last_feedback_time 在复制帧后取 steady_clock 时间，不应直接改名就当成曝光时刻。网关目前发送的 frame_start 包含 frame_id、分片数和字节数，没有传输采集时间戳。[采集代码](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/main/project_0321plus/video-processor/src/main.cpp#L268)、[网关代码](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/main/project_0321plus/webrtc-gateway/src/main.cpp#L417)、[浏览器显示代码](https://github.com/eurTy/DIFF_WebRTC_Raspi5b/blob/main/signaling-server/public/index.html#L147)
+代码中的 last_feedback_time 在复制帧后取 steady_clock 时间，不应直接改名就当成曝光时刻。网关目前发送的 frame_start 包含 frame_id、分片数和字节数，没有传输采集时间戳。[采集代码](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/main/project_0321plus/video-processor/src/main.cpp#L268)、[网关代码](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/main/project_0321plus/webrtc-gateway/src/main.cpp#L417)、[浏览器显示代码](https://github.com/eurTy/raspberry-pi-webrtc-video-monitor/blob/main/signaling-server/public/index.html#L147)
 
 ## 建议系统架构
 

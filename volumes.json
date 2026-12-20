@@ -1,5 +1,5 @@
 {
-  "repo": "eurTy/DIFF_WebRTC_Raspi5b",
+  "repo": "eurTy/raspberry-pi-webrtc-video-monitor",
   "archive": "source.zip",
   "format": "OpenPGP (GnuPG AES256)",
   "plain_sha256": "ffb98d189facf49d87252ef820efbec082feec1fea59dd503018a072f47db2fa",
@@ -206,5 +206,6 @@
       "bytes": 43860387,
       "sha256": "e2d2b471cf53c7ab9b6bb02d30f08ea7f28905c79d4ed43fde0c36d01215b695"
     }
-  ]
+  ],
+  "key_id": "DIFF_WebRTC_Raspi5b"
 }
